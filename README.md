@@ -19,6 +19,7 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
   - *Kan erstattes av agent* (høy agentautonomi)
 - **Interaktivt treemap** — Zoom, pan, klikk for detaljer
 - **Delbare lenker** — `?yrke=<slug>` åpner et bestemt yrke direkte
+- **Egen side per yrke** — `/yrke/<slug>/` svarer på «Hva betyr KI for jobben som …?» med score, begrunnelse, plassering blant alle norske jobber og tryggere nærliggende yrker. `/yrke/` lister alle yrker A–Å
 - **Sidepanel** — Sanntidsstatistikk, fordelingsdiagrammer og sektorrangering som oppdateres med filtre
 - **Bransjevisning** — Disrupsjonrisiko per bransje med bedrifts- og omsetningsdata
 - **Mobilstøtte** — Responsivt design med touch-vennlige interaksjoner
@@ -53,6 +54,8 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (næring �
                    score_industries.py  → industry_scores.json (bransjedisrupsjon, via LLM)
                                           ↓
                    build_site_data.py   → site/data.json (sammenstilt for frontend)
+                                          ↓
+                   build_pages.py       → site/yrke/<slug>/ (én side per yrke), sitemap.xml
                                           ↓
                    site/index.html        (interaktiv treemap-visualisering)
 ```
@@ -104,6 +107,7 @@ uv run python score_industries.py       # bransjedisrupsjon
 
 # Bygg nettside-data og sjekk resultatet
 uv run python build_site_data.py
+uv run python build_pages.py            # sider per yrke + sitemap
 uv run python validate_data.py
 
 # Start lokal server

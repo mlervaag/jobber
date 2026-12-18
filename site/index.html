@@ -1496,6 +1496,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       KI-scoring via <a href="https://openai.com">OpenAI</a> / <a href="https://anthropic.com">Anthropic</a><br>
       Bedriftsdata: SSB StatBank (tabell 09789, 12817, 07091)
     </div>
+    <a href="/yrke/">&#9776; Alle yrker A–Å</a>
     <a href="https://github.com/mlervaag/jobber">&#9734; GitHub</a>
   </div>
 </div>
@@ -2098,6 +2099,13 @@ function showTooltip(d, mx, my) {
 
   const linkEl = tt.querySelector(".tt-link");
   linkEl.textContent = "";
+  if (!d._isIndustry && d.slug) {
+    const page = document.createElement("a");
+    page.href = "/yrke/" + encodeURIComponent(d.slug) + "/";
+    page.textContent = "Hva betyr KI for dette yrket? \u2192";
+    linkEl.appendChild(page);
+    linkEl.appendChild(document.createTextNode("\u2003"));
+  }
   if (d.url) {
     const a = document.createElement("a");
     a.href = d.url;
