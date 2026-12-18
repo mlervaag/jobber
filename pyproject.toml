@@ -13,3 +13,6 @@ dependencies = [
 og = [
     "pillow>=11",
 ]
+scoring = [
+    "anthropic>=1.0",
+]

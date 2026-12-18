@@ -76,6 +76,10 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 - **QA notes**: `qa_agents.py` appends `[QA-justert fra N av MODEL: reason]` to rationales; `build_site_data.py` splits that into `agent_rationale` (the QA reason) and `agent_qa_from`.
 - **Education levels**: keyword matching in `build_data.py` (`EDUCATION_LEVELS`, first match wins, so order matters). ~30 % of occupations stay unclassified.
 
+### Scoring v2 (`score_v2.py`)
+
+Replaces score.py + score_agents.py + qa_agents.py for new runs (those stay for reference; note that `llm.py` sends `temperature`, which Claude Opus 5.5 rejects). One structured call per occupation (JSON schema via `output_config.format`, Opus 5.5, adaptive thinking, `effort` flag, cached system prompt) returns tasks with time shares, exposure, agent autonomy, augment/automate shares, horizon, protective skills and confidence. Flow: `pilot` (calibration set, repeated runs, spread and anchor check) → `submit`/`collect` (Message Batches) → `qa` (review per main group, rescore flagged) → `export` (writes scores.json/agent_scores.json and a snapshot in `scoring/history/`). Needs `uv sync --group scoring` and ANTHROPIC_API_KEY.
+
 ### Occupation pages (`build_pages.py`)
 
 Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs. Share images (`site/og/<slug>.png`, 1200×630) come from `build_og.py` (Pillow, `--group og`, fonts in `assets/fonts/`); they are not checked in CI, so rerun it when scores or titles change.
