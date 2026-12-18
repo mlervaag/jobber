@@ -285,7 +285,7 @@ input.addEventListener('input', function () {
 """
 
 
-def head(title, description, url, og_type="article"):
+def head(title, description, url, og_type="article", image="/og.png"):
     return f"""<!DOCTYPE html>
 <html lang="no">
 <head>
@@ -298,7 +298,7 @@ def head(title, description, url, og_type="article"):
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:image" content="{SITE_URL}/og.png">
+<meta property="og:image" content="{SITE_URL}{image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="nb_NO">
@@ -393,7 +393,7 @@ def occupation_page(d, info, ctx):
     pay_label = fmt_pay(d["pay"]) if d["pay"] else "—"
     jobs_label = fmt_int(d["jobs"]) if d["jobs"] else "—"
 
-    return head(page_title, description, url) + f"""<body>
+    return head(page_title, description, url, image=f"/og/{slug}.png") + f"""<body>
 <main class="page">
 <nav class="crumbs"><a href="/">KI-trusselen</a> / <a href="/yrke/">Alle yrker</a> / {esc(title)}</nav>
 <div class="eyebrow">{esc(d["category"])}</div>

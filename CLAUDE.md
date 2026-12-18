@@ -78,7 +78,7 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 
 ### Occupation pages (`build_pages.py`)
 
-Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs.
+Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs. Share images (`site/og/<slug>.png`, 1200×630) come from `build_og.py` (Pillow, `--group og`, fonts in `assets/fonts/`); they are not checked in CI, so rerun it when scores or titles change.
 
 ### Frontend (`site/index.html`)
 

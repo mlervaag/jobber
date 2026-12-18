@@ -108,6 +108,7 @@ uv run python score_industries.py       # bransjedisrupsjon
 # Bygg nettside-data og sjekk resultatet
 uv run python build_site_data.py
 uv run python build_pages.py            # sider per yrke + sitemap
+uv run --group og python build_og.py    # delingsbilder per yrke (site/og/), etter at scorene endres
 uv run python validate_data.py
 
 # Start lokal server
