@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "geokjemiker",
+    "note": "Eksponering 4 ligger to poeng under geolog og geofysiker (6) og under kjemiker og biokjemiker (5), selv om begrunnelsen beskriver samme blanding av datatolkning, modellering og rapporter med felt- og laboratoriearbeid. Bør trolig ligge rundt 5–6.",
+    "before": {
+      "exposure": 4,
+      "agent_autonomy": 3
+    },
+    "after": {
+      "exposure": 5,
+      "agent_autonomy": 3
+    }
+  },
+  {
+    "slug": "optroniker",
+    "note": "Begrunnelsen sier at det meste er presist håndverk med montering, reparasjon og justering, som tilsvarer finmekaniker, avioniker og elektroreparatør med eksponering 2. Eksponering 4 virker for høyt i forhold til begrunnelsen og sammenlignbare yrker.",
+    "before": {
+      "exposure": 4,
+      "agent_autonomy": 2
+    },
+    "after": {
+      "exposure": 3,
+      "agent_autonomy": 2
+    }
+  },
+  {
+    "slug": "dimensjonskontrolloer",
+    "note": "Agentautonomi 5 er like høyt som eksponeringen, men begrunnelsen sier at kontrolløren spenner opp deler, måler manuelt og avgjør tvilstilfeller. Den nærmeste sammenligningen, NDT-kontrollør, har agent 2, så 5 ser ut til å ligge for høyt.",
+    "before": {
+      "exposure": 5,
+      "agent_autonomy": 5
+    },
+    "after": {
+      "exposure": 5,
+      "agent_autonomy": 3
+    }
+  },
+  {
+    "slug": "homeopat",
+    "note": "Eksponering 5 ligger høyt sammenlignet med andre samtale- og behandlingsyrker som gestaltterapeut og psykoterapeut (3) og akupunktør (3), og begrunnelsen sier selv at mye av verdien ligger i den lange personlige samtalen. Et tall rundt 3–4 virker mer i tråd med gruppen.",
+    "before": {
+      "exposure": 5,
+      "agent_autonomy": 3
+    },
+    "after": {
+      "exposure": 4,
+      "agent_autonomy": 2
+    }
+  }
+]

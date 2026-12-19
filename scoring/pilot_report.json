@@ -1,0 +1,2091 @@
+{
+  "summary": {
+    "model": "claude-opus-5-5",
+    "effort": "session",
+    "method": "blind-session: three independent Claude sessions that saw only the system prompt and the occupation text, not the anchors",
+    "prompt_version": "2026-12-v2",
+    "repeats": 3,
+    "mean_exposure_spread": 0.32,
+    "mean_agent_spread": 0.29,
+    "outside_anchor": [],
+    "usage_tokens": null
+  },
+  "rows": [
+    {
+      "slug": "tak-og-membrantekker",
+      "expected": [
+        0,
+        2
+      ],
+      "exposure": [
+        1,
+        1,
+        1
+      ],
+      "agent_autonomy": [
+        1,
+        0,
+        0
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Tekke flate tak og skråtak med belegg, takstein og membran",
+            "time_share": 45,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Sveise og feste membraner, sluk og beslag",
+            "time_share": 20,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Rigge sikring, stillas og personløfter",
+            "time_share": 10,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Befaring og vurdering av tak og underkonstruksjon",
+            "time_share": 10,
+            "exposure": 2,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Planlegging, materialberegning og risikovurdering",
+            "time_share": 10,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Dokumentasjon, sjekklister og kundekontakt",
+            "time_share": 5,
+            "exposure": 4,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 1,
+        "exposure_rationale": "Nesten all arbeidstid går til fysisk tekking, sveising og sikring på tak i skiftende vær og høyde, der KI ikke kan hjelpe. KI kan bare gjøre materialberegning, planlegging og dokumentasjon litt raskere.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En KI-agent kan bare ta seg av litt planlegging, bestilling og utfylling av sjekklister. Selve arbeidet på taket krever en fagarbeider til stede.",
+        "augment_share": 15,
+        "automate_share": 3,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Sveising og legging av membran i krevende detaljer",
+          "Vurdering av lekkasje- og brannfare på stedet",
+          "Sikker arbeid i høyden"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "gartner",
+      "expected": [
+        0,
+        2
+      ],
+      "exposure": [
+        2,
+        2,
+        2
+      ],
+      "agent_autonomy": [
+        2,
+        1,
+        2
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Dyrking, formering og stell av planter",
+            "time_share": 35,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Vedlikehold av grøntanlegg, hager og parker",
+            "time_share": 20,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Styring av vekstklima, vanning og gjødsling",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Drift og vedlikehold av maskiner og utstyr",
+            "time_share": 10,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Planlegging, logistikk og innkjøp",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Salg, kundeveiledning og markedsføring",
+            "time_share": 10,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Administrasjon og økonomi",
+            "time_share": 5,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Det meste av arbeidet er praktisk stell av planter, beplanting og vedlikehold ute og i veksthus. KI og sensorer hjelper med klimastyring i veksthus, produksjonsplanlegging, markedsføring og administrasjon, men kjernen er håndarbeid.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan ta seg av bestillinger, planlegging, nettsalg og regnskap. Planteproduksjon og grøntanlegg krever gartneren til stede.",
+        "augment_share": 25,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Plantekunnskap og vurdering av sykdom og skadedyr",
+          "Praktisk planting, beskjæring og stell",
+          "Tilpasning til vær og sesong"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "elektriker",
+      "expected": [
+        1,
+        3
+      ],
+      "exposure": [
+        2,
+        2,
+        3
+      ],
+      "agent_autonomy": [
+        2,
+        1,
+        2
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Installere og bygge elektriske anlegg",
+            "time_share": 45,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Feilsøking, reparasjon og service",
+            "time_share": 25,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Installere kommunikasjons-, alarm- og sikkerhetsanlegg",
+            "time_share": 10,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Lese tegninger, planlegge og beregne",
+            "time_share": 10,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Dokumentasjon, samsvarserklæring og kundekontakt",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Elektrikeren bruker mest tid på fysisk installasjon og feilsøking i bygg, der KI ikke kan gjøre jobben. KI kan hjelpe med feilsøking, beregninger, tegningsforståelse og dokumentasjon, men det er en liten del av tiden.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan skrive dokumentasjon, tilbud og samsvarserklæringer og planlegge oppdrag. Fagbrevkrav, ansvar for el-sikkerhet og håndarbeid på stedet holder resten hos elektrikeren.",
+        "augment_share": 25,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Systematisk feilsøking i eldre anlegg",
+          "Kunnskap om forskrifter og el-sikkerhet",
+          "Praktisk montasje i uoversiktlige bygg"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "roerlegger",
+      "expected": [
+        1,
+        3
+      ],
+      "exposure": [
+        2,
+        2,
+        2
+      ],
+      "agent_autonomy": [
+        1,
+        1,
+        1
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Installere vann- og avløpsledninger og sanitærutstyr",
+            "time_share": 40,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Montere varme-, sprinkler-, gass- og trykkluftanlegg",
+            "time_share": 20,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Service, feilsøking og reparasjon",
+            "time_share": 20,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Kundekontakt og rådgivning",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Dokumentasjon, tegninger og beregninger",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Rørleggeren monterer og reparerer rørsystemer for hånd i trange og uforutsigbare rom, noe KI ikke kan gjøre. KI hjelper bare med dimensjonering, dokumentasjon og tilbud.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En agent kan lage tilbud, fylle ut dokumentasjon og planlegge oppdrag. Alt annet krever en rørlegger på stedet med ansvar for at forskriftene følges.",
+        "augment_share": 20,
+        "automate_share": 3,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Montering og tilpasning i eksisterende bygg",
+          "Feilsøking av lekkasjer og varmeanlegg",
+          "Kunnskap om våtromsnormer og forskrifter"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "tannpleier",
+      "expected": [
+        2,
+        4
+      ],
+      "exposure": [
+        3,
+        3,
+        3
+      ],
+      "agent_autonomy": [
+        2,
+        2,
+        2
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Undersøkelse og tannhelsekontroll",
+            "time_share": 20,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Fjerne tannstein, behandle tannkjøtt og polere",
+            "time_share": 35,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Ta og vurdere røntgenbilder",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Veiledning om munnhygiene, kosthold og tobakk",
+            "time_share": 20,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Journalføring og administrasjon",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Forebyggende arbeid med skoler og institusjoner",
+            "time_share": 5,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 3,
+        "exposure_rationale": "Det meste av tiden går til behandling i munnen og samtaler med pasienter, som krever hender og tillit. KI kan hjelpe med å tolke røntgenbilder, finne hull og skrive journal.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan føre journal, sende innkallinger og forhåndsvurdere røntgenbilder. Behandling, lokalbedøvelse og veiledning av pasienter må tannpleieren gjøre selv med autorisasjon.",
+        "augment_share": 25,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Presis manuell behandling av tannkjøtt og tannstein",
+          "Motiverende samtale med pasienter",
+          "Arbeid med pasienter med spesielle behov"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "sykepleier",
+      "expected": [
+        3,
+        5
+      ],
+      "exposure": [
+        3,
+        4,
+        4
+      ],
+      "agent_autonomy": [
+        2,
+        2,
+        2
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Direkte pasientpleie, prosedyrer og legemidler",
+            "time_share": 35,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Observere og vurdere pasientens tilstand",
+            "time_share": 20,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Dokumentasjon og rapport",
+            "time_share": 15,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Koordinere tjenester og samarbeid med andre",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Veiledning av pasienter og pårørende",
+            "time_share": 15,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Fagutvikling og ledelse av team",
+            "time_share": 5,
+            "exposure": 4,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 3,
+        "exposure_rationale": "Pleie, prosedyrer og akutt vurdering ved sengen krever tilstedeværelse og står for det meste av tiden. KI kan skrive journal og rapport, varsle om forverring og hjelpe med koordinering og legemiddelkontroll, men tar ikke over pasientarbeidet.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan føre dokumentasjon, sette opp planer og koordinere avtaler. Omsorg, ansvar for sårbare pasienter og autorisasjonskrav gjør at sykepleieren må lede alt annet.",
+        "augment_share": 40,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Klinisk blikk og vurdering ved sengen",
+          "Håndtering av akutte situasjoner",
+          "Kommunikasjon med pasienter og pårørende i krise"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "politibetjent",
+      "expected": [
+        3,
+        5
+      ],
+      "exposure": [
+        3,
+        4,
+        4
+      ],
+      "agent_autonomy": [
+        2,
+        2,
+        2
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Patruljering og utrykning",
+            "time_share": 30,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Pågripelser og håndtering av konflikter",
+            "time_share": 10,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Etterforskning, avhør og bevisinnsamling",
+            "time_share": 20,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Rapportskriving og saksdokumentasjon",
+            "time_share": 20,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Trafikkontroller",
+            "time_share": 10,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Forebygging og kontakt med publikum",
+            "time_share": 10,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 3,
+        "exposure_rationale": "Patrulje, utrykning, pågripelser og kontroller krever fysisk nærvær og rask vurdering. KI kan skrive anmeldelser og rapporter, transkribere avhør og analysere bevis og data, så etterforskning og papirarbeid går raskere.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan utarbeide rapporter, sortere saksdokumenter og gjøre analyser. Myndighetsutøvelse, makt og juridisk ansvar må ligge hos politibetjenten.",
+        "augment_share": 35,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Konflikthåndtering og nedtrapping",
+          "Avhørsteknikk",
+          "Vurdering av farlige situasjoner i sanntid"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "veterinaer",
+      "expected": [
+        3,
+        5
+      ],
+      "exposure": [
+        4,
+        4,
+        4
+      ],
+      "agent_autonomy": [
+        3,
+        2,
+        2
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Klinisk undersøkelse og behandling av dyr",
+            "time_share": 40,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Diagnostikk med lab, røntgen og ultralyd",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Rådgivning til dyreeiere og forebygging",
+            "time_share": 15,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Journalføring og resept",
+            "time_share": 10,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Tilsyn og kontroll med mat og dyrevelferd",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Forvaltning, forskning og undervisning",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 4,
+        "exposure_rationale": "Undersøkelse, operasjoner og behandling av dyr i stall, merd og klinikk er fysisk arbeid som KI ikke gjør. KI er sterk på tolkning av bilder og prøvesvar, journal og råd, og forvaltning og forskning har mye skriftlig arbeid.",
+        "agent_autonomy": 3,
+        "agent_rationale": "En agent kan skrive journal, foreslå diagnoser og følge opp kunder. Behandling, rett til å skrive ut legemidler og ansvar for dyrevelferd krever veterinæren.",
+        "augment_share": 40,
+        "automate_share": 8,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Kirurgi og praktisk behandling av dyr",
+          "Klinisk vurdering i felt",
+          "Tillit hos dyreeiere og bønder"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "laerer",
+      "expected": [
+        5,
+        7
+      ],
+      "exposure": [
+        5,
+        5,
+        6
+      ],
+      "agent_autonomy": [
+        3,
+        3,
+        3
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Undervisning og klasseledelse",
+            "time_share": 40,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Planlegging og lage undervisningsopplegg",
+            "time_share": 15,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Vurdering, retting og tilbakemelding",
+            "time_share": 15,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Oppfølging av enkeltelever og sosialt miljø",
+            "time_share": 15,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Kontakt med foreldre og samarbeid med kolleger",
+            "time_share": 10,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Administrasjon og dokumentasjon",
+            "time_share": 5,
+            "exposure": 7,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 5,
+        "exposure_rationale": "KI kan lage undervisningsopplegg, rette og gi tilbakemelding på oppgaver og ta mye av papirarbeidet. Men det meste av tiden er undervisning, klasseledelse og oppfølging av elever i klasserommet, der læreren må være til stede.",
+        "agent_autonomy": 3,
+        "agent_rationale": "En agent kan planlegge, lage oppgaver, rette og skrive meldinger til hjem. Ansvaret for barn og unge, klasseledelse og relasjoner krever læreren.",
+        "augment_share": 50,
+        "automate_share": 8,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Klasseledelse",
+          "Relasjonsbygging med elever",
+          "Tilpasset opplæring for elever med ulike behov"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "regnskapsfoerer",
+      "expected": [
+        7,
+        9
+      ],
+      "exposure": [
+        8,
+        8,
+        8
+      ],
+      "agent_autonomy": [
+        6,
+        7,
+        7
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Bilagsføring og avstemming",
+            "time_share": 30,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Lønnskjøring og fakturering",
+            "time_share": 15,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Rapportering til myndigheter og årsoppgjør",
+            "time_share": 20,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Rådgivning og forklare økonomien for kunder",
+            "time_share": 20,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Budsjett og analyse",
+            "time_share": 10,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Kundekontakt og innhenting av underlag",
+            "time_share": 5,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 8,
+        "exposure_rationale": "Bilagsføring, avstemming, lønn og fakturering er digitale rutineoppgaver som KI og automatiske regnskapssystemer allerede gjør i stor grad. Årsoppgjør, rapporter og budsjett blir mye raskere, mens rådgivning og kundeforhold holder noe igjen.",
+        "agent_autonomy": 6,
+        "agent_rationale": "En agent kan føre regnskap, kjøre lønn og lage rapporter med mennesket som kontrollerer avvik. Autorisasjonskrav, ansvar for årsregnskap og rådgivning gjør at regnskapsføreren fortsatt signerer og håndterer unntak.",
+        "augment_share": 40,
+        "automate_share": 45,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Rådgivning om skatt og drift",
+          "Skjønn i vanskelige regnskapsspørsmål",
+          "Tillitsforhold til kunder"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "journalist",
+      "expected": [
+        6,
+        8
+      ],
+      "exposure": [
+        6,
+        6,
+        6
+      ],
+      "agent_autonomy": [
+        4,
+        4,
+        4
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Research og finne bakgrunnsinformasjon",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Intervjuer og observasjon i felt",
+            "time_share": 20,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Skrive og bearbeide saker",
+            "time_share": 25,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Kildepleie og kildekontakt",
+            "time_share": 10,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Produksjon av bilde, lyd og video",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Redaksjonelle vurderinger og presseetikk",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Notiser og rutinesaker",
+            "time_share": 5,
+            "exposure": 9,
+            "mode": "automatisere"
+          }
+        ],
+        "exposure": 6,
+        "exposure_rationale": "KI skriver utkast, oppsummerer dokumenter, transkriberer intervjuer og lager rutinesaker som resultater og børsnotiser. Intervjuer, kildepleie, arbeid i felt og presseetiske vurderinger krever journalisten.",
+        "agent_autonomy": 4,
+        "agent_rationale": "En agent kan lage notiser og saker fra data og gjøre mye research på egen hånd. Kildevern, kritisk vurdering og redaksjonelt ansvar etter Vær varsom-plakaten må ligge hos mennesker.",
+        "augment_share": 55,
+        "automate_share": 15,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Kildenettverk og tillit",
+          "Gravende journalistikk",
+          "Intervjuteknikk"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "oversetter",
+      "expected": [
+        8,
+        10
+      ],
+      "exposure": [
+        8,
+        9,
+        9
+      ],
+      "agent_autonomy": [
+        7,
+        7,
+        7
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Oversette fagtekster og tekniske dokumenter",
+            "time_share": 35,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Etterredigering av maskinoversatt tekst",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Oversette litteratur og kreative tekster",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Korrektur og terminologikontroll",
+            "time_share": 15,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Teksting og tolking",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Administrasjon, fakturering og markedsføring",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 8,
+        "exposure_rationale": "Maskinoversettelse og språkmodeller gjør allerede det meste av fag- og teknisk oversettelse, og oppdrag blir ofte etterredigering. Litteratur, tolking og statsautorisert oversettelse krever fortsatt menneskelig skjønn og ansvar.",
+        "agent_autonomy": 7,
+        "agent_rationale": "En agent kan oversette, kontrollere terminologi og levere ferdig tekst med bare stikkprøver for mye av markedet. Skjønnlitteratur, juridiske tekster med stempel og tolking holder en del igjen hos mennesker.",
+        "augment_share": 35,
+        "automate_share": 55,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Kulturforståelse og stilfølelse i litterære tekster",
+          "Statsautorisasjon og juridisk ansvar",
+          "Tolking i sanntid"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "grafisk-designer",
+      "expected": [
+        7,
+        9
+      ],
+      "exposure": [
+        7,
+        8,
+        8
+      ],
+      "agent_autonomy": [
+        5,
+        6,
+        6
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Kundemøter og forstå behov",
+            "time_share": 15,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Idéutvikling og skisser",
+            "time_share": 20,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Utvikle visuell identitet og konsept",
+            "time_share": 20,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Produksjon av materiell og maler i designverktøy",
+            "time_share": 25,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Tilpasse og oppdatere eksisterende design",
+            "time_share": 15,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Samarbeid med trykkeri og andre fag",
+            "time_share": 5,
+            "exposure": 4,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 7,
+        "exposure_rationale": "Bildegenerering og KI i designverktøy lager varianter, maler, tilpasninger og ferdig materiell på kort tid. Strategisk konseptarbeid, kundedialog og helhetlig merkevaretenkning holder en del av verdien hos designeren.",
+        "agent_autonomy": 5,
+        "agent_rationale": "En agent kan produsere og tilpasse materiell ut fra en designprofil uten mye hjelp. Kunderelasjonen, konseptvalg og kreativ ledelse krever fortsatt en designer som leder.",
+        "augment_share": 45,
+        "automate_share": 35,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Strategisk merkevaretenkning",
+          "Kreativ ledelse og konseptutvikling",
+          "Kundedialog og presentasjon"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "telefonselger",
+      "expected": [
+        8,
+        10
+      ],
+      "exposure": [
+        8,
+        8,
+        8
+      ],
+      "agent_autonomy": [
+        7,
+        7,
+        7
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Utgående salgssamtaler",
+            "time_share": 45,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Kundebehandling og kundestøtte",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Oppfølging av tilbud og eksisterende kunder",
+            "time_share": 15,
+            "exposure": 7,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Rapportering, e-post og tilbud",
+            "time_share": 15,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Produktopplæring",
+            "time_share": 5,
+            "exposure": 5,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 8,
+        "exposure_rationale": "Salgssamtaler etter manus, kundestøtte, e-post og tilbud er digitalt arbeid som talebaserte KI-agenter allerede kan gjøre. Noe salg til bedrifter og vanskelige kunder krever fortsatt menneskelig overtalelse.",
+        "agent_autonomy": 7,
+        "agent_rationale": "En taleagent kan ringe, svare på spørsmål, lage tilbud og logge salget med lite oppsyn. Regler for telefonsalg, kundenes motvilje mot robotsamtaler og større avtaler holder noe igjen hos mennesker.",
+        "augment_share": 30,
+        "automate_share": 55,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Relasjonsbygging med faste bedriftskunder",
+          "Håndtering av innvendinger",
+          "Salg av sammensatte tjenester"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "advokat",
+      "expected": [
+        6,
+        8
+      ],
+      "exposure": [
+        7,
+        7,
+        7
+      ],
+      "agent_autonomy": [
+        4,
+        4,
+        4
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Juridisk utredning og kildesøk",
+            "time_share": 25,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Utforme kontrakter, testamenter og andre dokumenter",
+            "time_share": 25,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Klientmøter og rådgivning",
+            "time_share": 20,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Forhandlinger og megling",
+            "time_share": 10,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Prosedyre i retten",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Administrasjon, timeføring og fakturering",
+            "time_share": 10,
+            "exposure": 8,
+            "mode": "automatisere"
+          }
+        ],
+        "exposure": 7,
+        "exposure_rationale": "Utredning av rettskilder, utkast til kontrakter og prosesskriv utgjør en stor del av tiden, og her gjør KI arbeidet mye raskere. Klientmøter, forhandlinger og prosedyre i retten krever fortsatt advokaten selv, så yrket blir sterkt endret, men ikke overtatt.",
+        "agent_autonomy": 4,
+        "agent_rationale": "En KI-agent kan lage utkast, finne rettspraksis og gjøre standardavtaler nesten alene. Advokaten har likevel det personlige ansvaret overfor klienten og retten, og forhandlinger og rettssaker krever et menneske som leder.",
+        "augment_share": 80,
+        "automate_share": 10,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Prosedyre og muntlig argumentasjon i retten",
+          "Forhandling og megling",
+          "Tillitsforhold til klienter",
+          "Strategisk juridisk skjønn i sammensatte saker"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "lege",
+      "expected": [
+        4,
+        6
+      ],
+      "exposure": [
+        5,
+        5,
+        5
+      ],
+      "agent_autonomy": [
+        3,
+        3,
+        3
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Samtale med og undersøkelse av pasienter",
+            "time_share": 30,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Diagnostisering og medisinske vurderinger",
+            "time_share": 20,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Behandling og prosedyrer",
+            "time_share": 15,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Journalføring og dokumentasjon",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Henvisninger, resepter og attester",
+            "time_share": 10,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Faglig oppdatering og samarbeid",
+            "time_share": 5,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 5,
+        "exposure_rationale": "Journalføring, henvisninger og attester kan i stor grad gjøres av KI, og beslutningsstøtte gjør diagnostikk raskere. Undersøkelse, behandling og samtaler med pasienter krever fortsatt legen til stede, så yrket er en blanding av tilstedeværelse og informasjonsarbeid.",
+        "agent_autonomy": 3,
+        "agent_rationale": "En agent kan skrive journalnotater, forberede henvisninger og foreslå diagnoser, men legen har autorisasjon og ansvar for alle medisinske beslutninger. Fysisk undersøkelse og behandling holder agentens rolle til administrasjon og støtte.",
+        "augment_share": 35,
+        "automate_share": 20,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Klinisk undersøkelse og praktiske prosedyrer",
+          "Samtale med pasienter i vanskelige situasjoner",
+          "Medisinsk skjønn i uklare tilfeller",
+          "Ansvar for behandlingsbeslutninger"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "frisoer",
+      "expected": [
+        0,
+        2
+      ],
+      "exposure": [
+        2,
+        2,
+        2
+      ],
+      "agent_autonomy": [
+        1,
+        1,
+        1
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Klipping av hår og skjegg",
+            "time_share": 40,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Farging og kjemiske behandlinger",
+            "time_share": 25,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Kundesamtale og råd om hår og stil",
+            "time_share": 15,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Timebestilling og kasse",
+            "time_share": 10,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Markedsføring og sosiale medier",
+            "time_share": 5,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Varebestilling og renhold",
+            "time_share": 5,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Klipping, farging og forming av hår er håndarbeid med kunden i stolen, og KI endrer lite her. KI påvirker mest timebestilling, kasse og markedsføring, som er en liten del av arbeidsdagen.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En agent kan ta seg av timebestilling, påminnelser og innlegg på sosiale medier. Selve frisørarbeidet krever hender og nærvær, så det er nesten ingenting av kjernen en agent kan gjøre.",
+        "augment_share": 20,
+        "automate_share": 10,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Klippe- og fargeteknikk",
+          "Kundeforståelse og stilrådgivning",
+          "Kjemikaliehåndtering og hodebunnspleie"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "kokk",
+      "expected": [
+        1,
+        3
+      ],
+      "exposure": [
+        2,
+        2,
+        2
+      ],
+      "agent_autonomy": [
+        1,
+        1,
+        2
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Tilberede retter og gjøre klar for servering",
+            "time_share": 55,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Forberede og behandle råvarer",
+            "time_share": 15,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Menyplanlegging og priskalkyle",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Innkjøp og lager",
+            "time_share": 8,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Mattrygghet og internkontroll",
+            "time_share": 7,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Renhold av kjøkken",
+            "time_share": 5,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Det meste av tiden går til matlaging og behandling av råvarer, som er praktisk arbeid KI ikke gjør. KI kan hjelpe med menyplanlegging, kalkyler, innkjøp og dokumentasjon av mattrygghet, men det er en liten del av jobben.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En agent kan foreslå menyer, regne ut priser og bestille varer, men kan ikke lage maten. Kjøkkenroboter brukes bare i liten grad i vanlig drift, så agentens rolle blir administrativ.",
+        "augment_share": 25,
+        "automate_share": 0,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Håndlag og tilberedningsteknikk",
+          "Smakssans og kreativitet med råvarer",
+          "Kunnskap om allergener og mattrygghet"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "barnehagelaerer",
+      "expected": [
+        2,
+        4
+      ],
+      "exposure": [
+        2,
+        3,
+        2
+      ],
+      "agent_autonomy": [
+        1,
+        1,
+        1
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Lek, omsorg og samvær med barna",
+            "time_share": 40,
+            "exposure": 0,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Pedagogisk planlegging",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Dokumentasjon og vurdering av barnas utvikling",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Samarbeid og samtaler med foreldre",
+            "time_share": 15,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Veiledning og ledelse av ansatte",
+            "time_share": 15,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Møter og administrasjon",
+            "time_share": 5,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Det meste av tiden går til omsorg, lek og samvær med barna, og til samarbeid med foreldre og kolleger, som krever nærvær. KI kan hjelpe med planer, dokumentasjon og administrasjon, men det er en mindre del av arbeidet.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En agent kan lage utkast til planer, månedsbrev og rapporter. Omsorgen for barna, foreldresamtaler og ledelse av ansatte må et menneske stå for.",
+        "augment_share": 30,
+        "automate_share": 0,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Omsorg og relasjonsbygging med barn",
+          "Vanskelige samtaler med foreldre",
+          "Pedagogisk ledelse av personalet"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "revisor",
+      "expected": [
+        7,
+        9
+      ],
+      "exposure": [
+        7,
+        7,
+        7
+      ],
+      "agent_autonomy": [
+        5,
+        5,
+        5
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Dataanalyse og testing av transaksjoner",
+            "time_share": 30,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Dokumentasjon av revisjonshandlinger",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Risikovurderinger og faglige vurderinger",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Møter og dialog med kundens ledelse",
+            "time_share": 15,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Revisjonsberetning og rapportering",
+            "time_share": 10,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Ledelse av revisjonsteam",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 7,
+        "exposure_rationale": "Testing av transaksjoner, analyse og dokumentasjon av revisjonshandlinger er digitalt arbeid der KI allerede gjør mye, og som tar en stor del av tiden. Faglige vurderinger, dialog med ledelsen og det lovpålagte ansvaret for beretningen holder igjen.",
+        "agent_autonomy": 5,
+        "agent_rationale": "En agent kan gjennomgå alle transaksjoner, finne avvik og skrive utkast til arbeidspapirer og beretning. Revisor har likevel personlig ansvar og må være uavhengig, så et menneske må lede og signere.",
+        "augment_share": 45,
+        "automate_share": 30,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Faglig skjønn om vesentlighet og risiko",
+          "Krevende samtaler med ledelsen",
+          "Kunnskap om regelverk og standarder",
+          "Ledelse av revisjonsteam"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "sekretaer",
+      "expected": [
+        7,
+        9
+      ],
+      "exposure": [
+        8,
+        8,
+        8
+      ],
+      "agent_autonomy": [
+        7,
+        7,
+        7
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Skrive brev, referater og dokumenter",
+            "time_share": 25,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Behandle e-post og innkommende post",
+            "time_share": 20,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Telefon og mottak av besøkende",
+            "time_share": 15,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Booke møter og reiser",
+            "time_share": 20,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Organisere arrangementer",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Arkiv, registrering og enkelt regnskap",
+            "time_share": 10,
+            "exposure": 8,
+            "mode": "automatisere"
+          }
+        ],
+        "exposure": 8,
+        "exposure_rationale": "Det meste av arbeidet er skriving, e-post, møtebooking og arkiv, som KI og digitale assistenter nå gjør godt. Mottak av folk og praktisk tilrettelegging av arrangementer er det som krever et menneske.",
+        "agent_autonomy": 7,
+        "agent_rationale": "En agent kan svare på e-post, sette opp møter, bestille reiser og skrive referater med lite tilsyn. Et menneske trengs mest for unntak, personlig service og praktiske oppgaver på kontoret.",
+        "augment_share": 25,
+        "automate_share": 75,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Personlig service og vertskap",
+          "Oversikt og praktisk problemløsning",
+          "Fagkunnskap innen helse eller jus"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "lastebilsjaafoer",
+      "expected": [
+        2,
+        5
+      ],
+      "exposure": [
+        2,
+        2,
+        2
+      ],
+      "agent_autonomy": [
+        2,
+        1,
+        1
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 1,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Kjøring av lastebil",
+            "time_share": 60,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Lasting, lossing og sikring av last",
+            "time_share": 15,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Daglig ettersyn og enkelt vedlikehold",
+            "time_share": 8,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Planlegging av transportoppdrag og ruter",
+            "time_share": 7,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Fraktbrev og dokumentasjon",
+            "time_share": 5,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Service og kontakt med kunder",
+            "time_share": 5,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          }
+        ],
+        "exposure": 2,
+        "exposure_rationale": "Kjøring, lasting og sikring av last er praktisk arbeid i skiftende trafikk og føre, og selvkjørende lastebiler er ikke i vanlig bruk på norske veier. KI påvirker mest ruteplanlegging og dokumentasjon av fraktbrev, som tar lite tid.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan planlegge ruter, følge kjøre- og hviletid og håndtere fraktpapirer. Selve kjøringen og arbeidet med lasten må sjåføren gjøre.",
+        "augment_share": 7,
+        "automate_share": 5,
+        "horizon": "5-10 år",
+        "protective_skills": [
+          "Sikker kjøring under vanskelige vei- og føreforhold",
+          "Lastsikring og kranbruk",
+          "Håndtering av farlig gods"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "psykolog",
+      "expected": [
+        3,
+        6
+      ],
+      "exposure": [
+        4,
+        4,
+        4
+      ],
+      "agent_autonomy": [
+        2,
+        2,
+        2
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Terapisamtaler med pasienter",
+            "time_share": 45,
+            "exposure": 3,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Utredning, testing og diagnostikk",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Journalføring",
+            "time_share": 15,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Veiledning av helsepersonell og pårørende",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Kurs og organisasjonsutvikling",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Forskning",
+            "time_share": 5,
+            "exposure": 7,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 4,
+        "exposure_rationale": "Terapisamtalene tar mest tid og bygger på tillit og nærvær, så KI hjelper mest med forberedelse og oppfølging. Journalføring og tolkning av tester kan i stor grad gjøres med KI, men krav til autorisasjon og ansvar holder resten hos psykologen.",
+        "agent_autonomy": 2,
+        "agent_rationale": "En agent kan skrive journalnotater, skåre tester og lage kursmateriell. Behandling av sårbare mennesker krever en ansvarlig psykolog, så agenten blir mest et administrativt hjelpemiddel.",
+        "augment_share": 75,
+        "automate_share": 15,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Terapeutisk allianse og tillit",
+          "Klinisk skjønn ved alvorlige lidelser",
+          "Krisehåndtering",
+          "Veiledning av familie og nettverk"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "arkitekt",
+      "expected": [
+        6,
+        8
+      ],
+      "exposure": [
+        6,
+        6,
+        6
+      ],
+      "agent_autonomy": [
+        4,
+        4,
+        4
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Skisser og konseptutvikling",
+            "time_share": 25,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Tegning og modellering i BIM",
+            "time_share": 25,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Regelverk, planer og byggesøknader",
+            "time_share": 10,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Prosessledelse og møter med oppdragsgiver",
+            "time_share": 20,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Befaring og oppfølging på byggeplass",
+            "time_share": 10,
+            "exposure": 2,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Visualisering og presentasjoner",
+            "time_share": 10,
+            "exposure": 9,
+            "mode": "automatisere"
+          }
+        ],
+        "exposure": 6,
+        "exposure_rationale": "Skisser, tegninger, modellering og visualiseringer er digitalt arbeid der KI-verktøy blir stadig sterkere og sparer mye tid. Prosessledelse, medvirkning og befaringer krever arkitekten selv, så yrket blir sterkt endret, men ikke overtatt.",
+        "agent_autonomy": 4,
+        "agent_rationale": "En agent kan lage alternativer, tegningsunderlag, visualiseringer og sjekke regelverk mot planene. Arkitekten leder prosessen, tar de faglige valgene og har ansvar overfor oppdragsgiver og myndigheter.",
+        "augment_share": 50,
+        "automate_share": 20,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Estetisk og romlig skjønn",
+          "Ledelse av tverrfaglige prosesser",
+          "Forståelse av sted, materialer og bruk"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "service-og-administrasjonsmedarbeider",
+      "expected": [
+        7,
+        9
+      ],
+      "exposure": [
+        8,
+        8,
+        8
+      ],
+      "agent_autonomy": [
+        7,
+        7,
+        7
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Besvare e-post og telefoner",
+            "time_share": 20,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Post og arkiv",
+            "time_share": 10,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Kundebehandling og brukerstøtte",
+            "time_share": 20,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Enkel saksbehandling",
+            "time_share": 15,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Registrering av fakturaer, timelister og lønn",
+            "time_share": 15,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Vedlikehold av nettsider og digitale plattformer",
+            "time_share": 5,
+            "exposure": 8,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Planlegge arrangementer og kurs",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Prosjektarbeid",
+            "time_share": 5,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 8,
+        "exposure_rationale": "Nesten alt arbeidet er rutinepreget digital behandling av e-post, arkiv, fakturaer og enkle saker, som KI og agenter allerede gjør godt. Kundebehandling og arrangementer har mer menneskelig kontakt og endres mindre.",
+        "agent_autonomy": 7,
+        "agent_rationale": "En agent kan besvare henvendelser, registrere fakturaer og timelister og behandle enkle saker med lett tilsyn. Et menneske trengs for unntak, vanskelige kunder og praktisk tilrettelegging.",
+        "augment_share": 40,
+        "automate_share": 60,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Service og håndtering av vanskelige kunder",
+          "Kunnskap om regelverk i egen bransje",
+          "Bruk og styring av KI-verktøy"
+        ],
+        "confidence": "middels"
+      }
+    },
+    {
+      "slug": "kunderaadgiver-i-bank",
+      "expected": [
+        6,
+        8
+      ],
+      "exposure": [
+        7,
+        7,
+        7
+      ],
+      "agent_autonomy": [
+        6,
+        6,
+        6
+      ],
+      "exposure_spread": 0,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Behandle og vurdere lånesøknader",
+            "time_share": 25,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Råd om sparing og forsikring",
+            "time_share": 25,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Salg og kundemøter",
+            "time_share": 20,
+            "exposure": 4,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Veilede kunder i digitale tjenester",
+            "time_share": 10,
+            "exposure": 7,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Dokumentasjon og etterlevelse av regelverk",
+            "time_share": 10,
+            "exposure": 8,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Økonomiplanlegging med kunder",
+            "time_share": 10,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 7,
+        "exposure_rationale": "Lånebehandling, kredittvurdering og dokumentasjon er i stor grad digitalisert og automatiseres raskt i norske banker. Rådgivning og salg i møte med kunden krever fortsatt et menneske, men KI gjør forberedelsene mye raskere.",
+        "agent_autonomy": 6,
+        "agent_rationale": "En agent kan behandle standard lånesøknader, svare på spørsmål og foreslå spareprodukter, og bankene bruker dette alt. Autorisasjonskrav og komplekse kundesaker gjør at et menneske fortsatt kontrollerer og tar unntakene.",
+        "augment_share": 55,
+        "automate_share": 45,
+        "horizon": "0-2 år",
+        "protective_skills": [
+          "Tillit og langsiktige kunderelasjoner",
+          "Skjønn i sammensatte kredittsaker",
+          "Autorisert finansiell rådgivning"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "prest",
+      "expected": [
+        2,
+        4
+      ],
+      "exposure": [
+        3,
+        3,
+        2
+      ],
+      "agent_autonomy": [
+        1,
+        1,
+        1
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Gudstjenester og kirkelige handlinger",
+            "time_share": 35,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Sjelesorg og fortrolige samtaler",
+            "time_share": 25,
+            "exposure": 1,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Forberede prekener og taler",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Trosopplæring og menighetsarbeid",
+            "time_share": 10,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Administrasjon og møter i råd og utvalg",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 3,
+        "exposure_rationale": "Gudstjenester, dåp, vielser, begravelser og sjelesorg krever presten personlig og endres lite av KI. KI kan hjelpe med å forberede prekener og taler og med administrasjon.",
+        "agent_autonomy": 1,
+        "agent_rationale": "En agent kan lage utkast til taler og ta seg av møtereferater og planlegging. Ritualer og samtaler med mennesker i sorg og krise kan ikke overlates til en agent.",
+        "augment_share": 30,
+        "automate_share": 0,
+        "horizon": "over 10 år",
+        "protective_skills": [
+          "Sjelesorg og nærvær i krise og sorg",
+          "Leding av ritualer og gudstjenester",
+          "Tillit i lokalsamfunnet"
+        ],
+        "confidence": "høy"
+      }
+    },
+    {
+      "slug": "bibliotekar",
+      "expected": [
+        5,
+        7
+      ],
+      "exposure": [
+        6,
+        5,
+        5
+      ],
+      "agent_autonomy": [
+        4,
+        4,
+        4
+      ],
+      "exposure_spread": 1,
+      "agent_spread": 0,
+      "outside_anchor": false,
+      "needs_review": 0,
+      "example": {
+        "tasks": [
+          {
+            "task": "Informasjonssøk og veiledning av brukere",
+            "time_share": 25,
+            "exposure": 7,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Katalogisering og metadata",
+            "time_share": 15,
+            "exposure": 9,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Formidling, arrangementer og utstillinger",
+            "time_share": 20,
+            "exposure": 3,
+            "mode": "lite_paavirket"
+          },
+          {
+            "task": "Innkjøp og samlingsutvikling",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "forsterke"
+          },
+          {
+            "task": "Utlån og skranke",
+            "time_share": 15,
+            "exposure": 6,
+            "mode": "automatisere"
+          },
+          {
+            "task": "Opplæring i informasjonskompetanse og kildekritikk",
+            "time_share": 10,
+            "exposure": 5,
+            "mode": "forsterke"
+          }
+        ],
+        "exposure": 6,
+        "exposure_rationale": "Søk etter informasjon, katalogisering og utlån er arbeid der KI og selvbetjening tar over mye. Formidling, arrangementer og møtet med brukerne i biblioteket krever fortsatt bibliotekaren.",
+        "agent_autonomy": 4,
+        "agent_rationale": "En agent kan katalogisere, svare på enkle spørsmål og foreslå innkjøp. Bibliotekaren leder formidlingen, arrangementene og veiledningen av brukerne.",
+        "augment_share": 50,
+        "automate_share": 30,
+        "horizon": "2-5 år",
+        "protective_skills": [
+          "Litteraturformidling og arrangementer",
+          "Veiledning i kildekritikk",
+          "Kunnskap om lokale brukere og deres behov"
+        ],
+        "confidence": "middels"
+      }
+    }
+  ]
+}

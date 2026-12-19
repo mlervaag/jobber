@@ -301,12 +301,16 @@ a:hover { text-decoration: underline; }
   <h3>Metode og forbehold</h3>
   <p>
     Hvert yrke er scoret p&aring; en skala fra 0 (minimal eksponering) til 10 (maksimal)
-    av en <span id="aModel">KI-modell (OpenAI GPT)</span>, basert p&aring; yrkesbeskrivelser fra
+    av en <span id="aModel">KI-modell (Anthropic Claude Opus 5.5)</span>, basert p&aring; yrkesbeskrivelser fra
     <a href="https://utdanning.no">utdanning.no</a>.
     Scoringen vurderer hvor stor andel av arbeidet som kan ber&oslash;res av
     spr&aring;kmodeller og KI-verkt&oslash;y. I tillegg er hvert yrke scoret p&aring;
     <strong>agentrisiko</strong> (0&ndash;10): kan en KI-agent gj&oslash;re jobben alene,
-    eller bare assistere? Agentscorene er QA-validert av GPT-5.4.
+    eller bare assistere? Begge scorene settes i samme vurdering: modellen deler f&oslash;rst yrket inn i
+    4&ndash;8 kjerneoppgaver med andel av arbeidstiden, vurderer hver oppgave, og lar yrkesscoren
+    ta utgangspunkt i det tidsvektede snittet. Metoden ble kalibrert p&aring; 28 kjente yrker i tre
+    uavhengige kj&oslash;ringer f&oslash;r alle yrkene ble scoret, og hver hovedgruppe er deretter
+    kvalitetskontrollert samlet, slik at yrker som skiller seg ut, er vurdert p&aring; nytt.
     Tiln&aelig;rmingen er inspirert av
     <a href="https://github.com/karpathy/2025-ai-job-exposure">Andrej Karpathys AI Job Exposure-analyse</a>,
     tilpasset norske yrker med data fra utdanning.no og SSB.
