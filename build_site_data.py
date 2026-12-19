@@ -48,6 +48,57 @@ def load_vacancy_data():
     return vacancies
 
 
+PROFILE_FIELDS = ("women_share", "growth_10y", "age_55_share", "age_under_40_share")
+
+
+def load_profile():
+    """SSB profile per STYRK code and per region (fetch_ssb_profile.py), or empty."""
+    if not os.path.exists("ssb_profile.json"):
+        print("  No ssb_profile.json found — skipping sex, age, growth and regions.")
+        return {}, {}, {}
+    with open("ssb_profile.json", encoding="utf-8") as f:
+        profile = json.load(f)
+    return profile.get("occupations", {}), profile.get("regions", {}), profile.get("years", {})
+
+
+def build_regions_json(data, regions, years):
+    """Estimate AI exposure per county and municipality from its occupational mix.
+
+    SSB publishes employment by municipality only for STYRK main groups, so each
+    region gets the national employment-weighted exposure of each main group,
+    weighted by how many residents work in that group. This shows how the mix
+    of jobs differs between places, not differences within an occupation.
+    """
+    if not regions:
+        return
+    group_sum, group_jobs = {}, {}
+    for d in data:
+        code = d.get("_styrk") or ""
+        if not code or d.get("exposure") is None or not d.get("jobs"):
+            continue
+        g = "3_01-03" if code[0] in "03" else code[0]
+        group_sum[g] = group_sum.get(g, 0) + d["exposure"] * d["jobs"]
+        group_jobs[g] = group_jobs.get(g, 0) + d["jobs"]
+    group_exp = {g: group_sum[g] / group_jobs[g] for g in group_sum}
+
+    out = []
+    for code, r in regions.items():
+        known = {g: n for g, n in r["by_group"].items() if g in group_exp}
+        total = sum(known.values())
+        if total < 200:
+            continue
+        exposure = sum(group_exp[g] * n for g, n in known.items()) / total
+        high = sum(n for g, n in known.items() if group_exp[g] >= 5.5) / total
+        out.append({"code": code, "name": r["name"].split(" - ")[0], "level": r["level"],
+                    "employed": int(total), "exposure": round(exposure, 2),
+                    "share_knowledge_groups": round(high, 3)})
+    out.sort(key=lambda x: -x["exposure"])
+    with open("site/regions.json", "w", encoding="utf-8") as f:
+        json.dump({"year": years.get("region_year"), "group_exposure": {g: round(v, 2) for g, v in sorted(group_exp.items())},
+                   "regions": out}, f, ensure_ascii=False)
+    print(f"Wrote {len(out)} regions to site/regions.json")
+
+
 def build_industries_json():
     """Build site/industries.json from SSB business data and industry scores."""
     if not os.path.exists("ssb_business_data.json"):
@@ -147,6 +198,8 @@ def main():
             if slug and codes:
                 styrk_lookup[slug] = codes
 
+    profile, regions, years = load_profile()
+
     # Load agent autonomy scores
     agent_scores = {}
     if os.path.exists("agent_scores.json"):
@@ -183,6 +236,12 @@ def main():
         if agent_qa_from is not None:
             entry["agent_qa_from"] = agent_qa_from
 
+        # Who works in the occupation (SSB, matched on the occupation's STYRK code)
+        prof = profile.get(row.get("styrk_code") or "", {})
+        for key in PROFILE_FIELDS:
+            if key in prof:
+                entry[key] = prof[key]
+
         # Add vacancy count from NAV data (match via STYRK codes)
         if vacancies and slug in styrk_lookup:
             vac_count = 0
@@ -191,9 +250,13 @@ def main():
             if vac_count > 0:
                 entry["vacancies"] = vac_count
 
+        entry["_styrk"] = row.get("styrk_code") or ""
         data.append(entry)
 
     os.makedirs("site", exist_ok=True)
+    build_regions_json(data, regions, years)
+    for entry in data:
+        del entry["_styrk"]
     with open("site/data.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
 
@@ -204,6 +267,7 @@ def main():
     with_vac = sum(1 for d in data if d.get("vacancies"))
     print(f"With agent autonomy: {with_agent}")
     print(f"With vacancy data: {with_vac}")
+    print(f"With SSB profile (sex/age/growth): {sum(1 for d in data if 'women_share' in d)}")
 
     # Build industries data
     print("\nBuilding industries data...")

@@ -18,6 +18,7 @@ uv sync                                # Install dependencies
 uv run python fetch_occupations.py      # utdanning.no → yrker.json
 uv run python fetch_styrk.py            # SSB Klass → styrk_categories.json
 uv run python fetch_ssb.py              # SSB wages & employment → ssb_data.json
+uv run python fetch_ssb_profile.py      # SSB gender/age/10-year growth + county/municipality mix → ssb_profile.json
 uv run python fetch_students.py         # SSB student enrollment → students_data.json (not used by the site)
 uv run python fetch_nav.py              # NAV job vacancies → nav_data.json (optional)
 uv run python build_data.py             # Combine sources → yrker.csv
@@ -28,7 +29,7 @@ uv run python fetch_ssb_business.py     # SSB industry data → ssb_business_dat
 uv run python score_industries.py       # LLM: industry disruption → industry_scores.json
 uv run python build_site_data.py        # Merge → site/data.json + site/industries.json
 uv run python make_prompt.py            # prompt.md for LLM analysis
-uv run python build_pages.py            # site/yrke/<slug>/ pages, A–Z index, sitemap.xml, robots.txt
+uv run python build_pages.py            # site/yrke/<slug>/ pages, A–Z index, /kommune/, sitemap.xml, robots.txt
 uv run python validate_data.py          # Sanity-check site data
 ```
 
@@ -52,6 +53,7 @@ cd site && python -m http.server 8000
 utdanning.no API → fetch_occupations.py → yrker.json (~600 occupations)
 SSB Klass API    → fetch_styrk.py       → styrk_categories.json
 SSB StatBank     → fetch_ssb.py         → ssb_data.json (wages + employment)
+SSB StatBank     → fetch_ssb_profile.py → ssb_profile.json (gender, age, growth, regions)
 NAV Feed API     → fetch_nav.py         → nav_data.json (optional)
                                           ↓
                    build_data.py        → yrker.csv (joined via STYRK-08 codes)
@@ -83,6 +85,10 @@ Replaces score.py + score_agents.py + qa_agents.py for new runs (those stay for 
 ### Occupation pages (`build_pages.py`)
 
 Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs. Share images (`site/og/<slug>.png`, 1200×630) come from `build_og.py` (Pillow, `--group og`, fonts in `assets/fonts/`); they are not checked in CI, so rerun it when scores or titles change.
+
+### SSB profile and regions
+
+`fetch_ssb_profile.py` reads table 12542 (women share, 10-year growth, 2015→2025), 11658 (share aged 55+ / under 40, latest quarter) and 11619 (employed by residence × 1-digit STYRK group, counties and municipalities). `build_site_data.py` adds those fields to `site/data.json` per STYRK code and writes `site/regions.json`: a region's exposure is the national employment-weighted exposure of each 1-digit group, weighted by the region's group mix (so it reflects occupational mix only, not local scores). `build_pages.py` shows the profile as "Hvem jobber som …" and renders `/kommune/`. Small cells are suppressed (thresholds in the script).
 
 ### Frontend (`site/index.html`)
 

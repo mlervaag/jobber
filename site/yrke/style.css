@@ -23,6 +23,9 @@ strong { color:var(--fg); font-weight:600; }
 .scale-labels { display:flex; justify-content:space-between; font-size:11px; color:var(--fg3); }
 .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; margin-top:16px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .stat { background:var(--bg); padding:14px 16px; }
+.stats-3 { grid-template-columns:repeat(3,1fr); }
+.stats-2 { grid-template-columns:repeat(2,1fr); }
+.stats-1 { grid-template-columns:1fr; }
 .stat b { display:block; font-size:17px; font-weight:600; font-variant-numeric:tabular-nums; }
 .stat span { font-size:12px; color:var(--fg3); }
 .rank { margin-top:18px; font-size:15px; color:var(--fg2); }
@@ -54,11 +57,20 @@ strong { color:var(--fg); font-weight:600; }
 .az li { font-size:14px; padding:3px 0; display:flex; justify-content:space-between; gap:8px; }
 .az li a { color:var(--fg); }
 .az li span { color:var(--fg3); font-variant-numeric:tabular-nums; font-size:12px; }
+.rlist { list-style:none; border-top:1px solid var(--line); }
+.rlist li { display:grid; grid-template-columns:32px minmax(110px,1fr) 2fr 44px; gap:2px 12px; align-items:center; padding:10px 2px; border-bottom:1px solid var(--line); font-size:14px; }
+.rlist .rk { color:var(--fg3); font-size:12px; font-variant-numeric:tabular-nums; }
+.rlist .nm { font-weight:500; }
+.rlist .bar { height:8px; background:rgba(255,255,255,0.04); border-radius:4px; overflow:hidden; }
+.rlist .bar i { display:block; height:100%; border-radius:4px; }
+.rlist .v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.rlist .sub { grid-column:2 / -1; font-size:12px; color:var(--fg3); }
 #filter { width:100%; font:inherit; font-size:15px; padding:11px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.1); background:var(--bg2); color:var(--fg); margin-bottom:8px; }
 @media (max-width:600px) {
   h1 { font-size:25px; }
   .hero { grid-template-columns:1fr; gap:14px; }
   .big { font-size:52px; }
-  .stats { grid-template-columns:repeat(2,1fr); }
+  .stats, .stats-3 { grid-template-columns:repeat(2,1fr); }
+  .stats-3 > :last-child:nth-child(odd) { grid-column:1 / -1; }
   .az { columns:1; }
 }

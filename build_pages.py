@@ -209,6 +209,9 @@ strong { color:var(--fg); font-weight:600; }
 .scale-labels { display:flex; justify-content:space-between; font-size:11px; color:var(--fg3); }
 .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; margin-top:16px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .stat { background:var(--bg); padding:14px 16px; }
+.stats-3 { grid-template-columns:repeat(3,1fr); }
+.stats-2 { grid-template-columns:repeat(2,1fr); }
+.stats-1 { grid-template-columns:1fr; }
 .stat b { display:block; font-size:17px; font-weight:600; font-variant-numeric:tabular-nums; }
 .stat span { font-size:12px; color:var(--fg3); }
 .rank { margin-top:18px; font-size:15px; color:var(--fg2); }
@@ -240,12 +243,21 @@ strong { color:var(--fg); font-weight:600; }
 .az li { font-size:14px; padding:3px 0; display:flex; justify-content:space-between; gap:8px; }
 .az li a { color:var(--fg); }
 .az li span { color:var(--fg3); font-variant-numeric:tabular-nums; font-size:12px; }
+.rlist { list-style:none; border-top:1px solid var(--line); }
+.rlist li { display:grid; grid-template-columns:32px minmax(110px,1fr) 2fr 44px; gap:2px 12px; align-items:center; padding:10px 2px; border-bottom:1px solid var(--line); font-size:14px; }
+.rlist .rk { color:var(--fg3); font-size:12px; font-variant-numeric:tabular-nums; }
+.rlist .nm { font-weight:500; }
+.rlist .bar { height:8px; background:rgba(255,255,255,0.04); border-radius:4px; overflow:hidden; }
+.rlist .bar i { display:block; height:100%; border-radius:4px; }
+.rlist .v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.rlist .sub { grid-column:2 / -1; font-size:12px; color:var(--fg3); }
 #filter { width:100%; font:inherit; font-size:15px; padding:11px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.1); background:var(--bg2); color:var(--fg); margin-bottom:8px; }
 @media (max-width:600px) {
   h1 { font-size:25px; }
   .hero { grid-template-columns:1fr; gap:14px; }
   .big { font-size:52px; }
-  .stats { grid-template-columns:repeat(2,1fr); }
+  .stats, .stats-3 { grid-template-columns:repeat(2,1fr); }
+  .stats-3 > :last-child:nth-child(odd) { grid-column:1 / -1; }
   .az { columns:1; }
 }
 """
@@ -313,7 +325,7 @@ FOOT = f"""<footer class="foot">
 <p>Scorene er anslag laget av en KI-modell ut fra yrkesbeskrivelsen på utdanning.no. De sier noe om hvor mye
 KI kan endre arbeidsoppgavene, ikke om jobben forsvinner. Lønn og sysselsetting er fra SSB.
 <a href="/about.html">Les om metoden</a>.</p>
-<p><a href="/">KI-trusselen</a> · <a href="/yrke/">Alle yrker</a> ·
+<p><a href="/">KI-trusselen</a> · <a href="/yrke/">Alle yrker</a> · <a href="/kommune/">Fylker og kommuner</a> ·
 <a href="https://github.com/mlervaag/jobber">Kildekode</a></p>
 </footer>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -343,6 +355,33 @@ def neighbour_list(items, me):
             f'<span class="s">{score_pill(o["exposure"])}</span></a></li>'
         )
     return '<ul class="list">' + "".join(rows) + "</ul>"
+
+
+def pct(x):
+    return f"{round(x * 100)}{NBSP}%"
+
+
+def people_section(d, noun):
+    """Who works in the occupation, from SSB (fetch_ssb_profile.py)."""
+    cells, notes = [], []
+    if "women_share" in d:
+        cells.append((pct(d["women_share"]), "kvinner"))
+    if "age_55_share" in d:
+        cells.append((pct(d["age_55_share"]), "er 55 år eller eldre"))
+        if d["age_55_share"] >= 0.3:
+            notes.append("Mange nærmer seg pensjonsalder, så en del av omstillingen kan skje ved at færre "
+                         "nye ansettes, heller enn at folk mister jobben.")
+    if "growth_10y" in d:
+        g = d["growth_10y"]
+        sign = "+" if g > 0 else "−" if g < 0 else ""
+        cells.append((f"{sign}{round(abs(g) * 100)}{NBSP}%", "endring i antall sysselsatte siste ti år"))
+    if not cells:
+        return ""
+    stats = "".join(f'<div class="stat"><b>{v}</b><span>{esc(label)}</span></div>' for v, label in cells)
+    note = f'<p class="note">{" ".join(notes)}</p>' if notes else ""
+    return (f'<h2>Hvem jobber som {esc(noun)}?</h2>'
+            f'<div class="stats stats-{len(cells)}">{stats}</div>{note}'
+            f'<p class="note">Kilde: SSB, registerbasert sysselsetting. Gjelder yrkeskoden yrket er koblet til.</p>')
 
 
 def occupation_page(d, info, ctx):
@@ -390,6 +429,8 @@ def occupation_page(d, info, ctx):
 
     similar_html = neighbour_list(ctx["similar"][slug], d)
 
+    people = people_section(d, noun)
+
     pay_label = fmt_pay(d["pay"]) if d["pay"] else "—"
     jobs_label = fmt_int(d["jobs"]) if d["jobs"] else "—"
 
@@ -416,6 +457,8 @@ def occupation_page(d, info, ctx):
   <div class="stat"><b style="color:{css_rgb(agent_rgb(agent))}">{agent}/10</b><span>Agentrisiko</span></div>
 </div>
 <p class="rank">{rank}</p>
+
+{people}
 
 <h2>Hvorfor {exp} av 10?</h2>
 <div class="card">
@@ -482,6 +525,60 @@ def index_page(occupations):
 """
 
 
+def region_page(regions_doc):
+    """/kommune/: estimated AI exposure for each county and municipality."""
+    url = f"{SITE_URL}/kommune/"
+    regions = regions_doc["regions"]
+    year = regions_doc.get("year") or ""
+    counties = sorted((r for r in regions if r["level"] == "fylke"), key=lambda r: -r["exposure"])
+    munis = sorted((r for r in regions if r["level"] == "kommune"), key=lambda r: -r["exposure"])
+    lo = min(r["exposure"] for r in regions)
+    hi = max(r["exposure"] for r in regions)
+
+    def row(r, rank=None):
+        width = 8 + 92 * (r["exposure"] - lo) / ((hi - lo) or 1)
+        rgb = exposure_rgb(r["exposure"])
+        num = f"{r['exposure']:.1f}".replace(".", ",")
+        rk = f'<span class="rk">{rank}</span>' if rank else ""
+        return (f'<li data-t="{esc(r["name"].lower())}">{rk}<span class="nm">{esc(r["name"])}</span>'
+                f'<span class="bar"><i style="width:{width:.0f}%;background:{css_rgb(rgb)}"></i></span>'
+                f'<span class="v">{num}</span>'
+                f'<span class="sub">{fmt_int(r["employed"])} sysselsatte · '
+                f'{round(r["share_knowledge_groups"] * 100)}{NBSP}% i kontor- og kunnskapsyrker</span></li>')
+
+    top, bottom = munis[0], munis[-1]
+    return head("Hvor utsatt er jobbene der du bor? – KI-trusselen",
+                "Anslått KI-eksponering for jobbene i alle norske fylker og kommuner, ut fra hvilke yrker innbyggerne har.",
+                url, "website") + f"""<body>
+<main class="page">
+<nav class="crumbs"><a href="/">KI-trusselen</a> / Fylker og kommuner</nav>
+<h1>Hvor utsatt er jobbene der du bor?</h1>
+<p>Jobbene i {esc(top["name"])} er mest utsatt for KI ({f"{top['exposure']:.1f}".replace(".", ",")} av 10), jobbene i
+{esc(bottom["name"])} minst ({f"{bottom['exposure']:.1f}".replace(".", ",")}). Forskjellen kommer av hvilke yrker folk har:
+der mange jobber med kontor-, fag- og kunnskapsarbeid, er eksponeringen høyere enn der mange jobber med
+hendene, i omsorg eller i primærnæringene.</p>
+
+<h2>Fylker</h2>
+<ul class="rlist">{"".join(row(r, i + 1) for i, r in enumerate(counties))}</ul>
+
+<h2>Kommuner</h2>
+<input id="filter" type="search" placeholder="Finn din kommune" autocomplete="off" aria-label="Finn kommune">
+<ul class="rlist az-list">{"".join(row(r, i + 1) for i, r in enumerate(munis))}</ul>
+
+<h2>Slik er tallene laget</h2>
+<p>SSB publiserer hvor mange som jobber i hver av de ti hovedgruppene av yrker for hver kommune (tabell 11619,
+etter bosted, {esc(str(year))}). Hver hovedgruppe får den gjennomsnittlige KI-eksponeringen for yrkene i gruppen
+på landsbasis, vektet etter antall sysselsatte. Kommunens tall er snittet av gruppene, vektet etter hvor mange
+innbyggere som jobber i hver av dem. Tallene viser altså forskjeller i yrkessammensetning, ikke forskjeller
+innad i et yrke, og små kommuner kan svinge mer fra år til år.</p>
+{FOOT}
+</main>
+<script>{FILTER_JS.replace(".az li", ".az-list li").replace(".az section", ".none")}</script>
+</body>
+</html>
+"""
+
+
 # ── Build ──────────────────────────────────────────────────────────────
 
 def build_context(occupations, yrker):
@@ -543,6 +640,13 @@ def main():
         f.write(CSS.lstrip())
 
     urls = [f"{SITE_URL}/", f"{SITE_URL}/about.html", f"{SITE_URL}/yrke/"]
+    if os.path.exists(os.path.join("site", "regions.json")):
+        with open(os.path.join("site", "regions.json"), encoding="utf-8") as f:
+            regions_doc = json.load(f)
+        os.makedirs(os.path.join("site", "kommune"), exist_ok=True)
+        with open(os.path.join("site", "kommune", "index.html"), "w", encoding="utf-8") as f:
+            f.write(region_page(regions_doc))
+        urls.append(f"{SITE_URL}/kommune/")
     urls += [f"{SITE_URL}/yrke/{d['slug']}/" for d in sorted(occupations, key=lambda o: o["slug"])]
     with open(os.path.join("site", "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'

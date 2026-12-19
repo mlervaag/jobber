@@ -1,0 +1,8137 @@
+{
+ "years": {
+  "sex_year": "2025",
+  "growth_from": "2015",
+  "growth_to": "2025",
+  "age_quarter": "2026K3",
+  "region_year": "2025"
+ },
+ "occupations": {
+  "0000": {
+   "women_share": 0.345,
+   "growth_10y": -0.15,
+   "age_55_share": 0.176,
+   "age_under_40_share": 0.548
+  },
+  "0110": {
+   "women_share": 0.154,
+   "growth_10y": -0.497,
+   "age_55_share": 0.172,
+   "age_under_40_share": 0.462
+  },
+  "0210": {
+   "women_share": 0.157,
+   "growth_10y": 3.237,
+   "age_55_share": 0.043,
+   "age_under_40_share": 0.722
+  },
+  "0310": {
+   "women_share": 0.278,
+   "growth_10y": 0.543,
+   "age_55_share": 0.006,
+   "age_under_40_share": 0.982
+  },
+  "1111": {
+   "women_share": 0.427,
+   "growth_10y": -0.229,
+   "age_55_share": 0.454,
+   "age_under_40_share": 0.276
+  },
+  "1112": {
+   "women_share": 0.425,
+   "growth_10y": 0.103,
+   "age_55_share": 0.497,
+   "age_under_40_share": 0.108
+  },
+  "1114": {
+   "women_share": 0.49,
+   "growth_10y": 0.036,
+   "age_55_share": 0.393,
+   "age_under_40_share": 0.199
+  },
+  "1120": {
+   "women_share": 0.26,
+   "growth_10y": -0.025,
+   "age_55_share": 0.44,
+   "age_under_40_share": 0.153
+  },
+  "1211": {
+   "women_share": 0.445,
+   "growth_10y": -0.003,
+   "age_55_share": 0.366,
+   "age_under_40_share": 0.188
+  },
+  "1212": {
+   "women_share": 0.646,
+   "growth_10y": 0.076,
+   "age_55_share": 0.361,
+   "age_under_40_share": 0.141
+  },
+  "1213": {
+   "women_share": 0.559,
+   "growth_10y": 0.537,
+   "age_55_share": 0.383,
+   "age_under_40_share": 0.112
+  },
+  "1219": {
+   "women_share": 0.491,
+   "growth_10y": 0.354,
+   "age_55_share": 0.418,
+   "age_under_40_share": 0.136
+  },
+  "1221": {
+   "women_share": 0.298,
+   "growth_10y": 0.047,
+   "age_55_share": 0.306,
+   "age_under_40_share": 0.24
+  },
+  "1222": {
+   "women_share": 0.471,
+   "growth_10y": 0.305,
+   "age_55_share": 0.243,
+   "age_under_40_share": 0.286
+  },
+  "1223": {
+   "women_share": 0.317,
+   "growth_10y": 0.291,
+   "age_55_share": 0.333,
+   "age_under_40_share": 0.198
+  },
+  "1311": {
+   "women_share": 0.367,
+   "growth_10y": -0.285,
+   "age_55_share": 0.4,
+   "age_under_40_share": 0.216
+  },
+  "1312": {
+   "women_share": 0.209,
+   "growth_10y": 0.584,
+   "age_55_share": 0.254,
+   "age_under_40_share": 0.376
+  },
+  "1321": {
+   "women_share": 0.141,
+   "growth_10y": -0.035,
+   "age_55_share": 0.382,
+   "age_under_40_share": 0.196
+  },
+  "1322": {
+   "women_share": 0.219,
+   "growth_10y": 0.183,
+   "age_55_share": 0.385,
+   "age_under_40_share": 0.122
+  },
+  "1323": {
+   "women_share": 0.07,
+   "growth_10y": 0.357,
+   "age_55_share": 0.336,
+   "age_under_40_share": 0.239
+  },
+  "1324": {
+   "women_share": 0.187,
+   "growth_10y": 0.055,
+   "age_55_share": 0.391,
+   "age_under_40_share": 0.201
+  },
+  "1330": {
+   "women_share": 0.156,
+   "growth_10y": 0.415,
+   "age_55_share": 0.304,
+   "age_under_40_share": 0.199
+  },
+  "1341": {
+   "women_share": 0.888,
+   "growth_10y": -0.076,
+   "age_55_share": 0.33,
+   "age_under_40_share": 0.14
+  },
+  "1342": {
+   "women_share": 0.759,
+   "growth_10y": 0.371,
+   "age_55_share": 0.327,
+   "age_under_40_share": 0.182
+  },
+  "1343": {
+   "women_share": 0.756,
+   "growth_10y": -0.209,
+   "age_55_share": 0.386,
+   "age_under_40_share": 0.14
+  },
+  "1344": {
+   "women_share": 0.479,
+   "growth_10y": 0.013,
+   "age_55_share": 0.332,
+   "age_under_40_share": 0.217
+  },
+  "1345": {
+   "women_share": 0.593,
+   "growth_10y": -0.006,
+   "age_55_share": 0.407,
+   "age_under_40_share": 0.107
+  },
+  "1346": {
+   "women_share": 0.366,
+   "growth_10y": -0.099,
+   "age_55_share": 0.351,
+   "age_under_40_share": 0.181
+  },
+  "1349": {
+   "women_share": 0.39,
+   "growth_10y": 0.194,
+   "age_55_share": 0.382,
+   "age_under_40_share": 0.15
+  },
+  "1411": {
+   "women_share": 0.461,
+   "growth_10y": 0.079,
+   "age_55_share": 0.223,
+   "age_under_40_share": 0.373
+  },
+  "1412": {
+   "women_share": 0.387,
+   "growth_10y": 0.654,
+   "age_55_share": 0.131,
+   "age_under_40_share": 0.516
+  },
+  "1420": {
+   "women_share": 0.505,
+   "growth_10y": 0.13,
+   "age_55_share": 0.258,
+   "age_under_40_share": 0.362
+  },
+  "1431": {
+   "women_share": 0.504,
+   "growth_10y": 0.191,
+   "age_55_share": 0.292,
+   "age_under_40_share": 0.256
+  },
+  "1439": {
+   "women_share": 0.672,
+   "growth_10y": 0.384,
+   "age_55_share": 0.312,
+   "age_under_40_share": 0.277
+  },
+  "2111": {
+   "women_share": 0.319,
+   "growth_10y": 0.525,
+   "age_55_share": 0.154,
+   "age_under_40_share": 0.444
+  },
+  "2112": {
+   "women_share": 0.45,
+   "growth_10y": 0.367,
+   "age_55_share": 0.156,
+   "age_under_40_share": 0.434
+  },
+  "2113": {
+   "women_share": 0.579,
+   "growth_10y": 0.454,
+   "age_55_share": 0.189,
+   "age_under_40_share": 0.409
+  },
+  "2114": {
+   "women_share": 0.373,
+   "growth_10y": 0.027,
+   "age_55_share": 0.177,
+   "age_under_40_share": 0.433
+  },
+  "2120": {
+   "women_share": 0.444,
+   "growth_10y": 0.5,
+   "age_55_share": 0.191,
+   "age_under_40_share": 0.51
+  },
+  "2131": {
+   "women_share": 0.535,
+   "growth_10y": 0.525,
+   "age_55_share": 0.193,
+   "age_under_40_share": 0.443
+  },
+  "2132": {
+   "women_share": 0.496,
+   "growth_10y": 0.191,
+   "age_55_share": 0.266,
+   "age_under_40_share": 0.412
+  },
+  "2133": {
+   "women_share": 0.615,
+   "growth_10y": 2.396,
+   "age_55_share": 0.103,
+   "age_under_40_share": 0.585
+  },
+  "2141": {
+   "women_share": 0.195,
+   "growth_10y": 0.092,
+   "age_55_share": 0.222,
+   "age_under_40_share": 0.425
+  },
+  "2142": {
+   "women_share": 0.208,
+   "growth_10y": 0.416,
+   "age_55_share": 0.247,
+   "age_under_40_share": 0.403
+  },
+  "2143": {
+   "women_share": 0.601,
+   "age_55_share": 0.139,
+   "age_under_40_share": 0.525
+  },
+  "2144": {
+   "women_share": 0.168,
+   "growth_10y": 0.236,
+   "age_55_share": 0.264,
+   "age_under_40_share": 0.382
+  },
+  "2145": {
+   "women_share": 0.46,
+   "growth_10y": 0.498,
+   "age_55_share": 0.238,
+   "age_under_40_share": 0.399
+  },
+  "2146": {
+   "women_share": 0.269,
+   "growth_10y": -0.097,
+   "age_55_share": 0.314,
+   "age_under_40_share": 0.248
+  },
+  "2149": {
+   "women_share": 0.432,
+   "growth_10y": 0.254,
+   "age_55_share": 0.264,
+   "age_under_40_share": 0.333
+  },
+  "2151": {
+   "women_share": 0.194,
+   "growth_10y": 0.834,
+   "age_55_share": 0.27,
+   "age_under_40_share": 0.372
+  },
+  "2152": {
+   "women_share": 0.131,
+   "growth_10y": 0.127,
+   "age_55_share": 0.258,
+   "age_under_40_share": 0.358
+  },
+  "2153": {
+   "women_share": 0.167,
+   "growth_10y": 2.109,
+   "age_55_share": 0.31,
+   "age_under_40_share": 0.363
+  },
+  "2161": {
+   "women_share": 0.551,
+   "growth_10y": 0.219,
+   "age_55_share": 0.207,
+   "age_under_40_share": 0.383
+  },
+  "2162": {
+   "women_share": 0.684,
+   "growth_10y": 0.563,
+   "age_55_share": 0.139,
+   "age_under_40_share": 0.484
+  },
+  "2163": {
+   "women_share": 0.576,
+   "growth_10y": 0.51,
+   "age_55_share": 0.131,
+   "age_under_40_share": 0.457
+  },
+  "2164": {
+   "women_share": 0.475,
+   "growth_10y": 0.485,
+   "age_55_share": 0.217,
+   "age_under_40_share": 0.431
+  },
+  "2165": {
+   "women_share": 0.307,
+   "growth_10y": -0.161,
+   "age_55_share": 0.316,
+   "age_under_40_share": 0.34
+  },
+  "2166": {
+   "women_share": 0.537,
+   "growth_10y": 0.301,
+   "age_55_share": 0.107,
+   "age_under_40_share": 0.556
+  },
+  "2211": {
+   "women_share": 0.596,
+   "growth_10y": 0.481,
+   "age_55_share": 0.141,
+   "age_under_40_share": 0.58
+  },
+  "2212": {
+   "women_share": 0.581,
+   "growth_10y": 0.358,
+   "age_55_share": 0.213,
+   "age_under_40_share": 0.374
+  },
+  "2221": {
+   "women_share": 0.895,
+   "growth_10y": 0.125,
+   "age_55_share": 0.317,
+   "age_under_40_share": 0.284
+  },
+  "2222": {
+   "women_share": 0.998,
+   "growth_10y": 0.147,
+   "age_55_share": 0.281,
+   "age_under_40_share": 0.369
+  },
+  "2223": {
+   "women_share": 0.896,
+   "growth_10y": 0.115,
+   "age_55_share": 0.174,
+   "age_under_40_share": 0.56
+  },
+  "2224": {
+   "women_share": 0.75,
+   "growth_10y": 0.512,
+   "age_55_share": 0.18,
+   "age_under_40_share": 0.509
+  },
+  "2250": {
+   "women_share": 0.809,
+   "growth_10y": 0.864,
+   "age_55_share": 0.144,
+   "age_under_40_share": 0.493
+  },
+  "2261": {
+   "women_share": 0.647,
+   "growth_10y": 0.157,
+   "age_55_share": 0.237,
+   "age_under_40_share": 0.349
+  },
+  "2262": {
+   "women_share": 0.798,
+   "growth_10y": 0.302,
+   "age_55_share": 0.121,
+   "age_under_40_share": 0.519
+  },
+  "2263": {
+   "women_share": 0.662,
+   "age_55_share": 0.206,
+   "age_under_40_share": 0.482
+  },
+  "2264": {
+   "women_share": 0.758,
+   "growth_10y": 0.147,
+   "age_55_share": 0.152,
+   "age_under_40_share": 0.484
+  },
+  "2265": {
+   "women_share": 0.81,
+   "growth_10y": 0.683,
+   "age_55_share": 0.162,
+   "age_under_40_share": 0.498
+  },
+  "2266": {
+   "women_share": 0.824,
+   "growth_10y": 0.747,
+   "age_55_share": 0.155,
+   "age_under_40_share": 0.503
+  },
+  "2267": {
+   "women_share": 0.87,
+   "growth_10y": 0.291,
+   "age_55_share": 0.14,
+   "age_under_40_share": 0.535
+  },
+  "2269": {
+   "women_share": 0.38,
+   "growth_10y": 0.87,
+   "age_55_share": 0.197,
+   "age_under_40_share": 0.313
+  },
+  "2310": {
+   "women_share": 0.531,
+   "growth_10y": 0.179,
+   "age_55_share": 0.253,
+   "age_under_40_share": 0.402
+  },
+  "2320": {
+   "women_share": 0.458,
+   "growth_10y": 0.147,
+   "age_55_share": 0.245,
+   "age_under_40_share": 0.364
+  },
+  "2330": {
+   "women_share": 0.571,
+   "growth_10y": 0.021,
+   "age_55_share": 0.312,
+   "age_under_40_share": 0.274
+  },
+  "2341": {
+   "women_share": 0.733,
+   "growth_10y": 0.062,
+   "age_55_share": 0.206,
+   "age_under_40_share": 0.425
+  },
+  "2342": {
+   "women_share": 0.892,
+   "growth_10y": 0.151,
+   "age_55_share": 0.135,
+   "age_under_40_share": 0.502
+  },
+  "2351": {
+   "women_share": 0.691,
+   "growth_10y": -0.268,
+   "age_55_share": 0.272,
+   "age_under_40_share": 0.248
+  },
+  "2352": {
+   "women_share": 0.921,
+   "growth_10y": 0.289,
+   "age_55_share": 0.224,
+   "age_under_40_share": 0.349
+  },
+  "2353": {
+   "women_share": 0.769,
+   "age_55_share": 0.223,
+   "age_under_40_share": 0.408
+  },
+  "2354": {
+   "women_share": 0.583,
+   "growth_10y": 0.09,
+   "age_55_share": 0.252,
+   "age_under_40_share": 0.365
+  },
+  "2355": {
+   "women_share": 0.907,
+   "growth_10y": 0.612,
+   "age_55_share": 0.047,
+   "age_under_40_share": 0.733
+  },
+  "2356": {
+   "women_share": 0.455
+  },
+  "2359": {
+   "women_share": 0.492,
+   "growth_10y": 0.143,
+   "age_55_share": 0.276,
+   "age_under_40_share": 0.386
+  },
+  "2411": {
+   "women_share": 0.556,
+   "growth_10y": 0.068,
+   "age_55_share": 0.262,
+   "age_under_40_share": 0.41
+  },
+  "2412": {
+   "women_share": 0.458,
+   "growth_10y": 0.288,
+   "age_55_share": 0.21,
+   "age_under_40_share": 0.463
+  },
+  "2413": {
+   "women_share": 0.443,
+   "growth_10y": 0.757,
+   "age_55_share": 0.215,
+   "age_under_40_share": 0.426
+  },
+  "2421": {
+   "women_share": 0.478,
+   "growth_10y": 0.827,
+   "age_55_share": 0.237,
+   "age_under_40_share": 0.442
+  },
+  "2422": {
+   "women_share": 0.655,
+   "growth_10y": 0.408,
+   "age_55_share": 0.297,
+   "age_under_40_share": 0.316
+  },
+  "2423": {
+   "women_share": 0.745,
+   "growth_10y": 0.524,
+   "age_55_share": 0.27,
+   "age_under_40_share": 0.355
+  },
+  "2424": {
+   "women_share": 0.392,
+   "growth_10y": 0.443,
+   "age_55_share": 0.266,
+   "age_under_40_share": 0.325
+  },
+  "2431": {
+   "women_share": 0.632,
+   "growth_10y": 0.529,
+   "age_55_share": 0.114,
+   "age_under_40_share": 0.617
+  },
+  "2432": {
+   "women_share": 0.635,
+   "growth_10y": 0.277,
+   "age_55_share": 0.18,
+   "age_under_40_share": 0.424
+  },
+  "2433": {
+   "women_share": 0.129,
+   "growth_10y": 0.026,
+   "age_55_share": 0.326,
+   "age_under_40_share": 0.283
+  },
+  "2434": {
+   "women_share": 0.229,
+   "growth_10y": 0.648,
+   "age_55_share": 0.186,
+   "age_under_40_share": 0.437
+  },
+  "2511": {
+   "women_share": 0.268,
+   "growth_10y": 0.654,
+   "age_55_share": 0.194,
+   "age_under_40_share": 0.43
+  },
+  "2512": {
+   "women_share": 0.142,
+   "growth_10y": 1.185,
+   "age_55_share": 0.095,
+   "age_under_40_share": 0.593
+  },
+  "2513": {
+   "women_share": 0.208,
+   "age_55_share": 0.036,
+   "age_under_40_share": 0.704
+  },
+  "2514": {
+   "women_share": 0.172,
+   "age_55_share": 0.096,
+   "age_under_40_share": 0.633
+  },
+  "2519": {
+   "women_share": 0.233,
+   "growth_10y": 0.648,
+   "age_55_share": 0.142,
+   "age_under_40_share": 0.53
+  },
+  "2521": {
+   "women_share": 0.302,
+   "growth_10y": 0.339,
+   "age_55_share": 0.19,
+   "age_under_40_share": 0.459
+  },
+  "2522": {
+   "women_share": 0.268,
+   "growth_10y": 0.939,
+   "age_55_share": 0.225,
+   "age_under_40_share": 0.385
+  },
+  "2529": {
+   "women_share": 0.184,
+   "growth_10y": -0.177,
+   "age_55_share": 0.256,
+   "age_under_40_share": 0.305
+  },
+  "2611": {
+   "women_share": 0.569,
+   "growth_10y": 0.579,
+   "age_55_share": 0.171,
+   "age_under_40_share": 0.527
+  },
+  "2612": {
+   "women_share": 0.49,
+   "growth_10y": -0.04,
+   "age_55_share": 0.395,
+   "age_under_40_share": 0.219
+  },
+  "2619": {
+   "women_share": 0.68,
+   "growth_10y": 0.748,
+   "age_55_share": 0.146,
+   "age_under_40_share": 0.559
+  },
+  "2621": {
+   "women_share": 0.69,
+   "growth_10y": 0.44,
+   "age_55_share": 0.259,
+   "age_under_40_share": 0.393
+  },
+  "2622": {
+   "women_share": 0.766,
+   "growth_10y": -0.078,
+   "age_55_share": 0.297,
+   "age_under_40_share": 0.281
+  },
+  "2631": {
+   "women_share": 0.459,
+   "growth_10y": -0.027,
+   "age_55_share": 0.283,
+   "age_under_40_share": 0.352
+  },
+  "2632": {
+   "women_share": 0.599,
+   "growth_10y": 0.448,
+   "age_55_share": 0.272,
+   "age_under_40_share": 0.301
+  },
+  "2633": {
+   "women_share": 0.571,
+   "growth_10y": 0.0,
+   "age_55_share": 0.145,
+   "age_under_40_share": 0.382
+  },
+  "2634": {
+   "women_share": 0.81,
+   "growth_10y": 0.484,
+   "age_55_share": 0.161,
+   "age_under_40_share": 0.483
+  },
+  "2635": {
+   "women_share": 0.806,
+   "growth_10y": 0.509,
+   "age_55_share": 0.184,
+   "age_under_40_share": 0.462
+  },
+  "2636": {
+   "women_share": 0.388,
+   "growth_10y": -0.082,
+   "age_55_share": 0.393,
+   "age_under_40_share": 0.2
+  },
+  "2641": {
+   "women_share": 0.621,
+   "growth_10y": -0.04,
+   "age_55_share": 0.258,
+   "age_under_40_share": 0.289
+  },
+  "2642": {
+   "women_share": 0.476,
+   "growth_10y": -0.014,
+   "age_55_share": 0.224,
+   "age_under_40_share": 0.461
+  },
+  "2643": {
+   "women_share": 0.706,
+   "growth_10y": 0.47,
+   "age_55_share": 0.386,
+   "age_under_40_share": 0.287
+  },
+  "2651": {
+   "women_share": 0.354,
+   "age_55_share": 0.099,
+   "age_under_40_share": 0.555
+  },
+  "2652": {
+   "women_share": 0.419,
+   "growth_10y": 0.087,
+   "age_55_share": 0.325,
+   "age_under_40_share": 0.287
+  },
+  "2653": {
+   "women_share": 0.685,
+   "growth_10y": -0.163,
+   "age_55_share": 0.052,
+   "age_under_40_share": 0.715
+  },
+  "2654": {
+   "women_share": 0.398,
+   "growth_10y": 0.607,
+   "age_55_share": 0.134,
+   "age_under_40_share": 0.434
+  },
+  "2655": {
+   "women_share": 0.493,
+   "growth_10y": 0.083,
+   "age_55_share": 0.157,
+   "age_under_40_share": 0.582
+  },
+  "2656": {
+   "women_share": 0.524,
+   "growth_10y": -0.205,
+   "age_55_share": 0.227,
+   "age_under_40_share": 0.385
+  },
+  "2659": {
+   "women_share": 0.518,
+   "age_55_share": 0.131,
+   "age_under_40_share": 0.552
+  },
+  "3112": {
+   "women_share": 0.184,
+   "growth_10y": 0.052,
+   "age_55_share": 0.256,
+   "age_under_40_share": 0.391
+  },
+  "3113": {
+   "women_share": 0.134,
+   "growth_10y": 0.234,
+   "age_55_share": 0.249,
+   "age_under_40_share": 0.451
+  },
+  "3114": {
+   "women_share": 0.109,
+   "growth_10y": 0.25,
+   "age_55_share": 0.194,
+   "age_under_40_share": 0.471
+  },
+  "3115": {
+   "women_share": 0.09,
+   "growth_10y": 0.252,
+   "age_55_share": 0.243,
+   "age_under_40_share": 0.421
+  },
+  "3116": {
+   "women_share": 0.457,
+   "growth_10y": 0.239,
+   "age_55_share": 0.223,
+   "age_under_40_share": 0.472
+  },
+  "3117": {
+   "women_share": 0.171,
+   "growth_10y": 0.06,
+   "age_55_share": 0.222,
+   "age_under_40_share": 0.367
+  },
+  "3118": {
+   "women_share": 0.33,
+   "growth_10y": -0.209,
+   "age_55_share": 0.292,
+   "age_under_40_share": 0.367
+  },
+  "3119": {
+   "women_share": 0.212,
+   "growth_10y": 0.156,
+   "age_55_share": 0.249,
+   "age_under_40_share": 0.382
+  },
+  "3121": {
+   "women_share": 0.037,
+   "age_55_share": 0.335,
+   "age_under_40_share": 0.24
+  },
+  "3122": {
+   "women_share": 0.097,
+   "growth_10y": 0.076,
+   "age_55_share": 0.304,
+   "age_under_40_share": 0.278
+  },
+  "3123": {
+   "women_share": 0.039,
+   "growth_10y": 0.238,
+   "age_55_share": 0.268,
+   "age_under_40_share": 0.345
+  },
+  "3131": {
+   "women_share": 0.097,
+   "growth_10y": 0.262,
+   "age_55_share": 0.262,
+   "age_under_40_share": 0.376
+  },
+  "3133": {
+   "women_share": 0.082,
+   "growth_10y": -0.238,
+   "age_55_share": 0.396,
+   "age_under_40_share": 0.19
+  },
+  "3134": {
+   "women_share": 0.074,
+   "growth_10y": -0.078,
+   "age_55_share": 0.268,
+   "age_under_40_share": 0.313
+  },
+  "3135": {
+   "women_share": 0.033,
+   "age_55_share": 0.449,
+   "age_under_40_share": 0.173
+  },
+  "3139": {
+   "women_share": 0.266
+  },
+  "3141": {
+   "women_share": 0.666,
+   "growth_10y": 0.003,
+   "age_55_share": 0.218,
+   "age_under_40_share": 0.518
+  },
+  "3142": {
+   "women_share": 0.477,
+   "growth_10y": 0.249,
+   "age_55_share": 0.281,
+   "age_under_40_share": 0.428
+  },
+  "3143": {
+   "women_share": 0.155,
+   "growth_10y": 0.117,
+   "age_55_share": 0.307,
+   "age_under_40_share": 0.419
+  },
+  "3151": {
+   "women_share": 0.025,
+   "growth_10y": -0.019,
+   "age_55_share": 0.281,
+   "age_under_40_share": 0.414
+  },
+  "3152": {
+   "women_share": 0.038,
+   "growth_10y": 0.148,
+   "age_55_share": 0.252,
+   "age_under_40_share": 0.443
+  },
+  "3153": {
+   "women_share": 0.052,
+   "growth_10y": -0.034,
+   "age_55_share": 0.277,
+   "age_under_40_share": 0.32
+  },
+  "3154": {
+   "women_share": 0.244,
+   "growth_10y": -0.08,
+   "age_55_share": 0.198,
+   "age_under_40_share": 0.372
+  },
+  "3155": {
+   "women_share": 0.061,
+   "age_55_share": 0.33,
+   "age_under_40_share": 0.381
+  },
+  "3211": {
+   "women_share": 0.741,
+   "growth_10y": 0.179,
+   "age_55_share": 0.17,
+   "age_under_40_share": 0.504
+  },
+  "3212": {
+   "women_share": 0.807,
+   "growth_10y": 0.031,
+   "age_55_share": 0.196,
+   "age_under_40_share": 0.482
+  },
+  "3213": {
+   "women_share": 0.732,
+   "growth_10y": 0.429,
+   "age_55_share": 0.142,
+   "age_under_40_share": 0.525
+  },
+  "3214": {
+   "women_share": 0.516,
+   "growth_10y": 0.036,
+   "age_55_share": 0.271,
+   "age_under_40_share": 0.391
+  },
+  "3230": {
+   "women_share": 0.578,
+   "age_55_share": 0.171,
+   "age_under_40_share": 0.346
+  },
+  "3240": {
+   "women_share": 0.957,
+   "growth_10y": 0.099,
+   "age_55_share": 0.061,
+   "age_under_40_share": 0.718
+  },
+  "3251": {
+   "women_share": 0.97,
+   "growth_10y": 0.199,
+   "age_55_share": 0.157,
+   "age_under_40_share": 0.533
+  },
+  "3254": {
+   "women_share": 0.681,
+   "growth_10y": 0.282,
+   "age_55_share": 0.2,
+   "age_under_40_share": 0.477
+  },
+  "3256": {
+   "women_share": 0.982,
+   "growth_10y": 0.08,
+   "age_55_share": 0.287,
+   "age_under_40_share": 0.348
+  },
+  "3257": {
+   "women_share": 0.525,
+   "growth_10y": 0.326,
+   "age_55_share": 0.308,
+   "age_under_40_share": 0.278
+  },
+  "3258": {
+   "women_share": 0.505,
+   "growth_10y": 0.23,
+   "age_55_share": 0.121,
+   "age_under_40_share": 0.618
+  },
+  "3259": {
+   "women_share": 0.584,
+   "growth_10y": -0.233,
+   "age_55_share": 0.393,
+   "age_under_40_share": 0.205
+  },
+  "3311": {
+   "women_share": 0.368,
+   "growth_10y": 0.338,
+   "age_55_share": 0.175,
+   "age_under_40_share": 0.522
+  },
+  "3312": {
+   "women_share": 0.528,
+   "growth_10y": -0.011,
+   "age_55_share": 0.23,
+   "age_under_40_share": 0.493
+  },
+  "3313": {
+   "women_share": 0.667,
+   "growth_10y": 0.068,
+   "age_55_share": 0.346,
+   "age_under_40_share": 0.327
+  },
+  "3315": {
+   "women_share": 0.25,
+   "growth_10y": 0.22,
+   "age_55_share": 0.282,
+   "age_under_40_share": 0.388
+  },
+  "3321": {
+   "women_share": 0.459,
+   "growth_10y": 0.128,
+   "age_55_share": 0.204,
+   "age_under_40_share": 0.487
+  },
+  "3322": {
+   "women_share": 0.303,
+   "growth_10y": 0.023,
+   "age_55_share": 0.266,
+   "age_under_40_share": 0.373
+  },
+  "3323": {
+   "women_share": 0.43,
+   "growth_10y": 0.534,
+   "age_55_share": 0.238,
+   "age_under_40_share": 0.416
+  },
+  "3324": {
+   "women_share": 0.149,
+   "growth_10y": -0.011,
+   "age_55_share": 0.233,
+   "age_under_40_share": 0.392
+  },
+  "3331": {
+   "women_share": 0.335,
+   "growth_10y": -0.017,
+   "age_55_share": 0.27,
+   "age_under_40_share": 0.372
+  },
+  "3332": {
+   "women_share": 0.574,
+   "growth_10y": 0.635,
+   "age_55_share": 0.164,
+   "age_under_40_share": 0.474
+  },
+  "3333": {
+   "women_share": 0.653,
+   "growth_10y": -0.638,
+   "age_55_share": 0.196,
+   "age_under_40_share": 0.496
+  },
+  "3334": {
+   "women_share": 0.398,
+   "growth_10y": 0.71,
+   "age_55_share": 0.178,
+   "age_under_40_share": 0.54
+  },
+  "3339": {
+   "women_share": 0.361,
+   "age_55_share": 0.167,
+   "age_under_40_share": 0.479
+  },
+  "3341": {
+   "women_share": 0.568,
+   "growth_10y": 0.111,
+   "age_55_share": 0.378,
+   "age_under_40_share": 0.204
+  },
+  "3342": {
+   "women_share": 0.916,
+   "growth_10y": -0.213,
+   "age_55_share": 0.328,
+   "age_under_40_share": 0.41
+  },
+  "3343": {
+   "women_share": 0.715,
+   "growth_10y": 0.203,
+   "age_55_share": 0.325,
+   "age_under_40_share": 0.337
+  },
+  "3351": {
+   "women_share": 0.463,
+   "growth_10y": -0.141,
+   "age_55_share": 0.247,
+   "age_under_40_share": 0.374
+  },
+  "3352": {
+   "women_share": 0.679,
+   "growth_10y": -0.025,
+   "age_55_share": 0.461,
+   "age_under_40_share": 0.248
+  },
+  "3353": {
+   "women_share": 0.747,
+   "growth_10y": -0.306,
+   "age_55_share": 0.187,
+   "age_under_40_share": 0.504
+  },
+  "3355": {
+   "women_share": 0.384,
+   "growth_10y": 0.193,
+   "age_55_share": 0.087,
+   "age_under_40_share": 0.585
+  },
+  "3359": {
+   "women_share": 0.671,
+   "growth_10y": -0.214,
+   "age_55_share": 0.355,
+   "age_under_40_share": 0.303
+  },
+  "3412": {
+   "women_share": 0.741,
+   "growth_10y": 0.395,
+   "age_55_share": 0.197,
+   "age_under_40_share": 0.47
+  },
+  "3413": {
+   "women_share": 0.672,
+   "growth_10y": 0.039,
+   "age_55_share": 0.31,
+   "age_under_40_share": 0.356
+  },
+  "3421": {
+   "women_share": 0.244,
+   "growth_10y": 0.632,
+   "age_55_share": 0.001,
+   "age_under_40_share": 0.989
+  },
+  "3422": {
+   "women_share": 0.414,
+   "growth_10y": 0.894,
+   "age_55_share": 0.079,
+   "age_under_40_share": 0.77
+  },
+  "3423": {
+   "women_share": 0.614,
+   "growth_10y": 0.186,
+   "age_55_share": 0.114,
+   "age_under_40_share": 0.715
+  },
+  "3431": {
+   "women_share": 0.295,
+   "growth_10y": 0.294,
+   "age_55_share": 0.156,
+   "age_under_40_share": 0.465
+  },
+  "3432": {
+   "women_share": 0.806,
+   "growth_10y": -0.093,
+   "age_55_share": 0.184,
+   "age_under_40_share": 0.467
+  },
+  "3433": {
+   "women_share": 0.425,
+   "age_55_share": 0.246,
+   "age_under_40_share": 0.294
+  },
+  "3434": {
+   "women_share": 0.483,
+   "growth_10y": 0.1,
+   "age_55_share": 0.224,
+   "age_under_40_share": 0.312
+  },
+  "3439": {
+   "women_share": 0.415,
+   "growth_10y": 0.257,
+   "age_55_share": 0.139,
+   "age_under_40_share": 0.554
+  },
+  "3511": {
+   "women_share": 0.197,
+   "growth_10y": 0.234,
+   "age_55_share": 0.17,
+   "age_under_40_share": 0.523
+  },
+  "3512": {
+   "women_share": 0.337,
+   "growth_10y": 0.017,
+   "age_55_share": 0.132,
+   "age_under_40_share": 0.574
+  },
+  "3513": {
+   "women_share": 0.185,
+   "growth_10y": 0.211,
+   "age_55_share": 0.201,
+   "age_under_40_share": 0.425
+  },
+  "3514": {
+   "women_share": 0.495,
+   "growth_10y": -0.252,
+   "age_55_share": 0.094,
+   "age_under_40_share": 0.52
+  },
+  "3521": {
+   "women_share": 0.207,
+   "growth_10y": 0.093,
+   "age_55_share": 0.156,
+   "age_under_40_share": 0.513
+  },
+  "3522": {
+   "women_share": 0.319,
+   "growth_10y": 0.438,
+   "age_55_share": 0.088,
+   "age_under_40_share": 0.684
+  },
+  "4110": {
+   "women_share": 0.756,
+   "growth_10y": -0.165,
+   "age_55_share": 0.298,
+   "age_under_40_share": 0.414
+  },
+  "4132": {
+   "women_share": 0.483,
+   "growth_10y": 0.2,
+   "age_55_share": 0.161,
+   "age_under_40_share": 0.601
+  },
+  "4211": {
+   "women_share": 0.573,
+   "growth_10y": -0.217,
+   "age_55_share": 0.3,
+   "age_under_40_share": 0.466
+  },
+  "4212": {
+   "women_share": 0.644,
+   "growth_10y": -0.39,
+   "age_55_share": 0.361,
+   "age_under_40_share": 0.363
+  },
+  "4214": {
+   "women_share": 0.642,
+   "growth_10y": 0.145,
+   "age_55_share": 0.203,
+   "age_under_40_share": 0.532
+  },
+  "4221": {
+   "women_share": 0.665,
+   "growth_10y": 0.147,
+   "age_55_share": 0.166,
+   "age_under_40_share": 0.59
+  },
+  "4222": {
+   "women_share": 0.546,
+   "growth_10y": 0.431,
+   "age_55_share": 0.125,
+   "age_under_40_share": 0.647
+  },
+  "4223": {
+   "women_share": 0.727,
+   "growth_10y": -0.562,
+   "age_55_share": 0.322,
+   "age_under_40_share": 0.415
+  },
+  "4224": {
+   "women_share": 0.663,
+   "growth_10y": 0.319,
+   "age_55_share": 0.083,
+   "age_under_40_share": 0.753
+  },
+  "4225": {
+   "women_share": 0.357,
+   "growth_10y": 0.047,
+   "age_55_share": 0.234,
+   "age_under_40_share": 0.476
+  },
+  "4226": {
+   "women_share": 0.52,
+   "growth_10y": -0.054,
+   "age_55_share": 0.169,
+   "age_under_40_share": 0.591
+  },
+  "4227": {
+   "women_share": 0.487,
+   "growth_10y": -0.427,
+   "age_55_share": 0.23,
+   "age_under_40_share": 0.526
+  },
+  "4229": {
+   "women_share": 0.587,
+   "growth_10y": 0.143,
+   "age_55_share": 0.175,
+   "age_under_40_share": 0.564
+  },
+  "4311": {
+   "women_share": 0.756,
+   "growth_10y": -0.21,
+   "age_55_share": 0.337,
+   "age_under_40_share": 0.381
+  },
+  "4312": {
+   "women_share": 0.783,
+   "growth_10y": -0.405,
+   "age_55_share": 0.409,
+   "age_under_40_share": 0.351
+  },
+  "4313": {
+   "women_share": 0.888,
+   "growth_10y": -0.018,
+   "age_55_share": 0.379,
+   "age_under_40_share": 0.279
+  },
+  "4321": {
+   "women_share": 0.194,
+   "growth_10y": 0.097,
+   "age_55_share": 0.181,
+   "age_under_40_share": 0.551
+  },
+  "4322": {
+   "women_share": 0.272,
+   "growth_10y": 0.669,
+   "age_55_share": 0.214,
+   "age_under_40_share": 0.45
+  },
+  "4323": {
+   "women_share": 0.233,
+   "growth_10y": 0.056,
+   "age_55_share": 0.242,
+   "age_under_40_share": 0.498
+  },
+  "4411": {
+   "women_share": 0.742,
+   "growth_10y": -0.52,
+   "age_55_share": 0.228,
+   "age_under_40_share": 0.533
+  },
+  "4412": {
+   "women_share": 0.4,
+   "growth_10y": -0.459,
+   "age_55_share": 0.359,
+   "age_under_40_share": 0.454
+  },
+  "4415": {
+   "women_share": 0.676,
+   "growth_10y": -0.199,
+   "age_55_share": 0.373,
+   "age_under_40_share": 0.269
+  },
+  "4416": {
+   "women_share": 0.836,
+   "growth_10y": 1.61,
+   "age_55_share": 0.114,
+   "age_under_40_share": 0.655
+  },
+  "5111": {
+   "women_share": 0.768,
+   "growth_10y": -0.023,
+   "age_55_share": 0.188,
+   "age_under_40_share": 0.497
+  },
+  "5112": {
+   "women_share": 0.43,
+   "growth_10y": -0.016,
+   "age_55_share": 0.233,
+   "age_under_40_share": 0.423
+  },
+  "5113": {
+   "women_share": 0.556,
+   "growth_10y": 0.724,
+   "age_55_share": 0.154,
+   "age_under_40_share": 0.723
+  },
+  "5120": {
+   "women_share": 0.433,
+   "growth_10y": 0.238,
+   "age_55_share": 0.135,
+   "age_under_40_share": 0.566
+  },
+  "5131": {
+   "women_share": 0.614,
+   "growth_10y": 0.289,
+   "age_55_share": 0.055,
+   "age_under_40_share": 0.826
+  },
+  "5132": {
+   "women_share": 0.556,
+   "growth_10y": 0.543,
+   "age_55_share": 0.033,
+   "age_under_40_share": 0.866
+  },
+  "5141": {
+   "women_share": 0.876,
+   "growth_10y": -0.112,
+   "age_55_share": 0.145,
+   "age_under_40_share": 0.572
+  },
+  "5142": {
+   "women_share": 0.925,
+   "growth_10y": 0.353,
+   "age_55_share": 0.122,
+   "age_under_40_share": 0.566
+  },
+  "5151": {
+   "women_share": 0.744,
+   "growth_10y": 0.02,
+   "age_55_share": 0.307,
+   "age_under_40_share": 0.267
+  },
+  "5152": {
+   "women_share": 0.745,
+   "growth_10y": -0.142,
+   "age_55_share": 0.34,
+   "age_under_40_share": 0.357
+  },
+  "5153": {
+   "women_share": 0.124,
+   "growth_10y": 0.072,
+   "age_55_share": 0.398,
+   "age_under_40_share": 0.328
+  },
+  "5163": {
+   "women_share": 0.459,
+   "growth_10y": 0.355,
+   "age_55_share": 0.405,
+   "age_under_40_share": 0.299
+  },
+  "5164": {
+   "women_share": 0.864,
+   "growth_10y": 2.675,
+   "age_55_share": 0.064,
+   "age_under_40_share": 0.795
+  },
+  "5165": {
+   "women_share": 0.255,
+   "growth_10y": 0.191,
+   "age_55_share": 0.225,
+   "age_under_40_share": 0.466
+  },
+  "5169": {
+   "women_share": 0.497,
+   "growth_10y": -0.29,
+   "age_55_share": 0.146,
+   "age_under_40_share": 0.753
+  },
+  "5211": {
+   "women_share": 0.366,
+   "growth_10y": -0.089,
+   "age_55_share": 0.217,
+   "age_under_40_share": 0.551
+  },
+  "5221": {
+   "women_share": 0.698,
+   "age_55_share": 0.397,
+   "age_under_40_share": 0.184
+  },
+  "5222": {
+   "women_share": 0.587,
+   "growth_10y": 0.02,
+   "age_55_share": 0.212,
+   "age_under_40_share": 0.432
+  },
+  "5223": {
+   "women_share": 0.615,
+   "growth_10y": 0.004,
+   "age_55_share": 0.112,
+   "age_under_40_share": 0.742
+  },
+  "5230": {
+   "women_share": 0.628,
+   "growth_10y": -0.226,
+   "age_55_share": 0.161,
+   "age_under_40_share": 0.691
+  },
+  "5242": {
+   "women_share": 0.451
+  },
+  "5243": {
+   "women_share": 0.199,
+   "growth_10y": 0.142,
+   "age_55_share": 0.082,
+   "age_under_40_share": 0.759
+  },
+  "5244": {
+   "women_share": 0.372,
+   "growth_10y": -0.365,
+   "age_55_share": 0.124,
+   "age_under_40_share": 0.704
+  },
+  "5245": {
+   "women_share": 0.396,
+   "growth_10y": -0.83,
+   "age_55_share": 0.163,
+   "age_under_40_share": 0.638
+  },
+  "5246": {
+   "women_share": 0.595,
+   "growth_10y": 0.516,
+   "age_55_share": 0.046,
+   "age_under_40_share": 0.842
+  },
+  "5249": {
+   "women_share": 0.432,
+   "growth_10y": 0.717,
+   "age_55_share": 0.122,
+   "age_under_40_share": 0.686
+  },
+  "5311": {
+   "women_share": 0.816,
+   "growth_10y": 0.082,
+   "age_55_share": 0.198,
+   "age_under_40_share": 0.511
+  },
+  "5312": {
+   "women_share": 0.682,
+   "growth_10y": 0.148,
+   "age_55_share": 0.235,
+   "age_under_40_share": 0.493
+  },
+  "5321": {
+   "women_share": 0.823,
+   "growth_10y": 0.035,
+   "age_55_share": 0.3,
+   "age_under_40_share": 0.392
+  },
+  "5322": {
+   "women_share": 0.778,
+   "growth_10y": 0.301,
+   "age_55_share": 0.247,
+   "age_under_40_share": 0.554
+  },
+  "5329": {
+   "women_share": 0.761,
+   "growth_10y": 0.133,
+   "age_55_share": 0.143,
+   "age_under_40_share": 0.693
+  },
+  "5411": {
+   "women_share": 0.079,
+   "growth_10y": 0.114,
+   "age_55_share": 0.19,
+   "age_under_40_share": 0.377
+  },
+  "5413": {
+   "women_share": 0.455,
+   "growth_10y": 0.024,
+   "age_55_share": 0.175,
+   "age_under_40_share": 0.57
+  },
+  "5414": {
+   "women_share": 0.249,
+   "growth_10y": 0.062,
+   "age_55_share": 0.125,
+   "age_under_40_share": 0.694
+  },
+  "5419": {
+   "women_share": 0.431,
+   "growth_10y": -0.011,
+   "age_55_share": 0.173,
+   "age_under_40_share": 0.656
+  },
+  "6111": {
+   "women_share": 0.138,
+   "age_55_share": 0.185,
+   "age_under_40_share": 0.576
+  },
+  "6113": {
+   "women_share": 0.336,
+   "growth_10y": 0.21,
+   "age_55_share": 0.184,
+   "age_under_40_share": 0.54
+  },
+  "6121": {
+   "women_share": 0.343,
+   "growth_10y": -0.056,
+   "age_55_share": 0.186,
+   "age_under_40_share": 0.667
+  },
+  "6122": {
+   "women_share": 0.388,
+   "growth_10y": 0.298,
+   "age_55_share": 0.249,
+   "age_under_40_share": 0.5
+  },
+  "6130": {
+   "women_share": 0.304,
+   "growth_10y": -0.04,
+   "age_55_share": 0.163,
+   "age_under_40_share": 0.696
+  },
+  "6210": {
+   "women_share": 0.052,
+   "growth_10y": 0.331,
+   "age_55_share": 0.135,
+   "age_under_40_share": 0.601
+  },
+  "6221": {
+   "women_share": 0.214,
+   "growth_10y": 0.689,
+   "age_55_share": 0.115,
+   "age_under_40_share": 0.707
+  },
+  "6222": {
+   "women_share": 0.121,
+   "growth_10y": -0.047,
+   "age_55_share": 0.28,
+   "age_under_40_share": 0.457
+  },
+  "7112": {
+   "women_share": 0.022,
+   "growth_10y": -0.078,
+   "age_55_share": 0.236,
+   "age_under_40_share": 0.391
+  },
+  "7113": {
+   "women_share": 0.061,
+   "growth_10y": 0.094,
+   "age_55_share": 0.303,
+   "age_under_40_share": 0.369
+  },
+  "7114": {
+   "women_share": 0.016,
+   "growth_10y": 0.013,
+   "age_55_share": 0.176,
+   "age_under_40_share": 0.466
+  },
+  "7115": {
+   "women_share": 0.022,
+   "growth_10y": -0.024,
+   "age_55_share": 0.175,
+   "age_under_40_share": 0.49
+  },
+  "7119": {
+   "women_share": 0.011,
+   "growth_10y": 0.407,
+   "age_55_share": 0.11,
+   "age_under_40_share": 0.495
+  },
+  "7121": {
+   "women_share": 0.013,
+   "growth_10y": 0.066,
+   "age_55_share": 0.15,
+   "age_under_40_share": 0.459
+  },
+  "7122": {
+   "women_share": 0.014,
+   "growth_10y": 0.246,
+   "age_55_share": 0.171,
+   "age_under_40_share": 0.357
+  },
+  "7124": {
+   "women_share": 0.05,
+   "growth_10y": -0.168,
+   "age_55_share": 0.179,
+   "age_under_40_share": 0.393
+  },
+  "7125": {
+   "women_share": 0.022,
+   "growth_10y": -0.036,
+   "age_55_share": 0.213,
+   "age_under_40_share": 0.406
+  },
+  "7126": {
+   "women_share": 0.031,
+   "growth_10y": 0.154,
+   "age_55_share": 0.172,
+   "age_under_40_share": 0.522
+  },
+  "7127": {
+   "women_share": 0.013,
+   "growth_10y": 0.299,
+   "age_55_share": 0.13,
+   "age_under_40_share": 0.615
+  },
+  "7131": {
+   "women_share": 0.084,
+   "growth_10y": 0.071,
+   "age_55_share": 0.194,
+   "age_under_40_share": 0.395
+  },
+  "7132": {
+   "women_share": 0.105,
+   "growth_10y": 0.146,
+   "age_55_share": 0.155,
+   "age_under_40_share": 0.423
+  },
+  "7133": {
+   "women_share": 0.153,
+   "growth_10y": 0.035,
+   "age_55_share": 0.207,
+   "age_under_40_share": 0.464
+  },
+  "7211": {
+   "women_share": 0.052,
+   "growth_10y": -0.351,
+   "age_55_share": 0.327,
+   "age_under_40_share": 0.301
+  },
+  "7212": {
+   "women_share": 0.05,
+   "growth_10y": -0.05,
+   "age_55_share": 0.199,
+   "age_under_40_share": 0.385
+  },
+  "7213": {
+   "women_share": 0.052,
+   "growth_10y": 0.024,
+   "age_55_share": 0.187,
+   "age_under_40_share": 0.526
+  },
+  "7214": {
+   "women_share": 0.032,
+   "growth_10y": -0.12,
+   "age_55_share": 0.222,
+   "age_under_40_share": 0.389
+  },
+  "7215": {
+   "women_share": 0.041,
+   "growth_10y": 1.145,
+   "age_55_share": 0.133,
+   "age_under_40_share": 0.523
+  },
+  "7221": {
+   "women_share": 0.258,
+   "age_55_share": 0.208,
+   "age_under_40_share": 0.495
+  },
+  "7222": {
+   "women_share": 0.059,
+   "growth_10y": 0.347,
+   "age_55_share": 0.127,
+   "age_under_40_share": 0.606
+  },
+  "7223": {
+   "women_share": 0.091,
+   "growth_10y": -0.285,
+   "age_55_share": 0.237,
+   "age_under_40_share": 0.501
+  },
+  "7224": {
+   "women_share": 0.042
+  },
+  "7231": {
+   "women_share": 0.034,
+   "growth_10y": 0.171,
+   "age_55_share": 0.142,
+   "age_under_40_share": 0.604
+  },
+  "7232": {
+   "women_share": 0.084,
+   "growth_10y": -0.489,
+   "age_55_share": 0.21,
+   "age_under_40_share": 0.583
+  },
+  "7233": {
+   "women_share": 0.054,
+   "growth_10y": 0.126,
+   "age_55_share": 0.186,
+   "age_under_40_share": 0.559
+  },
+  "7234": {
+   "women_share": 0.03,
+   "age_55_share": 0.072,
+   "age_under_40_share": 0.742
+  },
+  "7311": {
+   "women_share": 0.109,
+   "growth_10y": -0.062,
+   "age_55_share": 0.297,
+   "age_under_40_share": 0.386
+  },
+  "7312": {
+   "women_share": 0.203
+  },
+  "7313": {
+   "women_share": 0.558,
+   "growth_10y": -0.025,
+   "age_55_share": 0.377,
+   "age_under_40_share": 0.28
+  },
+  "7315": {
+   "women_share": 0.25
+  },
+  "7318": {
+   "women_share": 0.946,
+   "growth_10y": 0.144,
+   "age_55_share": 0.415,
+   "age_under_40_share": 0.234
+  },
+  "7319": {
+   "women_share": 0.329,
+   "age_55_share": 0.24,
+   "age_under_40_share": 0.407
+  },
+  "7321": {
+   "women_share": 0.445,
+   "growth_10y": -0.47,
+   "age_55_share": 0.3,
+   "age_under_40_share": 0.336
+  },
+  "7322": {
+   "women_share": 0.259,
+   "growth_10y": -0.38,
+   "age_55_share": 0.349,
+   "age_under_40_share": 0.368
+  },
+  "7323": {
+   "women_share": 0.256,
+   "growth_10y": -0.377,
+   "age_55_share": 0.31,
+   "age_under_40_share": 0.289
+  },
+  "7411": {
+   "women_share": 0.041,
+   "growth_10y": 0.202,
+   "age_55_share": 0.14,
+   "age_under_40_share": 0.64
+  },
+  "7412": {
+   "women_share": 0.067,
+   "growth_10y": 0.101,
+   "age_55_share": 0.151,
+   "age_under_40_share": 0.647
+  },
+  "7413": {
+   "women_share": 0.052,
+   "growth_10y": -0.107,
+   "age_55_share": 0.168,
+   "age_under_40_share": 0.674
+  },
+  "7421": {
+   "women_share": 0.123,
+   "growth_10y": -0.145,
+   "age_55_share": 0.255,
+   "age_under_40_share": 0.395
+  },
+  "7422": {
+   "women_share": 0.07,
+   "growth_10y": 0.174,
+   "age_55_share": 0.122,
+   "age_under_40_share": 0.685
+  },
+  "7511": {
+   "women_share": 0.206,
+   "growth_10y": -0.114,
+   "age_55_share": 0.185,
+   "age_under_40_share": 0.448
+  },
+  "7512": {
+   "women_share": 0.464,
+   "growth_10y": -0.121,
+   "age_55_share": 0.139,
+   "age_under_40_share": 0.545
+  },
+  "7515": {
+   "women_share": 0.511
+  },
+  "7522": {
+   "women_share": 0.091,
+   "growth_10y": 0.077,
+   "age_55_share": 0.216,
+   "age_under_40_share": 0.409
+  },
+  "7531": {
+   "women_share": 0.817,
+   "growth_10y": 0.302,
+   "age_55_share": 0.268,
+   "age_under_40_share": 0.343
+  },
+  "7534": {
+   "women_share": 0.357,
+   "growth_10y": -0.199,
+   "age_55_share": 0.37,
+   "age_under_40_share": 0.266
+  },
+  "7535": {
+   "women_share": 0.69
+  },
+  "7541": {
+   "women_share": 0.039,
+   "growth_10y": 0.478,
+   "age_55_share": 0.09,
+   "age_under_40_share": 0.649
+  },
+  "7542": {
+   "women_share": 0.041,
+   "growth_10y": 0.545,
+   "age_55_share": 0.121,
+   "age_under_40_share": 0.627
+  },
+  "7544": {
+   "women_share": 0.131,
+   "growth_10y": 0.475,
+   "age_55_share": 0.2,
+   "age_under_40_share": 0.4
+  },
+  "7549": {
+   "women_share": 0.934,
+   "growth_10y": -0.217,
+   "age_55_share": 0.218,
+   "age_under_40_share": 0.459
+  },
+  "8111": {
+   "women_share": 0.06,
+   "growth_10y": -0.182,
+   "age_55_share": 0.22,
+   "age_under_40_share": 0.538
+  },
+  "8112": {
+   "women_share": 0.127,
+   "age_55_share": 0.28,
+   "age_under_40_share": 0.369
+  },
+  "8113": {
+   "women_share": 0.095,
+   "growth_10y": 0.115,
+   "age_55_share": 0.185,
+   "age_under_40_share": 0.483
+  },
+  "8114": {
+   "women_share": 0.044,
+   "growth_10y": 0.09,
+   "age_55_share": 0.217,
+   "age_under_40_share": 0.456
+  },
+  "8121": {
+   "women_share": 0.158,
+   "growth_10y": 0.021,
+   "age_55_share": 0.207,
+   "age_under_40_share": 0.501
+  },
+  "8131": {
+   "women_share": 0.188,
+   "growth_10y": 0.111,
+   "age_55_share": 0.194,
+   "age_under_40_share": 0.574
+  },
+  "8141": {
+   "women_share": 0.048,
+   "growth_10y": -0.18,
+   "age_55_share": 0.289,
+   "age_under_40_share": 0.371
+  },
+  "8142": {
+   "women_share": 0.168,
+   "growth_10y": -0.055,
+   "age_55_share": 0.233,
+   "age_under_40_share": 0.449
+  },
+  "8143": {
+   "women_share": 0.21,
+   "growth_10y": 0.334,
+   "age_55_share": 0.269,
+   "age_under_40_share": 0.439
+  },
+  "8151": {
+   "women_share": 0.66,
+   "age_55_share": 0.238,
+   "age_under_40_share": 0.43
+  },
+  "8152": {
+   "women_share": 0.449,
+   "growth_10y": 0.207,
+   "age_55_share": 0.211,
+   "age_under_40_share": 0.438
+  },
+  "8153": {
+   "women_share": 0.802,
+   "growth_10y": -0.17,
+   "age_55_share": 0.319,
+   "age_under_40_share": 0.29
+  },
+  "8154": {
+   "women_share": 0.4
+  },
+  "8157": {
+   "women_share": 0.614,
+   "growth_10y": 0.19,
+   "age_55_share": 0.188,
+   "age_under_40_share": 0.509
+  },
+  "8160": {
+   "women_share": 0.38,
+   "growth_10y": 0.204,
+   "age_55_share": 0.151,
+   "age_under_40_share": 0.545
+  },
+  "8171": {
+   "women_share": 0.15,
+   "growth_10y": -0.04,
+   "age_55_share": 0.257,
+   "age_under_40_share": 0.431
+  },
+  "8172": {
+   "women_share": 0.11,
+   "growth_10y": -0.006,
+   "age_55_share": 0.306,
+   "age_under_40_share": 0.383
+  },
+  "8181": {
+   "women_share": 0.173,
+   "growth_10y": -0.226,
+   "age_55_share": 0.208,
+   "age_under_40_share": 0.47
+  },
+  "8182": {
+   "women_share": 0.06,
+   "growth_10y": 0.213,
+   "age_55_share": 0.319,
+   "age_under_40_share": 0.299
+  },
+  "8183": {
+   "women_share": 0.353,
+   "growth_10y": -0.04,
+   "age_55_share": 0.235,
+   "age_under_40_share": 0.425
+  },
+  "8211": {
+   "women_share": 0.051,
+   "growth_10y": 0.308,
+   "age_55_share": 0.18,
+   "age_under_40_share": 0.465
+  },
+  "8212": {
+   "women_share": 0.319,
+   "growth_10y": 0.372,
+   "age_55_share": 0.181,
+   "age_under_40_share": 0.512
+  },
+  "8219": {
+   "women_share": 0.0
+  },
+  "8311": {
+   "women_share": 0.114,
+   "growth_10y": 0.324,
+   "age_55_share": 0.19,
+   "age_under_40_share": 0.423
+  },
+  "8312": {
+   "women_share": 0.147
+  },
+  "8322": {
+   "women_share": 0.096,
+   "growth_10y": 0.119,
+   "age_55_share": 0.283,
+   "age_under_40_share": 0.445
+  },
+  "8331": {
+   "women_share": 0.084,
+   "growth_10y": 0.206,
+   "age_55_share": 0.509,
+   "age_under_40_share": 0.158
+  },
+  "8332": {
+   "women_share": 0.045,
+   "growth_10y": -0.011,
+   "age_55_share": 0.305,
+   "age_under_40_share": 0.356
+  },
+  "8341": {
+   "women_share": 0.028,
+   "growth_10y": 0.285,
+   "age_55_share": 0.254,
+   "age_under_40_share": 0.508
+  },
+  "8342": {
+   "women_share": 0.042,
+   "growth_10y": 0.073,
+   "age_55_share": 0.241,
+   "age_under_40_share": 0.496
+  },
+  "8343": {
+   "women_share": 0.051,
+   "growth_10y": 0.126,
+   "age_55_share": 0.296,
+   "age_under_40_share": 0.362
+  },
+  "8344": {
+   "women_share": 0.034,
+   "growth_10y": -0.237,
+   "age_55_share": 0.335,
+   "age_under_40_share": 0.343
+  },
+  "8350": {
+   "women_share": 0.087,
+   "growth_10y": 0.275,
+   "age_55_share": 0.173,
+   "age_under_40_share": 0.636
+  },
+  "9111": {
+   "women_share": 0.924,
+   "growth_10y": 0.578,
+   "age_55_share": 0.131,
+   "age_under_40_share": 0.463
+  },
+  "9112": {
+   "women_share": 0.788,
+   "growth_10y": -0.035,
+   "age_55_share": 0.238,
+   "age_under_40_share": 0.382
+  },
+  "9122": {
+   "women_share": 0.127,
+   "growth_10y": 0.231,
+   "age_55_share": 0.125,
+   "age_under_40_share": 0.619
+  },
+  "9123": {
+   "women_share": 0.048,
+   "age_55_share": 0.11,
+   "age_under_40_share": 0.541
+  },
+  "9211": {
+   "women_share": 0.465,
+   "age_55_share": 0.077,
+   "age_under_40_share": 0.707
+  },
+  "9212": {
+   "women_share": 0.787,
+   "growth_10y": 0.213,
+   "age_55_share": 0.069,
+   "age_under_40_share": 0.783
+  },
+  "9213": {
+   "women_share": 0.321,
+   "growth_10y": 1.159,
+   "age_55_share": 0.113,
+   "age_under_40_share": 0.737
+  },
+  "9214": {
+   "women_share": 0.221,
+   "growth_10y": 0.142,
+   "age_55_share": 0.146,
+   "age_under_40_share": 0.623
+  },
+  "9215": {
+   "women_share": 0.096,
+   "age_55_share": 0.135,
+   "age_under_40_share": 0.663
+  },
+  "9216": {
+   "women_share": 0.315,
+   "age_55_share": 0.034,
+   "age_under_40_share": 0.917
+  },
+  "9312": {
+   "women_share": 0.067,
+   "growth_10y": 0.132,
+   "age_55_share": 0.16,
+   "age_under_40_share": 0.598
+  },
+  "9313": {
+   "women_share": 0.066,
+   "growth_10y": 0.042,
+   "age_55_share": 0.102,
+   "age_under_40_share": 0.651
+  },
+  "9321": {
+   "women_share": 0.394,
+   "growth_10y": -0.33,
+   "age_55_share": 0.148,
+   "age_under_40_share": 0.545
+  },
+  "9329": {
+   "women_share": 0.176,
+   "growth_10y": 0.187,
+   "age_55_share": 0.156,
+   "age_under_40_share": 0.616
+  },
+  "9333": {
+   "women_share": 0.146,
+   "growth_10y": 0.465,
+   "age_55_share": 0.132,
+   "age_under_40_share": 0.692
+  },
+  "9334": {
+   "women_share": 0.233,
+   "growth_10y": 0.496,
+   "age_55_share": 0.104,
+   "age_under_40_share": 0.767
+  },
+  "9412": {
+   "women_share": 0.686,
+   "growth_10y": 0.01,
+   "age_55_share": 0.153,
+   "age_under_40_share": 0.62
+  },
+  "9510": {
+   "women_share": 0.156,
+   "growth_10y": 0.376,
+   "age_55_share": 0.256,
+   "age_under_40_share": 0.413
+  },
+  "9611": {
+   "women_share": 0.098,
+   "growth_10y": 0.127,
+   "age_55_share": 0.239,
+   "age_under_40_share": 0.42
+  },
+  "9612": {
+   "women_share": 0.152,
+   "growth_10y": 0.738,
+   "age_55_share": 0.218,
+   "age_under_40_share": 0.49
+  },
+  "9621": {
+   "women_share": 0.173,
+   "growth_10y": -0.141,
+   "age_55_share": 0.128,
+   "age_under_40_share": 0.612
+  },
+  "9622": {
+   "women_share": 0.327,
+   "growth_10y": 0.16,
+   "age_55_share": 0.171,
+   "age_under_40_share": 0.677
+  },
+  "9623": {
+   "women_share": 0.41
+  },
+  "9629": {
+   "women_share": 0.551,
+   "growth_10y": 1.941,
+   "age_55_share": 0.168,
+   "age_under_40_share": 0.764
+  }
+ },
+ "regions": {
+  "31": {
+   "name": "Østfold",
+   "level": "fylke",
+   "by_group": {
+    "1": 11100,
+    "2": 32142,
+    "3_01-03": 21043,
+    "4": 10617,
+    "5": 33105,
+    "6": 851,
+    "7": 12511,
+    "8": 10376,
+    "9": 6989,
+    "0b": 8563
+   }
+  },
+  "3101": {
+   "name": "Halden",
+   "level": "kommune",
+   "by_group": {
+    "1": 981,
+    "2": 3145,
+    "3_01-03": 2058,
+    "4": 757,
+    "5": 3392,
+    "6": 70,
+    "7": 1003,
+    "8": 1484,
+    "9": 589,
+    "0b": 781
+   }
+  },
+  "3103": {
+   "name": "Moss",
+   "level": "kommune",
+   "by_group": {
+    "1": 2185,
+    "2": 6036,
+    "3_01-03": 3848,
+    "4": 2170,
+    "5": 5502,
+    "6": 96,
+    "7": 1616,
+    "8": 1133,
+    "9": 1112,
+    "0b": 1362
+   }
+  },
+  "3105": {
+   "name": "Sarpsborg",
+   "level": "kommune",
+   "by_group": {
+    "1": 1844,
+    "2": 5848,
+    "3_01-03": 3780,
+    "4": 1882,
+    "5": 6693,
+    "6": 125,
+    "7": 2636,
+    "8": 2244,
+    "9": 1391,
+    "0b": 1219
+   }
+  },
+  "3107": {
+   "name": "Fredrikstad",
+   "level": "kommune",
+   "by_group": {
+    "1": 3054,
+    "2": 9994,
+    "3_01-03": 5973,
+    "4": 2624,
+    "5": 8954,
+    "6": 148,
+    "7": 3084,
+    "8": 2418,
+    "9": 1687,
+    "0b": 2071
+   }
+  },
+  "3110": {
+   "name": "Hvaler",
+   "level": "kommune",
+   "by_group": {
+    "1": 223,
+    "2": 480,
+    "3_01-03": 302,
+    "4": 114,
+    "5": 402,
+    "6": 16,
+    "7": 175,
+    "8": 77,
+    "9": 72,
+    "0b": 201
+   }
+  },
+  "3112": {
+   "name": "Råde",
+   "level": "kommune",
+   "by_group": {
+    "1": 327,
+    "2": 769,
+    "3_01-03": 533,
+    "4": 273,
+    "5": 755,
+    "6": 55,
+    "7": 405,
+    "8": 281,
+    "9": 184,
+    "0b": 252
+   }
+  },
+  "3114": {
+   "name": "Våler (Østfold)",
+   "level": "kommune",
+   "by_group": {
+    "1": 268,
+    "2": 609,
+    "3_01-03": 491,
+    "4": 295,
+    "5": 609,
+    "6": 30,
+    "7": 317,
+    "8": 181,
+    "9": 174,
+    "0b": 188
+   }
+  },
+  "3116": {
+   "name": "Skiptvet",
+   "level": "kommune",
+   "by_group": {
+    "1": 132,
+    "2": 281,
+    "3_01-03": 271,
+    "4": 141,
+    "5": 437,
+    "6": 21,
+    "7": 274,
+    "8": 131,
+    "9": 107,
+    "0b": 172
+   }
+  },
+  "3118": {
+   "name": "Indre Østfold",
+   "level": "kommune",
+   "by_group": {
+    "1": 1642,
+    "2": 4001,
+    "3_01-03": 3029,
+    "4": 1974,
+    "5": 5035,
+    "6": 190,
+    "7": 2360,
+    "8": 1715,
+    "9": 1282,
+    "0b": 1590
+   }
+  },
+  "3120": {
+   "name": "Rakkestad",
+   "level": "kommune",
+   "by_group": {
+    "1": 277,
+    "2": 638,
+    "3_01-03": 482,
+    "4": 244,
+    "5": 863,
+    "6": 62,
+    "7": 414,
+    "8": 498,
+    "9": 255,
+    "0b": 426
+   }
+  },
+  "3122": {
+   "name": "Marker",
+   "level": "kommune",
+   "by_group": {
+    "1": 128,
+    "2": 243,
+    "3_01-03": 198,
+    "4": 116,
+    "5": 340,
+    "6": 22,
+    "7": 167,
+    "8": 135,
+    "9": 96,
+    "0b": 219
+   }
+  },
+  "3124": {
+   "name": "Aremark",
+   "level": "kommune",
+   "by_group": {
+    "1": 39,
+    "2": 98,
+    "3_01-03": 78,
+    "4": 27,
+    "5": 123,
+    "6": 16,
+    "7": 60,
+    "8": 79,
+    "9": 40,
+    "0b": 82
+   }
+  },
+  "32": {
+   "name": "Akershus",
+   "level": "fylke",
+   "by_group": {
+    "1": 39844,
+    "2": 104716,
+    "3_01-03": 62231,
+    "4": 28831,
+    "5": 73078,
+    "6": 1051,
+    "7": 25051,
+    "8": 13850,
+    "9": 16073,
+    "0b": 20410
+   }
+  },
+  "3201": {
+   "name": "Bærum",
+   "level": "kommune",
+   "by_group": {
+    "1": 9462,
+    "2": 23480,
+    "3_01-03": 11894,
+    "4": 3204,
+    "5": 10717,
+    "6": 107,
+    "7": 2670,
+    "8": 1154,
+    "9": 1967,
+    "0b": 3941
+   }
+  },
+  "3203": {
+   "name": "Asker",
+   "level": "kommune",
+   "by_group": {
+    "1": 6333,
+    "2": 15728,
+    "3_01-03": 8835,
+    "4": 2884,
+    "5": 9275,
+    "6": 133,
+    "7": 2780,
+    "8": 1421,
+    "9": 1639,
+    "0b": 3108
+   }
+  },
+  "3205": {
+   "name": "Lillestrøm",
+   "level": "kommune",
+   "by_group": {
+    "1": 4598,
+    "2": 12782,
+    "3_01-03": 8447,
+    "4": 4455,
+    "5": 9890,
+    "6": 112,
+    "7": 3977,
+    "8": 2087,
+    "9": 2408,
+    "0b": 2180
+   }
+  },
+  "3207": {
+   "name": "Nordre Follo",
+   "level": "kommune",
+   "by_group": {
+    "1": 3587,
+    "2": 10239,
+    "3_01-03": 5766,
+    "4": 2767,
+    "5": 5485,
+    "6": 53,
+    "7": 1804,
+    "8": 919,
+    "9": 1111,
+    "0b": 1462
+   }
+  },
+  "3209": {
+   "name": "Ullensaker",
+   "level": "kommune",
+   "by_group": {
+    "1": 1928,
+    "2": 4422,
+    "3_01-03": 3670,
+    "4": 2692,
+    "5": 5518,
+    "6": 62,
+    "7": 1779,
+    "8": 1270,
+    "9": 1466,
+    "0b": 978
+   }
+  },
+  "3212": {
+   "name": "Nesodden",
+   "level": "kommune",
+   "by_group": {
+    "1": 1149,
+    "2": 3678,
+    "3_01-03": 1446,
+    "4": 423,
+    "5": 1920,
+    "6": 33,
+    "7": 473,
+    "8": 176,
+    "9": 342,
+    "0b": 915
+   }
+  },
+  "3214": {
+   "name": "Frogn",
+   "level": "kommune",
+   "by_group": {
+    "1": 1020,
+    "2": 2163,
+    "3_01-03": 1351,
+    "4": 554,
+    "5": 1635,
+    "6": 41,
+    "7": 474,
+    "8": 236,
+    "9": 278,
+    "0b": 592
+   }
+  },
+  "3216": {
+   "name": "Vestby",
+   "level": "kommune",
+   "by_group": {
+    "1": 993,
+    "2": 2480,
+    "3_01-03": 1560,
+    "4": 1047,
+    "5": 2009,
+    "6": 26,
+    "7": 619,
+    "8": 354,
+    "9": 335,
+    "0b": 605
+   }
+  },
+  "3218": {
+   "name": "Ås",
+   "level": "kommune",
+   "by_group": {
+    "1": 1001,
+    "2": 3680,
+    "3_01-03": 1837,
+    "4": 823,
+    "5": 2156,
+    "6": 47,
+    "7": 737,
+    "8": 345,
+    "9": 539,
+    "0b": 594
+   }
+  },
+  "3220": {
+   "name": "Enebakk",
+   "level": "kommune",
+   "by_group": {
+    "1": 498,
+    "2": 1118,
+    "3_01-03": 890,
+    "4": 541,
+    "5": 1268,
+    "6": 29,
+    "7": 666,
+    "8": 333,
+    "9": 305,
+    "0b": 378
+   }
+  },
+  "3222": {
+   "name": "Lørenskog",
+   "level": "kommune",
+   "by_group": {
+    "1": 2364,
+    "2": 7123,
+    "3_01-03": 4342,
+    "4": 2433,
+    "5": 5270,
+    "6": 30,
+    "7": 1786,
+    "8": 973,
+    "9": 1196,
+    "0b": 1259
+   }
+  },
+  "3224": {
+   "name": "Rælingen",
+   "level": "kommune",
+   "by_group": {
+    "1": 1076,
+    "2": 2852,
+    "3_01-03": 1754,
+    "4": 921,
+    "5": 2177,
+    "6": 14,
+    "7": 874,
+    "8": 382,
+    "9": 516,
+    "0b": 499
+   }
+  },
+  "3226": {
+   "name": "Aurskog-Høland",
+   "level": "kommune",
+   "by_group": {
+    "1": 682,
+    "2": 1503,
+    "3_01-03": 1160,
+    "4": 713,
+    "5": 1959,
+    "6": 61,
+    "7": 975,
+    "8": 715,
+    "9": 485,
+    "0b": 659
+   }
+  },
+  "3228": {
+   "name": "Nes",
+   "level": "kommune",
+   "by_group": {
+    "1": 922,
+    "2": 2435,
+    "3_01-03": 1753,
+    "4": 1103,
+    "5": 2745,
+    "6": 106,
+    "7": 1230,
+    "8": 775,
+    "9": 703,
+    "0b": 725
+   }
+  },
+  "3230": {
+   "name": "Gjerdrum",
+   "level": "kommune",
+   "by_group": {
+    "1": 461,
+    "2": 821,
+    "3_01-03": 651,
+    "4": 335,
+    "5": 721,
+    "6": 14,
+    "7": 381,
+    "8": 187,
+    "9": 163,
+    "0b": 220
+   }
+  },
+  "3232": {
+   "name": "Nittedal",
+   "level": "kommune",
+   "by_group": {
+    "1": 1408,
+    "2": 3795,
+    "3_01-03": 2274,
+    "4": 1014,
+    "5": 2493,
+    "6": 33,
+    "7": 1011,
+    "8": 535,
+    "9": 511,
+    "0b": 633
+   }
+  },
+  "3234": {
+   "name": "Lunner",
+   "level": "kommune",
+   "by_group": {
+    "1": 371,
+    "2": 1042,
+    "3_01-03": 695,
+    "4": 329,
+    "5": 1092,
+    "6": 31,
+    "7": 414,
+    "8": 268,
+    "9": 257,
+    "0b": 293
+   }
+  },
+  "3236": {
+   "name": "Jevnaker",
+   "level": "kommune",
+   "by_group": {
+    "1": 276,
+    "2": 627,
+    "3_01-03": 484,
+    "4": 219,
+    "5": 855,
+    "6": 18,
+    "7": 342,
+    "8": 262,
+    "9": 190,
+    "0b": 199
+   }
+  },
+  "3238": {
+   "name": "Nannestad",
+   "level": "kommune",
+   "by_group": {
+    "1": 618,
+    "2": 1435,
+    "3_01-03": 1255,
+    "4": 1017,
+    "5": 2063,
+    "6": 26,
+    "7": 789,
+    "8": 621,
+    "9": 641,
+    "0b": 387
+   }
+  },
+  "3240": {
+   "name": "Eidsvoll",
+   "level": "kommune",
+   "by_group": {
+    "1": 994,
+    "2": 3075,
+    "3_01-03": 2015,
+    "4": 1234,
+    "5": 3507,
+    "6": 67,
+    "7": 1126,
+    "8": 739,
+    "9": 881,
+    "0b": 657
+   }
+  },
+  "3242": {
+   "name": "Hurdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 103,
+    "2": 238,
+    "3_01-03": 152,
+    "4": 123,
+    "5": 323,
+    "6": 8,
+    "7": 144,
+    "8": 98,
+    "9": 140,
+    "0b": 126
+   }
+  },
+  "03": {
+   "name": "Oslo - Oslove",
+   "level": "fylke",
+   "by_group": {
+    "1": 37250,
+    "2": 151650,
+    "3_01-03": 62787,
+    "4": 24036,
+    "5": 68990,
+    "6": 343,
+    "7": 13087,
+    "8": 8617,
+    "9": 14013,
+    "0b": 23624
+   }
+  },
+  "0301": {
+   "name": "Oslo - Oslove",
+   "level": "kommune",
+   "by_group": {
+    "1": 37250,
+    "2": 151650,
+    "3_01-03": 62787,
+    "4": 24036,
+    "5": 68990,
+    "6": 343,
+    "7": 13087,
+    "8": 8617,
+    "9": 14013,
+    "0b": 23624
+   }
+  },
+  "3301": {
+   "name": "Drammen",
+   "level": "kommune",
+   "by_group": {
+    "1": 4431,
+    "2": 12758,
+    "3_01-03": 8073,
+    "4": 3638,
+    "5": 11828,
+    "6": 122,
+    "7": 3887,
+    "8": 2613,
+    "9": 2411,
+    "0b": 2458
+   }
+  },
+  "3303": {
+   "name": "Kongsberg",
+   "level": "kommune",
+   "by_group": {
+    "1": 1310,
+    "2": 3492,
+    "3_01-03": 3233,
+    "4": 645,
+    "5": 2923,
+    "6": 53,
+    "7": 1246,
+    "8": 737,
+    "9": 566,
+    "0b": 670
+   }
+  },
+  "3305": {
+   "name": "Ringerike",
+   "level": "kommune",
+   "by_group": {
+    "1": 1130,
+    "2": 3159,
+    "3_01-03": 1965,
+    "4": 895,
+    "5": 3796,
+    "6": 86,
+    "7": 1359,
+    "8": 1171,
+    "9": 831,
+    "0b": 988
+   }
+  },
+  "3310": {
+   "name": "Hole",
+   "level": "kommune",
+   "by_group": {
+    "1": 405,
+    "2": 976,
+    "3_01-03": 550,
+    "4": 215,
+    "5": 673,
+    "6": 49,
+    "7": 250,
+    "8": 104,
+    "9": 144,
+    "0b": 253
+   }
+  },
+  "3312": {
+   "name": "Lier",
+   "level": "kommune",
+   "by_group": {
+    "1": 1456,
+    "2": 3638,
+    "3_01-03": 2424,
+    "4": 1048,
+    "5": 2719,
+    "6": 176,
+    "7": 1068,
+    "8": 813,
+    "9": 601,
+    "0b": 765
+   }
+  },
+  "3314": {
+   "name": "Øvre Eiker",
+   "level": "kommune",
+   "by_group": {
+    "1": 848,
+    "2": 2094,
+    "3_01-03": 1543,
+    "4": 694,
+    "5": 2246,
+    "6": 94,
+    "7": 1207,
+    "8": 664,
+    "9": 516,
+    "0b": 567
+   }
+  },
+  "3316": {
+   "name": "Modum",
+   "level": "kommune",
+   "by_group": {
+    "1": 471,
+    "2": 1258,
+    "3_01-03": 914,
+    "4": 382,
+    "5": 1572,
+    "6": 47,
+    "7": 806,
+    "8": 602,
+    "9": 431,
+    "0b": 470
+   }
+  },
+  "3318": {
+   "name": "Krødsherad",
+   "level": "kommune",
+   "by_group": {
+    "1": 88,
+    "2": 154,
+    "3_01-03": 105,
+    "4": 59,
+    "5": 287,
+    "6": 3,
+    "7": 124,
+    "8": 124,
+    "9": 72,
+    "0b": 119
+   }
+  },
+  "3320": {
+   "name": "Flå",
+   "level": "kommune",
+   "by_group": {
+    "1": 57,
+    "2": 74,
+    "3_01-03": 47,
+    "4": 28,
+    "5": 162,
+    "6": 3,
+    "7": 56,
+    "8": 68,
+    "9": 26,
+    "0b": 58
+   }
+  },
+  "3322": {
+   "name": "Nesbyen",
+   "level": "kommune",
+   "by_group": {
+    "1": 141,
+    "2": 236,
+    "3_01-03": 181,
+    "4": 62,
+    "5": 397,
+    "6": 6,
+    "7": 201,
+    "8": 164,
+    "9": 92,
+    "0b": 171
+   }
+  },
+  "3324": {
+   "name": "Gol",
+   "level": "kommune",
+   "by_group": {
+    "1": 232,
+    "2": 339,
+    "3_01-03": 279,
+    "4": 215,
+    "5": 653,
+    "6": 12,
+    "7": 297,
+    "8": 206,
+    "9": 187,
+    "0b": 210
+   }
+  },
+  "3326": {
+   "name": "Hemsedal",
+   "level": "kommune",
+   "by_group": {
+    "1": 153,
+    "2": 242,
+    "3_01-03": 153,
+    "4": 56,
+    "5": 398,
+    "6": 12,
+    "7": 124,
+    "8": 78,
+    "9": 87,
+    "0b": 209
+   }
+  },
+  "3328": {
+   "name": "Ål",
+   "level": "kommune",
+   "by_group": {
+    "1": 203,
+    "2": 536,
+    "3_01-03": 241,
+    "4": 138,
+    "5": 557,
+    "6": 22,
+    "7": 268,
+    "8": 186,
+    "9": 195,
+    "0b": 242
+   }
+  },
+  "3330": {
+   "name": "Hol",
+   "level": "kommune",
+   "by_group": {
+    "1": 206,
+    "2": 370,
+    "3_01-03": 211,
+    "4": 202,
+    "5": 654,
+    "6": 20,
+    "7": 241,
+    "8": 143,
+    "9": 143,
+    "0b": 237
+   }
+  },
+  "3332": {
+   "name": "Sigdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 150,
+    "2": 223,
+    "3_01-03": 187,
+    "4": 71,
+    "5": 359,
+    "6": 21,
+    "7": 216,
+    "8": 196,
+    "9": 198,
+    "0b": 220
+   }
+  },
+  "3334": {
+   "name": "Flesberg",
+   "level": "kommune",
+   "by_group": {
+    "1": 115,
+    "2": 194,
+    "3_01-03": 185,
+    "4": 62,
+    "5": 337,
+    "6": 12,
+    "7": 176,
+    "8": 126,
+    "9": 91,
+    "0b": 113
+   }
+  },
+  "3336": {
+   "name": "Rollag",
+   "level": "kommune",
+   "by_group": {
+    "1": 53,
+    "2": 111,
+    "3_01-03": 71,
+    "4": 19,
+    "5": 189,
+    "6": 10,
+    "7": 73,
+    "8": 60,
+    "9": 60,
+    "0b": 88
+   }
+  },
+  "3338": {
+   "name": "Nore og Uvdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 84,
+    "2": 210,
+    "3_01-03": 107,
+    "4": 52,
+    "5": 290,
+    "6": 8,
+    "7": 184,
+    "8": 109,
+    "9": 73,
+    "0b": 201
+   }
+  },
+  "34": {
+   "name": "Innlandet",
+   "level": "fylke",
+   "by_group": {
+    "1": 13795,
+    "2": 39239,
+    "3_01-03": 23110,
+    "4": 8880,
+    "5": 42465,
+    "6": 2024,
+    "7": 15715,
+    "8": 15047,
+    "9": 9705,
+    "0b": 13966
+   }
+  },
+  "3401": {
+   "name": "Kongsvinger",
+   "level": "kommune",
+   "by_group": {
+    "1": 602,
+    "2": 1853,
+    "3_01-03": 987,
+    "4": 433,
+    "5": 2057,
+    "6": 38,
+    "7": 543,
+    "8": 625,
+    "9": 404,
+    "0b": 505
+   }
+  },
+  "3403": {
+   "name": "Hamar",
+   "level": "kommune",
+   "by_group": {
+    "1": 1510,
+    "2": 5021,
+    "3_01-03": 2407,
+    "4": 837,
+    "5": 3638,
+    "6": 54,
+    "7": 861,
+    "8": 556,
+    "9": 739,
+    "0b": 825
+   }
+  },
+  "3405": {
+   "name": "Lillehammer",
+   "level": "kommune",
+   "by_group": {
+    "1": 1257,
+    "2": 4563,
+    "3_01-03": 2186,
+    "4": 763,
+    "5": 3414,
+    "6": 54,
+    "7": 714,
+    "8": 560,
+    "9": 667,
+    "0b": 765
+   }
+  },
+  "3407": {
+   "name": "Gjøvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 1202,
+    "2": 3873,
+    "3_01-03": 2143,
+    "4": 686,
+    "5": 3504,
+    "6": 128,
+    "7": 1168,
+    "8": 1118,
+    "9": 711,
+    "0b": 826
+   }
+  },
+  "3411": {
+   "name": "Ringsaker",
+   "level": "kommune",
+   "by_group": {
+    "1": 1366,
+    "2": 3577,
+    "3_01-03": 2093,
+    "4": 1008,
+    "5": 4086,
+    "6": 250,
+    "7": 1915,
+    "8": 1703,
+    "9": 979,
+    "0b": 1130
+   }
+  },
+  "3412": {
+   "name": "Løten",
+   "level": "kommune",
+   "by_group": {
+    "1": 240,
+    "2": 701,
+    "3_01-03": 508,
+    "4": 188,
+    "5": 986,
+    "6": 61,
+    "7": 429,
+    "8": 233,
+    "9": 231,
+    "0b": 235
+   }
+  },
+  "3413": {
+   "name": "Stange",
+   "level": "kommune",
+   "by_group": {
+    "1": 767,
+    "2": 2617,
+    "3_01-03": 1401,
+    "4": 533,
+    "5": 2319,
+    "6": 83,
+    "7": 906,
+    "8": 592,
+    "9": 512,
+    "0b": 629
+   }
+  },
+  "3414": {
+   "name": "Nord-Odal",
+   "level": "kommune",
+   "by_group": {
+    "1": 129,
+    "2": 407,
+    "3_01-03": 223,
+    "4": 112,
+    "5": 556,
+    "6": 9,
+    "7": 238,
+    "8": 233,
+    "9": 138,
+    "0b": 192
+   }
+  },
+  "3415": {
+   "name": "Sør-Odal",
+   "level": "kommune",
+   "by_group": {
+    "1": 300,
+    "2": 682,
+    "3_01-03": 463,
+    "4": 256,
+    "5": 909,
+    "6": 18,
+    "7": 358,
+    "8": 390,
+    "9": 244,
+    "0b": 282
+   }
+  },
+  "3416": {
+   "name": "Eidskog",
+   "level": "kommune",
+   "by_group": {
+    "1": 186,
+    "2": 372,
+    "3_01-03": 277,
+    "4": 137,
+    "5": 647,
+    "6": 24,
+    "7": 224,
+    "8": 318,
+    "9": 155,
+    "0b": 262
+   }
+  },
+  "3417": {
+   "name": "Grue",
+   "level": "kommune",
+   "by_group": {
+    "1": 145,
+    "2": 300,
+    "3_01-03": 177,
+    "4": 75,
+    "5": 416,
+    "6": 31,
+    "7": 180,
+    "8": 235,
+    "9": 112,
+    "0b": 228
+   }
+  },
+  "3418": {
+   "name": "Åsnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 217,
+    "2": 542,
+    "3_01-03": 313,
+    "4": 128,
+    "5": 741,
+    "6": 52,
+    "7": 272,
+    "8": 356,
+    "9": 225,
+    "0b": 335
+   }
+  },
+  "3419": {
+   "name": "Våler (Innlandet)",
+   "level": "kommune",
+   "by_group": {
+    "1": 108,
+    "2": 218,
+    "3_01-03": 156,
+    "4": 89,
+    "5": 354,
+    "6": 31,
+    "7": 161,
+    "8": 200,
+    "9": 139,
+    "0b": 144
+   }
+  },
+  "3420": {
+   "name": "Elverum",
+   "level": "kommune",
+   "by_group": {
+    "1": 719,
+    "2": 2465,
+    "3_01-03": 1801,
+    "4": 391,
+    "5": 2465,
+    "6": 60,
+    "7": 800,
+    "8": 669,
+    "9": 498,
+    "0b": 611
+   }
+  },
+  "3421": {
+   "name": "Trysil",
+   "level": "kommune",
+   "by_group": {
+    "1": 267,
+    "2": 458,
+    "3_01-03": 281,
+    "4": 154,
+    "5": 868,
+    "6": 28,
+    "7": 288,
+    "8": 281,
+    "9": 173,
+    "0b": 266
+   }
+  },
+  "3422": {
+   "name": "Åmot",
+   "level": "kommune",
+   "by_group": {
+    "1": 105,
+    "2": 306,
+    "3_01-03": 528,
+    "4": 54,
+    "5": 465,
+    "6": 23,
+    "7": 143,
+    "8": 146,
+    "9": 112,
+    "0b": 128
+   }
+  },
+  "3423": {
+   "name": "Stor-Elvdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 76,
+    "2": 176,
+    "3_01-03": 92,
+    "4": 38,
+    "5": 216,
+    "6": 23,
+    "7": 65,
+    "8": 109,
+    "9": 62,
+    "0b": 103
+   }
+  },
+  "3424": {
+   "name": "Rendalen",
+   "level": "kommune",
+   "by_group": {
+    "1": 52,
+    "2": 140,
+    "3_01-03": 73,
+    "4": 28,
+    "5": 200,
+    "6": 16,
+    "7": 62,
+    "8": 68,
+    "9": 51,
+    "0b": 134
+   }
+  },
+  "3425": {
+   "name": "Engerdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 39,
+    "2": 90,
+    "3_01-03": 53,
+    "4": 31,
+    "5": 135,
+    "6": 10,
+    "7": 77,
+    "8": 40,
+    "9": 36,
+    "0b": 82
+   }
+  },
+  "3426": {
+   "name": "Tolga",
+   "level": "kommune",
+   "by_group": {
+    "1": 50,
+    "2": 149,
+    "3_01-03": 87,
+    "4": 30,
+    "5": 176,
+    "6": 38,
+    "7": 60,
+    "8": 88,
+    "9": 39,
+    "0b": 136
+   }
+  },
+  "3427": {
+   "name": "Tynset",
+   "level": "kommune",
+   "by_group": {
+    "1": 223,
+    "2": 655,
+    "3_01-03": 299,
+    "4": 143,
+    "5": 670,
+    "6": 64,
+    "7": 288,
+    "8": 242,
+    "9": 188,
+    "0b": 293
+   }
+  },
+  "3428": {
+   "name": "Alvdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 93,
+    "2": 199,
+    "3_01-03": 122,
+    "4": 58,
+    "5": 308,
+    "6": 24,
+    "7": 130,
+    "8": 151,
+    "9": 103,
+    "0b": 140
+   }
+  },
+  "3429": {
+   "name": "Folldal",
+   "level": "kommune",
+   "by_group": {
+    "1": 52,
+    "2": 148,
+    "3_01-03": 68,
+    "4": 20,
+    "5": 158,
+    "6": 18,
+    "7": 60,
+    "8": 80,
+    "9": 28,
+    "0b": 126
+   }
+  },
+  "3430": {
+   "name": "Os",
+   "level": "kommune",
+   "by_group": {
+    "1": 63,
+    "2": 158,
+    "3_01-03": 96,
+    "4": 28,
+    "5": 182,
+    "6": 23,
+    "7": 112,
+    "8": 150,
+    "9": 64,
+    "0b": 139
+   }
+  },
+  "3431": {
+   "name": "Dovre",
+   "level": "kommune",
+   "by_group": {
+    "1": 93,
+    "2": 179,
+    "3_01-03": 121,
+    "4": 62,
+    "5": 288,
+    "6": 21,
+    "7": 122,
+    "8": 113,
+    "9": 105,
+    "0b": 116
+   }
+  },
+  "3432": {
+   "name": "Lesja",
+   "level": "kommune",
+   "by_group": {
+    "1": 66,
+    "2": 163,
+    "3_01-03": 83,
+    "4": 35,
+    "5": 212,
+    "6": 37,
+    "7": 99,
+    "8": 120,
+    "9": 66,
+    "0b": 165
+   }
+  },
+  "3433": {
+   "name": "Skjåk",
+   "level": "kommune",
+   "by_group": {
+    "1": 97,
+    "2": 152,
+    "3_01-03": 79,
+    "4": 51,
+    "5": 209,
+    "6": 47,
+    "7": 99,
+    "8": 152,
+    "9": 55,
+    "0b": 151
+   }
+  },
+  "3434": {
+   "name": "Lom",
+   "level": "kommune",
+   "by_group": {
+    "1": 97,
+    "2": 206,
+    "3_01-03": 115,
+    "4": 51,
+    "5": 236,
+    "6": 23,
+    "7": 91,
+    "8": 127,
+    "9": 57,
+    "0b": 151
+   }
+  },
+  "3435": {
+   "name": "Vågå",
+   "level": "kommune",
+   "by_group": {
+    "1": 147,
+    "2": 276,
+    "3_01-03": 175,
+    "4": 74,
+    "5": 410,
+    "6": 51,
+    "7": 194,
+    "8": 151,
+    "9": 103,
+    "0b": 192
+   }
+  },
+  "3436": {
+   "name": "Nord-Fron",
+   "level": "kommune",
+   "by_group": {
+    "1": 206,
+    "2": 437,
+    "3_01-03": 303,
+    "4": 121,
+    "5": 659,
+    "6": 35,
+    "7": 349,
+    "8": 209,
+    "9": 144,
+    "0b": 250
+   }
+  },
+  "3437": {
+   "name": "Sel",
+   "level": "kommune",
+   "by_group": {
+    "1": 200,
+    "2": 463,
+    "3_01-03": 256,
+    "4": 129,
+    "5": 656,
+    "6": 32,
+    "7": 284,
+    "8": 224,
+    "9": 187,
+    "0b": 203
+   }
+  },
+  "3438": {
+   "name": "Sør-Fron",
+   "level": "kommune",
+   "by_group": {
+    "1": 100,
+    "2": 217,
+    "3_01-03": 162,
+    "4": 80,
+    "5": 333,
+    "6": 37,
+    "7": 201,
+    "8": 162,
+    "9": 94,
+    "0b": 173
+   }
+  },
+  "3439": {
+   "name": "Ringebu",
+   "level": "kommune",
+   "by_group": {
+    "1": 145,
+    "2": 318,
+    "3_01-03": 219,
+    "4": 101,
+    "5": 450,
+    "6": 39,
+    "7": 272,
+    "8": 217,
+    "9": 114,
+    "0b": 271
+   }
+  },
+  "3440": {
+   "name": "Øyer",
+   "level": "kommune",
+   "by_group": {
+    "1": 197,
+    "2": 474,
+    "3_01-03": 291,
+    "4": 143,
+    "5": 534,
+    "6": 40,
+    "7": 219,
+    "8": 230,
+    "9": 161,
+    "0b": 214
+   }
+  },
+  "3441": {
+   "name": "Gausdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 213,
+    "2": 516,
+    "3_01-03": 328,
+    "4": 189,
+    "5": 678,
+    "6": 81,
+    "7": 330,
+    "8": 348,
+    "9": 175,
+    "0b": 345
+   }
+  },
+  "3442": {
+   "name": "Østre Toten",
+   "level": "kommune",
+   "by_group": {
+    "1": 509,
+    "2": 1330,
+    "3_01-03": 946,
+    "4": 338,
+    "5": 1598,
+    "6": 90,
+    "7": 668,
+    "8": 830,
+    "9": 417,
+    "0b": 630
+   }
+  },
+  "3443": {
+   "name": "Vestre Toten",
+   "level": "kommune",
+   "by_group": {
+    "1": 437,
+    "2": 1216,
+    "3_01-03": 913,
+    "4": 289,
+    "5": 1450,
+    "6": 47,
+    "7": 660,
+    "8": 1029,
+    "9": 328,
+    "0b": 316
+   }
+  },
+  "3446": {
+   "name": "Gran",
+   "level": "kommune",
+   "by_group": {
+    "1": 525,
+    "2": 1235,
+    "3_01-03": 859,
+    "4": 356,
+    "5": 1681,
+    "6": 68,
+    "7": 537,
+    "8": 626,
+    "9": 339,
+    "0b": 545
+   }
+  },
+  "3447": {
+   "name": "Søndre Land",
+   "level": "kommune",
+   "by_group": {
+    "1": 146,
+    "2": 412,
+    "3_01-03": 271,
+    "4": 67,
+    "5": 600,
+    "6": 36,
+    "7": 260,
+    "8": 318,
+    "9": 127,
+    "0b": 220
+   }
+  },
+  "3448": {
+   "name": "Nordre Land",
+   "level": "kommune",
+   "by_group": {
+    "1": 179,
+    "2": 512,
+    "3_01-03": 321,
+    "4": 128,
+    "5": 758,
+    "6": 49,
+    "7": 333,
+    "8": 284,
+    "9": 141,
+    "0b": 349
+   }
+  },
+  "3449": {
+   "name": "Sør-Aurdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 78,
+    "2": 236,
+    "3_01-03": 126,
+    "4": 39,
+    "5": 319,
+    "6": 21,
+    "7": 152,
+    "8": 180,
+    "9": 70,
+    "0b": 214
+   }
+  },
+  "3450": {
+   "name": "Etnedal",
+   "level": "kommune",
+   "by_group": {
+    "1": 48,
+    "2": 103,
+    "3_01-03": 42,
+    "4": 28,
+    "5": 130,
+    "6": 12,
+    "7": 53,
+    "8": 55,
+    "9": 29,
+    "0b": 100
+   }
+  },
+  "3451": {
+   "name": "Nord-Aurdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 235,
+    "2": 538,
+    "3_01-03": 335,
+    "4": 213,
+    "5": 866,
+    "6": 33,
+    "7": 313,
+    "8": 256,
+    "9": 168,
+    "0b": 323
+   }
+  },
+  "3452": {
+   "name": "Vestre Slidre",
+   "level": "kommune",
+   "by_group": {
+    "1": 81,
+    "2": 192,
+    "3_01-03": 105,
+    "4": 47,
+    "5": 289,
+    "6": 29,
+    "7": 147,
+    "8": 85,
+    "9": 53,
+    "0b": 159
+   }
+  },
+  "3453": {
+   "name": "Øystre Slidre",
+   "level": "kommune",
+   "by_group": {
+    "1": 172,
+    "2": 262,
+    "3_01-03": 159,
+    "4": 95,
+    "5": 430,
+    "6": 20,
+    "7": 189,
+    "8": 126,
+    "9": 112,
+    "0b": 217
+   }
+  },
+  "3454": {
+   "name": "Vang",
+   "level": "kommune",
+   "by_group": {
+    "1": 56,
+    "2": 132,
+    "3_01-03": 67,
+    "4": 24,
+    "5": 209,
+    "6": 16,
+    "7": 89,
+    "8": 62,
+    "9": 50,
+    "0b": 146
+   }
+  },
+  "33": {
+   "name": "Buskerud",
+   "level": "fylke",
+   "by_group": {
+    "1": 11533,
+    "2": 30064,
+    "3_01-03": 20469,
+    "4": 8481,
+    "5": 30040,
+    "6": 756,
+    "7": 11783,
+    "8": 8164,
+    "9": 6724,
+    "0b": 8039
+   }
+  },
+  "39": {
+   "name": "Vestfold",
+   "level": "fylke",
+   "by_group": {
+    "1": 10622,
+    "2": 28833,
+    "3_01-03": 18344,
+    "4": 7409,
+    "5": 27956,
+    "6": 753,
+    "7": 10210,
+    "8": 7477,
+    "9": 6046,
+    "0b": 7379
+   }
+  },
+  "3901": {
+   "name": "Horten",
+   "level": "kommune",
+   "by_group": {
+    "1": 1005,
+    "2": 3161,
+    "3_01-03": 1999,
+    "4": 747,
+    "5": 3014,
+    "6": 58,
+    "7": 985,
+    "8": 897,
+    "9": 621,
+    "0b": 617
+   }
+  },
+  "3903": {
+   "name": "Holmestrand",
+   "level": "kommune",
+   "by_group": {
+    "1": 1125,
+    "2": 2784,
+    "3_01-03": 2020,
+    "4": 864,
+    "5": 2798,
+    "6": 87,
+    "7": 1220,
+    "8": 1042,
+    "9": 596,
+    "0b": 882
+   }
+  },
+  "3905": {
+   "name": "Tønsberg",
+   "level": "kommune",
+   "by_group": {
+    "1": 2513,
+    "2": 8141,
+    "3_01-03": 4649,
+    "4": 1470,
+    "5": 6640,
+    "6": 219,
+    "7": 2390,
+    "8": 1468,
+    "9": 1385,
+    "0b": 1729
+   }
+  },
+  "3907": {
+   "name": "Sandefjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 2748,
+    "2": 6607,
+    "3_01-03": 4669,
+    "4": 2146,
+    "5": 7414,
+    "6": 203,
+    "7": 2732,
+    "8": 1939,
+    "9": 1806,
+    "0b": 1692
+   }
+  },
+  "3909": {
+   "name": "Larvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 1903,
+    "2": 4640,
+    "3_01-03": 3188,
+    "4": 1577,
+    "5": 5294,
+    "6": 131,
+    "7": 2054,
+    "8": 1647,
+    "9": 1113,
+    "0b": 1500
+   }
+  },
+  "3911": {
+   "name": "Færder",
+   "level": "kommune",
+   "by_group": {
+    "1": 1328,
+    "2": 3500,
+    "3_01-03": 1819,
+    "4": 605,
+    "5": 2796,
+    "6": 55,
+    "7": 829,
+    "8": 484,
+    "9": 525,
+    "0b": 959
+   }
+  },
+  "40": {
+   "name": "Telemark",
+   "level": "fylke",
+   "by_group": {
+    "1": 6322,
+    "2": 18431,
+    "3_01-03": 11670,
+    "4": 3978,
+    "5": 19592,
+    "6": 406,
+    "7": 8074,
+    "8": 7155,
+    "9": 4054,
+    "0b": 4969
+   }
+  },
+  "4001": {
+   "name": "Porsgrunn",
+   "level": "kommune",
+   "by_group": {
+    "1": 1395,
+    "2": 4372,
+    "3_01-03": 2919,
+    "4": 857,
+    "5": 3865,
+    "6": 34,
+    "7": 1522,
+    "8": 1580,
+    "9": 695,
+    "0b": 695
+   }
+  },
+  "4003": {
+   "name": "Skien",
+   "level": "kommune",
+   "by_group": {
+    "1": 1999,
+    "2": 6475,
+    "3_01-03": 3954,
+    "4": 1333,
+    "5": 6382,
+    "6": 78,
+    "7": 2292,
+    "8": 2055,
+    "9": 1224,
+    "0b": 1242
+   }
+  },
+  "4005": {
+   "name": "Notodden",
+   "level": "kommune",
+   "by_group": {
+    "1": 450,
+    "2": 1250,
+    "3_01-03": 796,
+    "4": 313,
+    "5": 1574,
+    "6": 21,
+    "7": 757,
+    "8": 475,
+    "9": 322,
+    "0b": 373
+   }
+  },
+  "4010": {
+   "name": "Siljan",
+   "level": "kommune",
+   "by_group": {
+    "1": 100,
+    "2": 232,
+    "3_01-03": 173,
+    "4": 41,
+    "5": 275,
+    "6": 10,
+    "7": 132,
+    "8": 99,
+    "9": 66,
+    "0b": 67
+   }
+  },
+  "4012": {
+   "name": "Bamble",
+   "level": "kommune",
+   "by_group": {
+    "1": 531,
+    "2": 1236,
+    "3_01-03": 896,
+    "4": 350,
+    "5": 1532,
+    "6": 18,
+    "7": 708,
+    "8": 740,
+    "9": 326,
+    "0b": 369
+   }
+  },
+  "4014": {
+   "name": "Kragerø",
+   "level": "kommune",
+   "by_group": {
+    "1": 383,
+    "2": 888,
+    "3_01-03": 576,
+    "4": 223,
+    "5": 1137,
+    "6": 41,
+    "7": 469,
+    "8": 393,
+    "9": 203,
+    "0b": 335
+   }
+  },
+  "4016": {
+   "name": "Drangedal",
+   "level": "kommune",
+   "by_group": {
+    "1": 115,
+    "2": 319,
+    "3_01-03": 213,
+    "4": 63,
+    "5": 427,
+    "6": 27,
+    "7": 262,
+    "8": 172,
+    "9": 121,
+    "0b": 158
+   }
+  },
+  "4018": {
+   "name": "Nome",
+   "level": "kommune",
+   "by_group": {
+    "1": 188,
+    "2": 592,
+    "3_01-03": 398,
+    "4": 100,
+    "5": 686,
+    "6": 18,
+    "7": 374,
+    "8": 283,
+    "9": 159,
+    "0b": 233
+   }
+  },
+  "4020": {
+   "name": "Midt-Telemark",
+   "level": "kommune",
+   "by_group": {
+    "1": 387,
+    "2": 1177,
+    "3_01-03": 564,
+    "4": 212,
+    "5": 1250,
+    "6": 57,
+    "7": 433,
+    "8": 401,
+    "9": 279,
+    "0b": 425
+   }
+  },
+  "4022": {
+   "name": "Seljord",
+   "level": "kommune",
+   "by_group": {
+    "1": 123,
+    "2": 258,
+    "3_01-03": 161,
+    "4": 72,
+    "5": 334,
+    "6": 14,
+    "7": 145,
+    "8": 104,
+    "9": 95,
+    "0b": 141
+   }
+  },
+  "4024": {
+   "name": "Hjartdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 47,
+    "2": 128,
+    "3_01-03": 85,
+    "4": 30,
+    "5": 168,
+    "6": 14,
+    "7": 93,
+    "8": 80,
+    "9": 33,
+    "0b": 108
+   }
+  },
+  "4026": {
+   "name": "Tinn",
+   "level": "kommune",
+   "by_group": {
+    "1": 211,
+    "2": 438,
+    "3_01-03": 309,
+    "4": 139,
+    "5": 729,
+    "6": 24,
+    "7": 290,
+    "8": 216,
+    "9": 205,
+    "0b": 206
+   }
+  },
+  "4028": {
+   "name": "Kviteseid",
+   "level": "kommune",
+   "by_group": {
+    "1": 92,
+    "2": 231,
+    "3_01-03": 118,
+    "4": 70,
+    "5": 259,
+    "6": 9,
+    "7": 132,
+    "8": 92,
+    "9": 80,
+    "0b": 124
+   }
+  },
+  "4030": {
+   "name": "Nissedal",
+   "level": "kommune",
+   "by_group": {
+    "1": 49,
+    "2": 120,
+    "3_01-03": 65,
+    "4": 28,
+    "5": 160,
+    "6": 6,
+    "7": 60,
+    "8": 71,
+    "9": 34,
+    "0b": 105
+   }
+  },
+  "4032": {
+   "name": "Fyresdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 54,
+    "2": 110,
+    "3_01-03": 69,
+    "4": 23,
+    "5": 142,
+    "6": 13,
+    "7": 67,
+    "8": 71,
+    "9": 35,
+    "0b": 71
+   }
+  },
+  "4034": {
+   "name": "Tokke",
+   "level": "kommune",
+   "by_group": {
+    "1": 78,
+    "2": 235,
+    "3_01-03": 144,
+    "4": 46,
+    "5": 243,
+    "6": 4,
+    "7": 139,
+    "8": 90,
+    "9": 58,
+    "0b": 116
+   }
+  },
+  "4036": {
+   "name": "Vinje",
+   "level": "kommune",
+   "by_group": {
+    "1": 120,
+    "2": 370,
+    "3_01-03": 230,
+    "4": 78,
+    "5": 429,
+    "6": 18,
+    "7": 199,
+    "8": 233,
+    "9": 119,
+    "0b": 201
+   }
+  },
+  "42": {
+   "name": "Agder",
+   "level": "fylke",
+   "by_group": {
+    "1": 11757,
+    "2": 35777,
+    "3_01-03": 21817,
+    "4": 8320,
+    "5": 36393,
+    "6": 897,
+    "7": 14441,
+    "8": 11132,
+    "9": 7916,
+    "0b": 8247
+   }
+  },
+  "4201": {
+   "name": "Risør",
+   "level": "kommune",
+   "by_group": {
+    "1": 227,
+    "2": 636,
+    "3_01-03": 326,
+    "4": 101,
+    "5": 745,
+    "6": 15,
+    "7": 309,
+    "8": 202,
+    "9": 148,
+    "0b": 192
+   }
+  },
+  "4202": {
+   "name": "Grimstad",
+   "level": "kommune",
+   "by_group": {
+    "1": 901,
+    "2": 3303,
+    "3_01-03": 1784,
+    "4": 655,
+    "5": 2722,
+    "6": 119,
+    "7": 1036,
+    "8": 690,
+    "9": 549,
+    "0b": 586
+   }
+  },
+  "4203": {
+   "name": "Arendal",
+   "level": "kommune",
+   "by_group": {
+    "1": 1783,
+    "2": 5257,
+    "3_01-03": 3090,
+    "4": 1070,
+    "5": 5069,
+    "6": 90,
+    "7": 1840,
+    "8": 1342,
+    "9": 1087,
+    "0b": 987
+   }
+  },
+  "4204": {
+   "name": "Kristiansand",
+   "level": "kommune",
+   "by_group": {
+    "1": 4628,
+    "2": 15316,
+    "3_01-03": 9356,
+    "4": 3600,
+    "5": 13530,
+    "6": 116,
+    "7": 4235,
+    "8": 2960,
+    "9": 2582,
+    "0b": 2650
+   }
+  },
+  "4205": {
+   "name": "Lindesnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 816,
+    "2": 2210,
+    "3_01-03": 1511,
+    "4": 426,
+    "5": 2591,
+    "6": 88,
+    "7": 1233,
+    "8": 991,
+    "9": 693,
+    "0b": 777
+   }
+  },
+  "4206": {
+   "name": "Farsund",
+   "level": "kommune",
+   "by_group": {
+    "1": 320,
+    "2": 826,
+    "3_01-03": 505,
+    "4": 180,
+    "5": 1116,
+    "6": 70,
+    "7": 506,
+    "8": 669,
+    "9": 265,
+    "0b": 311
+   }
+  },
+  "4207": {
+   "name": "Flekkefjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 320,
+    "2": 919,
+    "3_01-03": 587,
+    "4": 237,
+    "5": 1035,
+    "6": 52,
+    "7": 537,
+    "8": 333,
+    "9": 251,
+    "0b": 222
+   }
+  },
+  "4211": {
+   "name": "Gjerstad",
+   "level": "kommune",
+   "by_group": {
+    "1": 54,
+    "2": 175,
+    "3_01-03": 117,
+    "4": 48,
+    "5": 320,
+    "6": 11,
+    "7": 152,
+    "8": 136,
+    "9": 84,
+    "0b": 65
+   }
+  },
+  "4212": {
+   "name": "Vegårshei",
+   "level": "kommune",
+   "by_group": {
+    "1": 77,
+    "2": 216,
+    "3_01-03": 126,
+    "4": 44,
+    "5": 222,
+    "6": 10,
+    "7": 143,
+    "8": 92,
+    "9": 57,
+    "0b": 83
+   }
+  },
+  "4213": {
+   "name": "Tvedestrand",
+   "level": "kommune",
+   "by_group": {
+    "1": 225,
+    "2": 557,
+    "3_01-03": 321,
+    "4": 124,
+    "5": 724,
+    "6": 17,
+    "7": 348,
+    "8": 276,
+    "9": 165,
+    "0b": 200
+   }
+  },
+  "4214": {
+   "name": "Froland",
+   "level": "kommune",
+   "by_group": {
+    "1": 203,
+    "2": 541,
+    "3_01-03": 336,
+    "4": 145,
+    "5": 746,
+    "6": 35,
+    "7": 364,
+    "8": 276,
+    "9": 190,
+    "0b": 162
+   }
+  },
+  "4215": {
+   "name": "Lillesand",
+   "level": "kommune",
+   "by_group": {
+    "1": 507,
+    "2": 1364,
+    "3_01-03": 819,
+    "4": 398,
+    "5": 1218,
+    "6": 36,
+    "7": 504,
+    "8": 372,
+    "9": 228,
+    "0b": 329
+   }
+  },
+  "4216": {
+   "name": "Birkenes",
+   "level": "kommune",
+   "by_group": {
+    "1": 154,
+    "2": 444,
+    "3_01-03": 310,
+    "4": 151,
+    "5": 562,
+    "6": 27,
+    "7": 335,
+    "8": 383,
+    "9": 171,
+    "0b": 153
+   }
+  },
+  "4217": {
+   "name": "Åmli",
+   "level": "kommune",
+   "by_group": {
+    "1": 64,
+    "2": 135,
+    "3_01-03": 68,
+    "4": 34,
+    "5": 155,
+    "6": 12,
+    "7": 89,
+    "8": 105,
+    "9": 44,
+    "0b": 99
+   }
+  },
+  "4218": {
+   "name": "Iveland",
+   "level": "kommune",
+   "by_group": {
+    "1": 39,
+    "2": 77,
+    "3_01-03": 62,
+    "4": 26,
+    "5": 170,
+    "6": 9,
+    "7": 98,
+    "8": 79,
+    "9": 34,
+    "0b": 54
+   }
+  },
+  "4219": {
+   "name": "Evje og Hornnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 142,
+    "2": 321,
+    "3_01-03": 166,
+    "4": 76,
+    "5": 494,
+    "6": 14,
+    "7": 194,
+    "8": 146,
+    "9": 116,
+    "0b": 130
+   }
+  },
+  "4220": {
+   "name": "Bygland",
+   "level": "kommune",
+   "by_group": {
+    "1": 45,
+    "2": 109,
+    "3_01-03": 71,
+    "4": 31,
+    "5": 123,
+    "7": 47,
+    "8": 48,
+    "9": 20,
+    "0b": 70
+   }
+  },
+  "4221": {
+   "name": "Valle",
+   "level": "kommune",
+   "by_group": {
+    "1": 36,
+    "2": 124,
+    "3_01-03": 69,
+    "4": 34,
+    "5": 143,
+    "6": 8,
+    "7": 89,
+    "8": 46,
+    "9": 35,
+    "0b": 71
+   }
+  },
+  "4222": {
+   "name": "Bykle",
+   "level": "kommune",
+   "by_group": {
+    "1": 56,
+    "2": 116,
+    "3_01-03": 57,
+    "4": 41,
+    "5": 125,
+    "7": 51,
+    "8": 60,
+    "9": 44,
+    "0b": 33
+   }
+  },
+  "4223": {
+   "name": "Vennesla",
+   "level": "kommune",
+   "by_group": {
+    "1": 462,
+    "2": 1333,
+    "3_01-03": 986,
+    "4": 444,
+    "5": 1921,
+    "6": 40,
+    "7": 1006,
+    "8": 781,
+    "9": 410,
+    "0b": 286
+   }
+  },
+  "4224": {
+   "name": "Åseral",
+   "level": "kommune",
+   "by_group": {
+    "1": 25,
+    "2": 89,
+    "3_01-03": 41,
+    "4": 20,
+    "5": 99,
+    "6": 6,
+    "7": 69,
+    "8": 39,
+    "9": 44,
+    "0b": 82
+   }
+  },
+  "4225": {
+   "name": "Lyngdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 335,
+    "2": 910,
+    "3_01-03": 549,
+    "4": 252,
+    "5": 1394,
+    "6": 56,
+    "7": 601,
+    "8": 579,
+    "9": 337,
+    "0b": 306
+   }
+  },
+  "4226": {
+   "name": "Hægebostad",
+   "level": "kommune",
+   "by_group": {
+    "1": 73,
+    "2": 167,
+    "3_01-03": 95,
+    "4": 37,
+    "5": 180,
+    "6": 14,
+    "7": 141,
+    "8": 95,
+    "9": 58,
+    "0b": 105
+   }
+  },
+  "4227": {
+   "name": "Kvinesdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 190,
+    "2": 458,
+    "3_01-03": 341,
+    "4": 113,
+    "5": 765,
+    "6": 34,
+    "7": 405,
+    "8": 316,
+    "9": 229,
+    "0b": 186
+   }
+  },
+  "4228": {
+   "name": "Sirdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 75,
+    "2": 174,
+    "3_01-03": 124,
+    "4": 33,
+    "5": 224,
+    "6": 18,
+    "7": 109,
+    "8": 116,
+    "9": 75,
+    "0b": 108
+   }
+  },
+  "11": {
+   "name": "Rogaland",
+   "level": "fylke",
+   "by_group": {
+    "1": 21518,
+    "2": 63244,
+    "3_01-03": 43111,
+    "4": 14430,
+    "5": 53127,
+    "6": 3274,
+    "7": 24466,
+    "8": 17305,
+    "9": 12348,
+    "0b": 11977
+   }
+  },
+  "1101": {
+   "name": "Eigersund",
+   "level": "kommune",
+   "by_group": {
+    "1": 590,
+    "2": 1309,
+    "3_01-03": 1261,
+    "4": 375,
+    "5": 1830,
+    "6": 55,
+    "7": 949,
+    "8": 726,
+    "9": 410,
+    "0b": 328
+   }
+  },
+  "1103": {
+   "name": "Stavanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 7236,
+    "2": 24052,
+    "3_01-03": 14570,
+    "4": 4072,
+    "5": 15341,
+    "6": 614,
+    "7": 4887,
+    "8": 2705,
+    "9": 2958,
+    "0b": 3201
+   }
+  },
+  "1106": {
+   "name": "Haugesund",
+   "level": "kommune",
+   "by_group": {
+    "1": 1565,
+    "2": 5072,
+    "3_01-03": 3031,
+    "4": 990,
+    "5": 4294,
+    "6": 60,
+    "7": 1852,
+    "8": 1173,
+    "9": 869,
+    "0b": 676
+   }
+  },
+  "1108": {
+   "name": "Sandnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 3628,
+    "2": 10832,
+    "3_01-03": 7828,
+    "4": 2701,
+    "5": 8919,
+    "6": 302,
+    "7": 4206,
+    "8": 2371,
+    "9": 2205,
+    "0b": 1880
+   }
+  },
+  "1111": {
+   "name": "Sokndal",
+   "level": "kommune",
+   "by_group": {
+    "1": 92,
+    "2": 211,
+    "3_01-03": 201,
+    "4": 69,
+    "5": 379,
+    "6": 14,
+    "7": 196,
+    "8": 226,
+    "9": 132,
+    "0b": 93
+   }
+  },
+  "1112": {
+   "name": "Lund",
+   "level": "kommune",
+   "by_group": {
+    "1": 94,
+    "2": 214,
+    "3_01-03": 166,
+    "4": 68,
+    "5": 339,
+    "6": 21,
+    "7": 217,
+    "8": 137,
+    "9": 148,
+    "0b": 126
+   }
+  },
+  "1114": {
+   "name": "Bjerkreim",
+   "level": "kommune",
+   "by_group": {
+    "1": 86,
+    "2": 236,
+    "3_01-03": 162,
+    "4": 60,
+    "5": 295,
+    "6": 68,
+    "7": 237,
+    "8": 136,
+    "9": 93,
+    "0b": 234
+   }
+  },
+  "1119": {
+   "name": "Hå",
+   "level": "kommune",
+   "by_group": {
+    "1": 671,
+    "2": 1581,
+    "3_01-03": 1136,
+    "4": 491,
+    "5": 2152,
+    "6": 454,
+    "7": 1472,
+    "8": 1248,
+    "9": 581,
+    "0b": 704
+   }
+  },
+  "1120": {
+   "name": "Klepp",
+   "level": "kommune",
+   "by_group": {
+    "1": 840,
+    "2": 2089,
+    "3_01-03": 1707,
+    "4": 778,
+    "5": 2342,
+    "6": 281,
+    "7": 1379,
+    "8": 1012,
+    "9": 614,
+    "0b": 604
+   }
+  },
+  "1121": {
+   "name": "Time",
+   "level": "kommune",
+   "by_group": {
+    "1": 884,
+    "2": 2407,
+    "3_01-03": 1634,
+    "4": 718,
+    "5": 2217,
+    "6": 230,
+    "7": 1172,
+    "8": 755,
+    "9": 518,
+    "0b": 584
+   }
+  },
+  "1122": {
+   "name": "Gjesdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 491,
+    "2": 1220,
+    "3_01-03": 982,
+    "4": 448,
+    "5": 1327,
+    "6": 103,
+    "7": 811,
+    "8": 638,
+    "9": 409,
+    "0b": 330
+   }
+  },
+  "1124": {
+   "name": "Sola",
+   "level": "kommune",
+   "by_group": {
+    "1": 1455,
+    "2": 3967,
+    "3_01-03": 3059,
+    "4": 1104,
+    "5": 2686,
+    "6": 147,
+    "7": 1405,
+    "8": 747,
+    "9": 705,
+    "0b": 541
+   }
+  },
+  "1127": {
+   "name": "Randaberg",
+   "level": "kommune",
+   "by_group": {
+    "1": 547,
+    "2": 1458,
+    "3_01-03": 1051,
+    "4": 373,
+    "5": 1266,
+    "6": 66,
+    "7": 604,
+    "8": 293,
+    "9": 262,
+    "0b": 233
+   }
+  },
+  "1130": {
+   "name": "Strand",
+   "level": "kommune",
+   "by_group": {
+    "1": 551,
+    "2": 1341,
+    "3_01-03": 888,
+    "4": 357,
+    "5": 1493,
+    "6": 160,
+    "7": 791,
+    "8": 809,
+    "9": 368,
+    "0b": 303
+   }
+  },
+  "1133": {
+   "name": "Hjelmeland",
+   "level": "kommune",
+   "by_group": {
+    "1": 115,
+    "2": 199,
+    "3_01-03": 141,
+    "4": 42,
+    "5": 196,
+    "6": 115,
+    "7": 92,
+    "8": 213,
+    "9": 76,
+    "0b": 173
+   }
+  },
+  "1134": {
+   "name": "Suldal",
+   "level": "kommune",
+   "by_group": {
+    "1": 97,
+    "2": 332,
+    "3_01-03": 222,
+    "4": 80,
+    "5": 415,
+    "6": 87,
+    "7": 178,
+    "8": 203,
+    "9": 127,
+    "0b": 215
+   }
+  },
+  "1135": {
+   "name": "Sauda",
+   "level": "kommune",
+   "by_group": {
+    "1": 171,
+    "2": 398,
+    "3_01-03": 264,
+    "4": 79,
+    "5": 485,
+    "6": 28,
+    "7": 292,
+    "8": 300,
+    "9": 131,
+    "0b": 100
+   }
+  },
+  "1144": {
+   "name": "Kvitsøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 30,
+    "2": 55,
+    "3_01-03": 43,
+    "4": 9,
+    "5": 67,
+    "6": 5,
+    "7": 28,
+    "8": 25,
+    "9": 22,
+    "0b": 18
+   }
+  },
+  "1145": {
+   "name": "Bokn",
+   "level": "kommune",
+   "by_group": {
+    "1": 35,
+    "2": 66,
+    "3_01-03": 71,
+    "4": 12,
+    "5": 101,
+    "6": 35,
+    "7": 38,
+    "8": 50,
+    "9": 31,
+    "0b": 44
+   }
+  },
+  "1146": {
+   "name": "Tysvær",
+   "level": "kommune",
+   "by_group": {
+    "1": 410,
+    "2": 1210,
+    "3_01-03": 872,
+    "4": 298,
+    "5": 1268,
+    "6": 120,
+    "7": 619,
+    "8": 636,
+    "9": 273,
+    "0b": 314
+   }
+  },
+  "1149": {
+   "name": "Karmøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 1593,
+    "2": 4207,
+    "3_01-03": 3178,
+    "4": 1037,
+    "5": 4820,
+    "6": 121,
+    "7": 2441,
+    "8": 2280,
+    "9": 1143,
+    "0b": 856
+   }
+  },
+  "1151": {
+   "name": "Utsira",
+   "level": "kommune",
+   "by_group": {
+    "1": 12,
+    "2": 18,
+    "3_01-03": 20,
+    "4": 6,
+    "5": 31,
+    "7": 3,
+    "8": 11,
+    "9": 5,
+    "0b": 17
+   }
+  },
+  "1160": {
+   "name": "Vindafjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 325,
+    "2": 770,
+    "3_01-03": 624,
+    "4": 263,
+    "5": 864,
+    "6": 188,
+    "7": 597,
+    "8": 611,
+    "9": 268,
+    "0b": 403
+   }
+  },
+  "46": {
+   "name": "Vestland",
+   "level": "fylke",
+   "by_group": {
+    "1": 26830,
+    "2": 85123,
+    "3_01-03": 52371,
+    "4": 17214,
+    "5": 72708,
+    "6": 3348,
+    "7": 29648,
+    "8": 23397,
+    "9": 16591,
+    "0b": 16790
+   }
+  },
+  "4601": {
+   "name": "Bergen",
+   "level": "kommune",
+   "by_group": {
+    "1": 12706,
+    "2": 48329,
+    "3_01-03": 27175,
+    "4": 8190,
+    "5": 33224,
+    "6": 428,
+    "7": 9991,
+    "8": 5940,
+    "9": 6622,
+    "0b": 6297
+   }
+  },
+  "4602": {
+   "name": "Kinn",
+   "level": "kommune",
+   "by_group": {
+    "1": 723,
+    "2": 1575,
+    "3_01-03": 1217,
+    "4": 589,
+    "5": 1910,
+    "6": 164,
+    "7": 919,
+    "8": 889,
+    "9": 503,
+    "0b": 445
+   }
+  },
+  "4611": {
+   "name": "Etne",
+   "level": "kommune",
+   "by_group": {
+    "1": 160,
+    "2": 343,
+    "3_01-03": 250,
+    "4": 119,
+    "5": 408,
+    "6": 75,
+    "7": 272,
+    "8": 220,
+    "9": 86,
+    "0b": 201
+   }
+  },
+  "4612": {
+   "name": "Sveio",
+   "level": "kommune",
+   "by_group": {
+    "1": 195,
+    "2": 582,
+    "3_01-03": 438,
+    "4": 111,
+    "5": 536,
+    "6": 69,
+    "7": 321,
+    "8": 278,
+    "9": 149,
+    "0b": 177
+   }
+  },
+  "4613": {
+   "name": "Bømlo",
+   "level": "kommune",
+   "by_group": {
+    "1": 494,
+    "2": 1063,
+    "3_01-03": 1028,
+    "4": 264,
+    "5": 1297,
+    "6": 146,
+    "7": 759,
+    "8": 630,
+    "9": 319,
+    "0b": 354
+   }
+  },
+  "4614": {
+   "name": "Stord",
+   "level": "kommune",
+   "by_group": {
+    "1": 872,
+    "2": 2017,
+    "3_01-03": 1950,
+    "4": 425,
+    "5": 2104,
+    "6": 85,
+    "7": 1300,
+    "8": 398,
+    "9": 558,
+    "0b": 306
+   }
+  },
+  "4615": {
+   "name": "Fitjar",
+   "level": "kommune",
+   "by_group": {
+    "1": 108,
+    "2": 235,
+    "3_01-03": 266,
+    "4": 94,
+    "5": 341,
+    "6": 62,
+    "7": 213,
+    "8": 103,
+    "9": 104,
+    "0b": 93
+   }
+  },
+  "4616": {
+   "name": "Tysnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 117,
+    "2": 229,
+    "3_01-03": 203,
+    "4": 60,
+    "5": 287,
+    "6": 65,
+    "7": 112,
+    "8": 142,
+    "9": 61,
+    "0b": 105
+   }
+  },
+  "4617": {
+   "name": "Kvinnherad",
+   "level": "kommune",
+   "by_group": {
+    "1": 437,
+    "2": 1228,
+    "3_01-03": 690,
+    "4": 248,
+    "5": 1540,
+    "6": 166,
+    "7": 741,
+    "8": 764,
+    "9": 357,
+    "0b": 407
+   }
+  },
+  "4618": {
+   "name": "Ullensvang",
+   "level": "kommune",
+   "by_group": {
+    "1": 421,
+    "2": 997,
+    "3_01-03": 689,
+    "4": 261,
+    "5": 1215,
+    "6": 72,
+    "7": 587,
+    "8": 778,
+    "9": 361,
+    "0b": 340
+   }
+  },
+  "4619": {
+   "name": "Eidfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 44,
+    "2": 94,
+    "3_01-03": 51,
+    "4": 27,
+    "5": 126,
+    "6": 3,
+    "7": 44,
+    "8": 53,
+    "9": 31,
+    "0b": 46
+   }
+  },
+  "4620": {
+   "name": "Ulvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 41,
+    "2": 88,
+    "3_01-03": 48,
+    "4": 41,
+    "5": 119,
+    "6": 19,
+    "7": 30,
+    "8": 50,
+    "9": 21,
+    "0b": 63
+   }
+  },
+  "4621": {
+   "name": "Voss",
+   "level": "kommune",
+   "by_group": {
+    "1": 636,
+    "2": 1809,
+    "3_01-03": 883,
+    "4": 416,
+    "5": 1956,
+    "6": 79,
+    "7": 804,
+    "8": 699,
+    "9": 512,
+    "0b": 600
+   }
+  },
+  "4622": {
+   "name": "Kvam",
+   "level": "kommune",
+   "by_group": {
+    "1": 327,
+    "2": 745,
+    "3_01-03": 456,
+    "4": 194,
+    "5": 878,
+    "6": 130,
+    "7": 491,
+    "8": 382,
+    "9": 282,
+    "0b": 324
+   }
+  },
+  "4623": {
+   "name": "Samnanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 79,
+    "2": 201,
+    "3_01-03": 154,
+    "4": 35,
+    "5": 243,
+    "6": 19,
+    "7": 164,
+    "8": 129,
+    "9": 82,
+    "0b": 78
+   }
+  },
+  "4624": {
+   "name": "Bjørnafjorden",
+   "level": "kommune",
+   "by_group": {
+    "1": 1053,
+    "2": 2827,
+    "3_01-03": 2022,
+    "4": 682,
+    "5": 2884,
+    "6": 222,
+    "7": 1508,
+    "8": 1152,
+    "9": 730,
+    "0b": 683
+   }
+  },
+  "4625": {
+   "name": "Austevoll",
+   "level": "kommune",
+   "by_group": {
+    "1": 227,
+    "2": 406,
+    "3_01-03": 408,
+    "4": 148,
+    "5": 489,
+    "6": 157,
+    "7": 210,
+    "8": 326,
+    "9": 123,
+    "0b": 371
+   }
+  },
+  "4626": {
+   "name": "Øygarden",
+   "level": "kommune",
+   "by_group": {
+    "1": 1583,
+    "2": 3854,
+    "3_01-03": 3354,
+    "4": 1100,
+    "5": 4328,
+    "6": 161,
+    "7": 2374,
+    "8": 1735,
+    "9": 1095,
+    "0b": 803
+   }
+  },
+  "4627": {
+   "name": "Askøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 1317,
+    "2": 3652,
+    "3_01-03": 2645,
+    "4": 739,
+    "5": 3450,
+    "6": 54,
+    "7": 1671,
+    "8": 907,
+    "9": 668,
+    "0b": 464
+   }
+  },
+  "4628": {
+   "name": "Vaksdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 119,
+    "2": 332,
+    "3_01-03": 215,
+    "4": 96,
+    "5": 435,
+    "6": 8,
+    "7": 190,
+    "8": 214,
+    "9": 108,
+    "0b": 105
+   }
+  },
+  "4629": {
+   "name": "Modalen",
+   "level": "kommune",
+   "by_group": {
+    "1": 14,
+    "2": 36,
+    "3_01-03": 16,
+    "4": 10,
+    "5": 48,
+    "7": 12,
+    "8": 20,
+    "9": 16,
+    "0b": 15
+   }
+  },
+  "4630": {
+   "name": "Osterøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 260,
+    "2": 674,
+    "3_01-03": 498,
+    "4": 232,
+    "5": 821,
+    "6": 65,
+    "7": 600,
+    "8": 594,
+    "9": 244,
+    "0b": 178
+   }
+  },
+  "4631": {
+   "name": "Alver",
+   "level": "kommune",
+   "by_group": {
+    "1": 1103,
+    "2": 2912,
+    "3_01-03": 2073,
+    "4": 775,
+    "5": 3132,
+    "6": 209,
+    "7": 1744,
+    "8": 1784,
+    "9": 783,
+    "0b": 688
+   }
+  },
+  "4632": {
+   "name": "Austrheim",
+   "level": "kommune",
+   "by_group": {
+    "1": 91,
+    "2": 205,
+    "3_01-03": 165,
+    "4": 101,
+    "5": 253,
+    "6": 16,
+    "7": 161,
+    "8": 256,
+    "9": 96,
+    "0b": 62
+   }
+  },
+  "4633": {
+   "name": "Fedje",
+   "level": "kommune",
+   "by_group": {
+    "1": 19,
+    "2": 39,
+    "3_01-03": 20,
+    "4": 14,
+    "5": 64,
+    "7": 27,
+    "8": 16,
+    "9": 20,
+    "0b": 22
+   }
+  },
+  "4634": {
+   "name": "Masfjorden",
+   "level": "kommune",
+   "by_group": {
+    "1": 50,
+    "2": 135,
+    "3_01-03": 99,
+    "4": 50,
+    "5": 168,
+    "6": 28,
+    "7": 94,
+    "8": 98,
+    "9": 58,
+    "0b": 58
+   }
+  },
+  "4635": {
+   "name": "Gulen",
+   "level": "kommune",
+   "by_group": {
+    "1": 78,
+    "2": 178,
+    "3_01-03": 128,
+    "4": 61,
+    "5": 223,
+    "6": 57,
+    "7": 106,
+    "8": 164,
+    "9": 87,
+    "0b": 118
+   }
+  },
+  "4636": {
+   "name": "Solund",
+   "level": "kommune",
+   "by_group": {
+    "1": 34,
+    "2": 62,
+    "3_01-03": 46,
+    "4": 10,
+    "5": 72,
+    "6": 36,
+    "7": 37,
+    "8": 24,
+    "9": 20,
+    "0b": 57
+   }
+  },
+  "4637": {
+   "name": "Hyllestad",
+   "level": "kommune",
+   "by_group": {
+    "1": 46,
+    "2": 97,
+    "3_01-03": 67,
+    "4": 24,
+    "5": 132,
+    "6": 31,
+    "7": 87,
+    "8": 32,
+    "9": 42,
+    "0b": 63
+   }
+  },
+  "4638": {
+   "name": "Høyanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 122,
+    "2": 320,
+    "3_01-03": 174,
+    "4": 81,
+    "5": 444,
+    "6": 71,
+    "7": 165,
+    "8": 275,
+    "9": 145,
+    "0b": 97
+   }
+  },
+  "4639": {
+   "name": "Vik",
+   "level": "kommune",
+   "by_group": {
+    "1": 101,
+    "2": 242,
+    "3_01-03": 138,
+    "4": 48,
+    "5": 277,
+    "6": 23,
+    "7": 125,
+    "8": 140,
+    "9": 63,
+    "0b": 147
+   }
+  },
+  "4640": {
+   "name": "Sogndal",
+   "level": "kommune",
+   "by_group": {
+    "1": 523,
+    "2": 2056,
+    "3_01-03": 694,
+    "4": 288,
+    "5": 1470,
+    "6": 46,
+    "7": 539,
+    "8": 424,
+    "9": 300,
+    "0b": 384
+   }
+  },
+  "4641": {
+   "name": "Aurland",
+   "level": "kommune",
+   "by_group": {
+    "1": 101,
+    "2": 142,
+    "3_01-03": 109,
+    "4": 102,
+    "5": 246,
+    "6": 18,
+    "7": 82,
+    "8": 60,
+    "9": 71,
+    "0b": 75
+   }
+  },
+  "4642": {
+   "name": "Lærdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 80,
+    "2": 222,
+    "3_01-03": 104,
+    "4": 66,
+    "5": 220,
+    "6": 12,
+    "7": 121,
+    "8": 117,
+    "9": 67,
+    "0b": 113
+   }
+  },
+  "4643": {
+   "name": "Årdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 179,
+    "2": 462,
+    "3_01-03": 238,
+    "4": 105,
+    "5": 503,
+    "6": 7,
+    "7": 218,
+    "8": 513,
+    "9": 217,
+    "0b": 39
+   }
+  },
+  "4644": {
+   "name": "Luster",
+   "level": "kommune",
+   "by_group": {
+    "1": 205,
+    "2": 538,
+    "3_01-03": 255,
+    "4": 116,
+    "5": 646,
+    "6": 33,
+    "7": 310,
+    "8": 242,
+    "9": 161,
+    "0b": 253
+   }
+  },
+  "4645": {
+   "name": "Askvoll",
+   "level": "kommune",
+   "by_group": {
+    "1": 89,
+    "2": 272,
+    "3_01-03": 152,
+    "4": 35,
+    "5": 327,
+    "6": 68,
+    "7": 93,
+    "8": 156,
+    "9": 54,
+    "0b": 189
+   }
+  },
+  "4646": {
+   "name": "Fjaler",
+   "level": "kommune",
+   "by_group": {
+    "1": 114,
+    "2": 336,
+    "3_01-03": 138,
+    "4": 44,
+    "5": 296,
+    "6": 40,
+    "7": 98,
+    "8": 81,
+    "9": 97,
+    "0b": 111
+   }
+  },
+  "4647": {
+   "name": "Sunnfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 910,
+    "2": 3246,
+    "3_01-03": 1593,
+    "4": 658,
+    "5": 2731,
+    "6": 147,
+    "7": 1111,
+    "8": 770,
+    "9": 596,
+    "0b": 672
+   }
+  },
+  "4648": {
+   "name": "Bremanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 139,
+    "2": 217,
+    "3_01-03": 195,
+    "4": 47,
+    "5": 341,
+    "6": 49,
+    "7": 170,
+    "8": 251,
+    "9": 142,
+    "0b": 137
+   }
+  },
+  "4649": {
+   "name": "Stad",
+   "level": "kommune",
+   "by_group": {
+    "1": 349,
+    "2": 939,
+    "3_01-03": 613,
+    "4": 187,
+    "5": 1072,
+    "6": 84,
+    "7": 477,
+    "8": 574,
+    "9": 220,
+    "0b": 390
+   }
+  },
+  "4650": {
+   "name": "Gloppen",
+   "level": "kommune",
+   "by_group": {
+    "1": 243,
+    "2": 641,
+    "3_01-03": 326,
+    "4": 96,
+    "5": 649,
+    "6": 63,
+    "7": 232,
+    "8": 287,
+    "9": 137,
+    "0b": 311
+   }
+  },
+  "4651": {
+   "name": "Stryn",
+   "level": "kommune",
+   "by_group": {
+    "1": 321,
+    "2": 546,
+    "3_01-03": 388,
+    "4": 225,
+    "5": 803,
+    "6": 61,
+    "7": 338,
+    "8": 730,
+    "9": 183,
+    "0b": 349
+   }
+  },
+  "15": {
+   "name": "Møre og Romsdal",
+   "level": "fylke",
+   "by_group": {
+    "1": 11222,
+    "2": 27764,
+    "3_01-03": 20479,
+    "4": 7010,
+    "5": 29744,
+    "6": 1479,
+    "7": 13020,
+    "8": 12803,
+    "9": 6945,
+    "0b": 7817
+   }
+  },
+  "1505": {
+   "name": "Kristiansund",
+   "level": "kommune",
+   "by_group": {
+    "1": 955,
+    "2": 2355,
+    "3_01-03": 1912,
+    "4": 730,
+    "5": 2865,
+    "6": 101,
+    "7": 1125,
+    "8": 697,
+    "9": 689,
+    "0b": 432
+   }
+  },
+  "1506": {
+   "name": "Molde",
+   "level": "kommune",
+   "by_group": {
+    "1": 1354,
+    "2": 4355,
+    "3_01-03": 2500,
+    "4": 896,
+    "5": 3591,
+    "6": 121,
+    "7": 1290,
+    "8": 1130,
+    "9": 739,
+    "0b": 772
+   }
+  },
+  "1508": {
+   "name": "Ålesund",
+   "level": "kommune",
+   "by_group": {
+    "1": 2979,
+    "2": 7322,
+    "3_01-03": 5361,
+    "4": 1805,
+    "5": 6705,
+    "6": 115,
+    "7": 2509,
+    "8": 2164,
+    "9": 1422,
+    "0b": 1428
+   }
+  },
+  "1511": {
+   "name": "Vanylven",
+   "level": "kommune",
+   "by_group": {
+    "1": 94,
+    "2": 205,
+    "3_01-03": 200,
+    "4": 40,
+    "5": 330,
+    "6": 54,
+    "7": 141,
+    "8": 149,
+    "9": 68,
+    "0b": 158
+   }
+  },
+  "1514": {
+   "name": "Sande",
+   "level": "kommune",
+   "by_group": {
+    "1": 100,
+    "2": 157,
+    "3_01-03": 168,
+    "4": 46,
+    "5": 215,
+    "6": 22,
+    "7": 176,
+    "8": 150,
+    "9": 82,
+    "0b": 62
+   }
+  },
+  "1515": {
+   "name": "Herøy (Møre og Romsdal)",
+   "level": "kommune",
+   "by_group": {
+    "1": 358,
+    "2": 700,
+    "3_01-03": 682,
+    "4": 216,
+    "5": 1011,
+    "6": 24,
+    "7": 396,
+    "8": 516,
+    "9": 221,
+    "0b": 428
+   }
+  },
+  "1516": {
+   "name": "Ulstein",
+   "level": "kommune",
+   "by_group": {
+    "1": 514,
+    "2": 921,
+    "3_01-03": 905,
+    "4": 206,
+    "5": 921,
+    "6": 10,
+    "7": 409,
+    "8": 253,
+    "9": 204,
+    "0b": 176
+   }
+  },
+  "1517": {
+   "name": "Hareid",
+   "level": "kommune",
+   "by_group": {
+    "1": 177,
+    "2": 424,
+    "3_01-03": 432,
+    "4": 95,
+    "5": 521,
+    "6": 10,
+    "7": 293,
+    "8": 258,
+    "9": 196,
+    "0b": 106
+   }
+  },
+  "1520": {
+   "name": "Ørsta",
+   "level": "kommune",
+   "by_group": {
+    "1": 385,
+    "2": 1088,
+    "3_01-03": 718,
+    "4": 295,
+    "5": 1202,
+    "6": 75,
+    "7": 586,
+    "8": 572,
+    "9": 280,
+    "0b": 330
+   }
+  },
+  "1525": {
+   "name": "Stranda",
+   "level": "kommune",
+   "by_group": {
+    "1": 188,
+    "2": 286,
+    "3_01-03": 203,
+    "4": 79,
+    "5": 458,
+    "6": 30,
+    "7": 195,
+    "8": 590,
+    "9": 110,
+    "0b": 115
+   }
+  },
+  "1528": {
+   "name": "Sykkylven",
+   "level": "kommune",
+   "by_group": {
+    "1": 265,
+    "2": 630,
+    "3_01-03": 438,
+    "4": 190,
+    "5": 725,
+    "6": 15,
+    "7": 512,
+    "8": 752,
+    "9": 199,
+    "0b": 168
+   }
+  },
+  "1531": {
+   "name": "Sula",
+   "level": "kommune",
+   "by_group": {
+    "1": 418,
+    "2": 1032,
+    "3_01-03": 813,
+    "4": 246,
+    "5": 1112,
+    "6": 15,
+    "7": 584,
+    "8": 431,
+    "9": 223,
+    "0b": 191
+   }
+  },
+  "1532": {
+   "name": "Giske",
+   "level": "kommune",
+   "by_group": {
+    "1": 352,
+    "2": 877,
+    "3_01-03": 746,
+    "4": 268,
+    "5": 966,
+    "6": 25,
+    "7": 331,
+    "8": 390,
+    "9": 220,
+    "0b": 381
+   }
+  },
+  "1535": {
+   "name": "Vestnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 254,
+    "2": 513,
+    "3_01-03": 467,
+    "4": 160,
+    "5": 947,
+    "6": 62,
+    "7": 499,
+    "8": 263,
+    "9": 178,
+    "0b": 239
+   }
+  },
+  "1539": {
+   "name": "Rauma",
+   "level": "kommune",
+   "by_group": {
+    "1": 299,
+    "2": 642,
+    "3_01-03": 396,
+    "4": 217,
+    "5": 802,
+    "6": 40,
+    "7": 328,
+    "8": 424,
+    "9": 164,
+    "0b": 285
+   }
+  },
+  "1547": {
+   "name": "Aukra",
+   "level": "kommune",
+   "by_group": {
+    "1": 127,
+    "2": 372,
+    "3_01-03": 268,
+    "4": 89,
+    "5": 406,
+    "6": 24,
+    "7": 171,
+    "8": 212,
+    "9": 106,
+    "0b": 98
+   }
+  },
+  "1554": {
+   "name": "Averøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 216,
+    "2": 465,
+    "3_01-03": 435,
+    "4": 121,
+    "5": 582,
+    "6": 68,
+    "7": 300,
+    "8": 373,
+    "9": 151,
+    "0b": 245
+   }
+  },
+  "1557": {
+   "name": "Gjemnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 91,
+    "2": 244,
+    "3_01-03": 148,
+    "4": 68,
+    "5": 289,
+    "6": 39,
+    "7": 153,
+    "8": 119,
+    "9": 67,
+    "0b": 144
+   }
+  },
+  "1560": {
+   "name": "Tingvoll",
+   "level": "kommune",
+   "by_group": {
+    "1": 95,
+    "2": 239,
+    "3_01-03": 162,
+    "4": 49,
+    "5": 293,
+    "6": 61,
+    "7": 134,
+    "8": 193,
+    "9": 80,
+    "0b": 144
+   }
+  },
+  "1563": {
+   "name": "Sunndal",
+   "level": "kommune",
+   "by_group": {
+    "1": 223,
+    "2": 607,
+    "3_01-03": 375,
+    "4": 114,
+    "5": 720,
+    "6": 24,
+    "7": 252,
+    "8": 658,
+    "9": 269,
+    "0b": 159
+   }
+  },
+  "1566": {
+   "name": "Surnadal",
+   "level": "kommune",
+   "by_group": {
+    "1": 231,
+    "2": 472,
+    "3_01-03": 347,
+    "4": 123,
+    "5": 621,
+    "6": 59,
+    "7": 297,
+    "8": 412,
+    "9": 138,
+    "0b": 210
+   }
+  },
+  "1573": {
+   "name": "Smøla",
+   "level": "kommune",
+   "by_group": {
+    "1": 77,
+    "2": 121,
+    "3_01-03": 108,
+    "4": 37,
+    "5": 249,
+    "6": 109,
+    "7": 104,
+    "8": 98,
+    "9": 54,
+    "0b": 133
+   }
+  },
+  "1576": {
+   "name": "Aure",
+   "level": "kommune",
+   "by_group": {
+    "1": 129,
+    "2": 267,
+    "3_01-03": 178,
+    "4": 49,
+    "5": 323,
+    "6": 83,
+    "7": 195,
+    "8": 188,
+    "9": 88,
+    "0b": 156
+   }
+  },
+  "1577": {
+   "name": "Volda",
+   "level": "kommune",
+   "by_group": {
+    "1": 380,
+    "2": 1464,
+    "3_01-03": 690,
+    "4": 199,
+    "5": 1192,
+    "6": 69,
+    "7": 380,
+    "8": 386,
+    "9": 228,
+    "0b": 346
+   }
+  },
+  "1578": {
+   "name": "Fjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 98,
+    "2": 193,
+    "3_01-03": 113,
+    "4": 51,
+    "5": 326,
+    "6": 48,
+    "7": 134,
+    "8": 105,
+    "9": 87,
+    "0b": 152
+   }
+  },
+  "1579": {
+   "name": "Hustadvika",
+   "level": "kommune",
+   "by_group": {
+    "1": 471,
+    "2": 1126,
+    "3_01-03": 865,
+    "4": 375,
+    "5": 1496,
+    "6": 129,
+    "7": 836,
+    "8": 885,
+    "9": 432,
+    "0b": 486
+   }
+  },
+  "1580": {
+   "name": "Haram",
+   "level": "kommune",
+   "by_group": {
+    "1": 392,
+    "2": 687,
+    "3_01-03": 849,
+    "4": 246,
+    "5": 876,
+    "6": 47,
+    "7": 690,
+    "8": 435,
+    "9": 250,
+    "0b": 273
+   }
+  },
+  "50": {
+   "name": "Trøndelag - Trööndelage",
+   "level": "fylke",
+   "by_group": {
+    "1": 18584,
+    "2": 66873,
+    "3_01-03": 35952,
+    "4": 12032,
+    "5": 50813,
+    "6": 3647,
+    "7": 21025,
+    "8": 16858,
+    "9": 11952,
+    "0b": 13097
+   }
+  },
+  "5001": {
+   "name": "Trondheim - Tråante",
+   "level": "kommune",
+   "by_group": {
+    "1": 9233,
+    "2": 40610,
+    "3_01-03": 19009,
+    "4": 6160,
+    "5": 21587,
+    "6": 367,
+    "7": 6809,
+    "8": 4462,
+    "9": 4880,
+    "0b": 4114
+   }
+  },
+  "5006": {
+   "name": "Steinkjer - Stïentje",
+   "level": "kommune",
+   "by_group": {
+    "1": 699,
+    "2": 2483,
+    "3_01-03": 1343,
+    "4": 495,
+    "5": 2716,
+    "6": 263,
+    "7": 1151,
+    "8": 797,
+    "9": 583,
+    "0b": 729
+   }
+  },
+  "5007": {
+   "name": "Namsos - Nåavmesjenjaelmie",
+   "level": "kommune",
+   "by_group": {
+    "1": 544,
+    "2": 1822,
+    "3_01-03": 855,
+    "4": 350,
+    "5": 1884,
+    "6": 170,
+    "7": 629,
+    "8": 520,
+    "9": 369,
+    "0b": 343
+   }
+  },
+  "5014": {
+   "name": "Frøya",
+   "level": "kommune",
+   "by_group": {
+    "1": 193,
+    "2": 386,
+    "3_01-03": 301,
+    "4": 103,
+    "5": 487,
+    "6": 194,
+    "7": 214,
+    "8": 804,
+    "9": 218,
+    "0b": 161
+   }
+  },
+  "5020": {
+   "name": "Osen",
+   "level": "kommune",
+   "by_group": {
+    "1": 20,
+    "2": 65,
+    "3_01-03": 48,
+    "4": 27,
+    "5": 102,
+    "6": 24,
+    "7": 25,
+    "8": 34,
+    "9": 19,
+    "0b": 51
+   }
+  },
+  "5021": {
+   "name": "Oppdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 288,
+    "2": 624,
+    "3_01-03": 363,
+    "4": 163,
+    "5": 971,
+    "6": 39,
+    "7": 492,
+    "8": 244,
+    "9": 191,
+    "0b": 363
+   }
+  },
+  "5022": {
+   "name": "Rennebu",
+   "level": "kommune",
+   "by_group": {
+    "1": 84,
+    "2": 150,
+    "3_01-03": 116,
+    "4": 36,
+    "5": 272,
+    "6": 46,
+    "7": 131,
+    "8": 116,
+    "9": 57,
+    "0b": 184
+   }
+  },
+  "5025": {
+   "name": "Røros - Rosse",
+   "level": "kommune",
+   "by_group": {
+    "1": 251,
+    "2": 521,
+    "3_01-03": 305,
+    "4": 167,
+    "5": 638,
+    "6": 37,
+    "7": 276,
+    "8": 322,
+    "9": 147,
+    "0b": 203
+   }
+  },
+  "5026": {
+   "name": "Holtålen",
+   "level": "kommune",
+   "by_group": {
+    "1": 73,
+    "2": 140,
+    "3_01-03": 101,
+    "4": 46,
+    "5": 216,
+    "6": 19,
+    "7": 144,
+    "8": 108,
+    "9": 56,
+    "0b": 80
+   }
+  },
+  "5027": {
+   "name": "Midtre Gauldal",
+   "level": "kommune",
+   "by_group": {
+    "1": 161,
+    "2": 448,
+    "3_01-03": 326,
+    "4": 113,
+    "5": 597,
+    "6": 50,
+    "7": 418,
+    "8": 462,
+    "9": 175,
+    "0b": 308
+   }
+  },
+  "5028": {
+   "name": "Melhus",
+   "level": "kommune",
+   "by_group": {
+    "1": 628,
+    "2": 1771,
+    "3_01-03": 1353,
+    "4": 488,
+    "5": 1871,
+    "6": 94,
+    "7": 1192,
+    "8": 727,
+    "9": 559,
+    "0b": 523
+   }
+  },
+  "5029": {
+   "name": "Skaun",
+   "level": "kommune",
+   "by_group": {
+    "1": 315,
+    "2": 1038,
+    "3_01-03": 705,
+    "4": 227,
+    "5": 895,
+    "6": 32,
+    "7": 523,
+    "8": 328,
+    "9": 198,
+    "0b": 216
+   }
+  },
+  "5031": {
+   "name": "Malvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 696,
+    "2": 2191,
+    "3_01-03": 1372,
+    "4": 368,
+    "5": 1463,
+    "6": 35,
+    "7": 608,
+    "8": 341,
+    "9": 324,
+    "0b": 333
+   }
+  },
+  "5032": {
+   "name": "Selbu",
+   "level": "kommune",
+   "by_group": {
+    "1": 138,
+    "2": 367,
+    "3_01-03": 223,
+    "4": 99,
+    "5": 471,
+    "6": 44,
+    "7": 306,
+    "8": 272,
+    "9": 111,
+    "0b": 166
+   }
+  },
+  "5033": {
+   "name": "Tydal",
+   "level": "kommune",
+   "by_group": {
+    "1": 27,
+    "2": 53,
+    "3_01-03": 42,
+    "4": 13,
+    "5": 65,
+    "6": 6,
+    "7": 48,
+    "8": 24,
+    "9": 33,
+    "0b": 59
+   }
+  },
+  "5034": {
+   "name": "Meråker",
+   "level": "kommune",
+   "by_group": {
+    "1": 76,
+    "2": 191,
+    "3_01-03": 112,
+    "4": 28,
+    "5": 231,
+    "6": 24,
+    "7": 97,
+    "8": 138,
+    "9": 88,
+    "0b": 76
+   }
+  },
+  "5035": {
+   "name": "Stjørdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 910,
+    "2": 2633,
+    "3_01-03": 1820,
+    "4": 650,
+    "5": 2971,
+    "6": 103,
+    "7": 1115,
+    "8": 798,
+    "9": 699,
+    "0b": 608
+   }
+  },
+  "5036": {
+   "name": "Frosta",
+   "level": "kommune",
+   "by_group": {
+    "1": 80,
+    "2": 190,
+    "3_01-03": 120,
+    "4": 41,
+    "5": 284,
+    "6": 107,
+    "7": 124,
+    "8": 114,
+    "9": 81,
+    "0b": 136
+   }
+  },
+  "5037": {
+   "name": "Levanger - Levangke",
+   "level": "kommune",
+   "by_group": {
+    "1": 679,
+    "2": 2709,
+    "3_01-03": 1206,
+    "4": 345,
+    "5": 2241,
+    "6": 201,
+    "7": 959,
+    "8": 826,
+    "9": 442,
+    "0b": 647
+   }
+  },
+  "5038": {
+   "name": "Verdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 485,
+    "2": 1350,
+    "3_01-03": 923,
+    "4": 375,
+    "5": 1670,
+    "6": 82,
+    "7": 1294,
+    "8": 496,
+    "9": 378,
+    "0b": 372
+   }
+  },
+  "5041": {
+   "name": "Snåase - Snåsa",
+   "level": "kommune",
+   "by_group": {
+    "1": 56,
+    "2": 219,
+    "3_01-03": 119,
+    "4": 35,
+    "5": 212,
+    "6": 34,
+    "7": 80,
+    "8": 75,
+    "9": 38,
+    "0b": 123
+   }
+  },
+  "5042": {
+   "name": "Lierne",
+   "level": "kommune",
+   "by_group": {
+    "1": 66,
+    "2": 106,
+    "3_01-03": 49,
+    "4": 26,
+    "5": 120,
+    "6": 31,
+    "7": 51,
+    "8": 104,
+    "9": 36,
+    "0b": 103
+   }
+  },
+  "5043": {
+   "name": "Raarvihke - Røyrvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 23,
+    "2": 38,
+    "3_01-03": 19,
+    "4": 7,
+    "5": 49,
+    "6": 8,
+    "7": 13,
+    "8": 14,
+    "9": 8,
+    "0b": 32
+   }
+  },
+  "5044": {
+   "name": "Namsskogan",
+   "level": "kommune",
+   "by_group": {
+    "1": 36,
+    "2": 48,
+    "3_01-03": 23,
+    "4": 17,
+    "5": 103,
+    "6": 9,
+    "7": 24,
+    "8": 40,
+    "9": 34,
+    "0b": 39
+   }
+  },
+  "5045": {
+   "name": "Grong",
+   "level": "kommune",
+   "by_group": {
+    "1": 77,
+    "2": 205,
+    "3_01-03": 111,
+    "4": 50,
+    "5": 234,
+    "6": 27,
+    "7": 111,
+    "8": 83,
+    "9": 59,
+    "0b": 101
+   }
+  },
+  "5046": {
+   "name": "Høylandet",
+   "level": "kommune",
+   "by_group": {
+    "1": 35,
+    "2": 128,
+    "3_01-03": 60,
+    "4": 26,
+    "5": 130,
+    "6": 28,
+    "7": 57,
+    "8": 64,
+    "9": 42,
+    "0b": 71
+   }
+  },
+  "5047": {
+   "name": "Overhalla",
+   "level": "kommune",
+   "by_group": {
+    "1": 151,
+    "2": 393,
+    "3_01-03": 183,
+    "4": 78,
+    "5": 407,
+    "6": 65,
+    "7": 209,
+    "8": 233,
+    "9": 96,
+    "0b": 156
+   }
+  },
+  "5049": {
+   "name": "Flatanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 49,
+    "2": 94,
+    "3_01-03": 62,
+    "4": 15,
+    "5": 101,
+    "6": 81,
+    "7": 51,
+    "8": 32,
+    "9": 24,
+    "0b": 60
+   }
+  },
+  "5052": {
+   "name": "Leka",
+   "level": "kommune",
+   "by_group": {
+    "1": 14,
+    "2": 28,
+    "3_01-03": 28,
+    "4": 3,
+    "5": 64,
+    "6": 54,
+    "7": 6,
+    "8": 20,
+    "9": 13,
+    "0b": 46
+   }
+  },
+  "5053": {
+   "name": "Inderøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 250,
+    "2": 777,
+    "3_01-03": 455,
+    "4": 127,
+    "5": 688,
+    "6": 95,
+    "7": 341,
+    "8": 299,
+    "9": 166,
+    "0b": 252
+   }
+  },
+  "5054": {
+   "name": "Indre Fosen",
+   "level": "kommune",
+   "by_group": {
+    "1": 282,
+    "2": 779,
+    "3_01-03": 581,
+    "4": 201,
+    "5": 1024,
+    "6": 115,
+    "7": 626,
+    "8": 487,
+    "9": 286,
+    "0b": 394
+   }
+  },
+  "5055": {
+   "name": "Heim",
+   "level": "kommune",
+   "by_group": {
+    "1": 204,
+    "2": 443,
+    "3_01-03": 261,
+    "4": 142,
+    "5": 610,
+    "6": 176,
+    "7": 306,
+    "8": 386,
+    "9": 111,
+    "0b": 243
+   }
+  },
+  "5056": {
+   "name": "Hitra",
+   "level": "kommune",
+   "by_group": {
+    "1": 225,
+    "2": 358,
+    "3_01-03": 310,
+    "4": 151,
+    "5": 510,
+    "6": 204,
+    "7": 306,
+    "8": 456,
+    "9": 193,
+    "0b": 154
+   }
+  },
+  "5057": {
+   "name": "Ørland",
+   "level": "kommune",
+   "by_group": {
+    "1": 326,
+    "2": 762,
+    "3_01-03": 1133,
+    "4": 192,
+    "5": 1121,
+    "6": 111,
+    "7": 532,
+    "8": 417,
+    "9": 325,
+    "0b": 337
+   }
+  },
+  "5058": {
+   "name": "Åfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 138,
+    "2": 324,
+    "3_01-03": 223,
+    "4": 76,
+    "5": 500,
+    "6": 144,
+    "7": 192,
+    "8": 232,
+    "9": 79,
+    "0b": 218
+   }
+  },
+  "5059": {
+   "name": "Orkland",
+   "level": "kommune",
+   "by_group": {
+    "1": 627,
+    "2": 1494,
+    "3_01-03": 1038,
+    "4": 320,
+    "5": 2005,
+    "6": 165,
+    "7": 1011,
+    "8": 1371,
+    "9": 512,
+    "0b": 613
+   }
+  },
+  "5060": {
+   "name": "Nærøysund",
+   "level": "kommune",
+   "by_group": {
+    "1": 362,
+    "2": 790,
+    "3_01-03": 554,
+    "4": 223,
+    "5": 1106,
+    "6": 334,
+    "7": 428,
+    "8": 511,
+    "9": 276,
+    "0b": 384
+   }
+  },
+  "5061": {
+   "name": "Rindal",
+   "level": "kommune",
+   "by_group": {
+    "1": 83,
+    "2": 145,
+    "3_01-03": 100,
+    "4": 49,
+    "5": 197,
+    "6": 29,
+    "7": 126,
+    "8": 101,
+    "9": 46,
+    "0b": 99
+   }
+  },
+  "18": {
+   "name": "Nordland - Nordlánnda",
+   "level": "fylke",
+   "by_group": {
+    "1": 9775,
+    "2": 26518,
+    "3_01-03": 15430,
+    "4": 6252,
+    "5": 27811,
+    "6": 2169,
+    "7": 10312,
+    "8": 9950,
+    "9": 6938,
+    "0b": 6632
+   }
+  },
+  "1804": {
+   "name": "Bodø",
+   "level": "kommune",
+   "by_group": {
+    "1": 2522,
+    "2": 8241,
+    "3_01-03": 4481,
+    "4": 1641,
+    "5": 6348,
+    "6": 181,
+    "7": 2156,
+    "8": 991,
+    "9": 1446,
+    "0b": 943
+   }
+  },
+  "1806": {
+   "name": "Narvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 836,
+    "2": 2392,
+    "3_01-03": 1315,
+    "4": 678,
+    "5": 2620,
+    "6": 97,
+    "7": 891,
+    "8": 730,
+    "9": 684,
+    "0b": 298
+   }
+  },
+  "1811": {
+   "name": "Bindal",
+   "level": "kommune",
+   "by_group": {
+    "1": 45,
+    "2": 98,
+    "3_01-03": 36,
+    "4": 17,
+    "5": 143,
+    "6": 48,
+    "7": 46,
+    "8": 53,
+    "9": 36,
+    "0b": 67
+   }
+  },
+  "1812": {
+   "name": "Sømna",
+   "level": "kommune",
+   "by_group": {
+    "1": 68,
+    "2": 165,
+    "3_01-03": 89,
+    "4": 35,
+    "5": 222,
+    "6": 59,
+    "7": 78,
+    "8": 102,
+    "9": 40,
+    "0b": 113
+   }
+  },
+  "1813": {
+   "name": "Brønnøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 287,
+    "2": 1009,
+    "3_01-03": 399,
+    "4": 152,
+    "5": 886,
+    "6": 87,
+    "7": 310,
+    "8": 305,
+    "9": 172,
+    "0b": 245
+   }
+  },
+  "1815": {
+   "name": "Vega",
+   "level": "kommune",
+   "by_group": {
+    "1": 34,
+    "2": 84,
+    "3_01-03": 54,
+    "4": 7,
+    "5": 126,
+    "6": 47,
+    "7": 34,
+    "8": 41,
+    "9": 22,
+    "0b": 111
+   }
+  },
+  "1816": {
+   "name": "Vevelstad",
+   "level": "kommune",
+   "by_group": {
+    "1": 13,
+    "2": 40,
+    "3_01-03": 24,
+    "4": 5,
+    "5": 35,
+    "6": 23,
+    "7": 9,
+    "8": 19,
+    "9": 6,
+    "0b": 38
+   }
+  },
+  "1818": {
+   "name": "Herøy (Nordland)",
+   "level": "kommune",
+   "by_group": {
+    "1": 85,
+    "2": 97,
+    "3_01-03": 90,
+    "4": 31,
+    "5": 161,
+    "6": 62,
+    "7": 69,
+    "8": 168,
+    "9": 44,
+    "0b": 72
+   }
+  },
+  "1820": {
+   "name": "Alstahaug",
+   "level": "kommune",
+   "by_group": {
+    "1": 318,
+    "2": 810,
+    "3_01-03": 523,
+    "4": 257,
+    "5": 839,
+    "6": 51,
+    "7": 306,
+    "8": 221,
+    "9": 199,
+    "0b": 158
+   }
+  },
+  "1822": {
+   "name": "Leirfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 69,
+    "2": 209,
+    "3_01-03": 114,
+    "4": 41,
+    "5": 252,
+    "6": 32,
+    "7": 105,
+    "8": 96,
+    "9": 37,
+    "0b": 97
+   }
+  },
+  "1824": {
+   "name": "Vefsn",
+   "level": "kommune",
+   "by_group": {
+    "1": 545,
+    "2": 1366,
+    "3_01-03": 857,
+    "4": 382,
+    "5": 1611,
+    "6": 53,
+    "7": 605,
+    "8": 756,
+    "9": 373,
+    "0b": 226
+   }
+  },
+  "1825": {
+   "name": "Grane",
+   "level": "kommune",
+   "by_group": {
+    "1": 48,
+    "2": 106,
+    "3_01-03": 73,
+    "4": 27,
+    "5": 144,
+    "6": 8,
+    "7": 57,
+    "8": 122,
+    "9": 38,
+    "0b": 67
+   }
+  },
+  "1826": {
+   "name": "Aarborte - Hattfjelldal",
+   "level": "kommune",
+   "by_group": {
+    "1": 36,
+    "2": 80,
+    "3_01-03": 57,
+    "4": 18,
+    "5": 144,
+    "6": 25,
+    "7": 47,
+    "8": 80,
+    "9": 25,
+    "0b": 94
+   }
+  },
+  "1827": {
+   "name": "Dønna",
+   "level": "kommune",
+   "by_group": {
+    "1": 39,
+    "2": 113,
+    "3_01-03": 84,
+    "4": 13,
+    "5": 155,
+    "6": 35,
+    "7": 38,
+    "8": 53,
+    "9": 24,
+    "0b": 90
+   }
+  },
+  "1828": {
+   "name": "Nesna",
+   "level": "kommune",
+   "by_group": {
+    "1": 50,
+    "2": 178,
+    "3_01-03": 66,
+    "4": 23,
+    "5": 201,
+    "6": 45,
+    "7": 73,
+    "8": 40,
+    "9": 71,
+    "0b": 58
+   }
+  },
+  "1832": {
+   "name": "Hemnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 133,
+    "2": 345,
+    "3_01-03": 252,
+    "4": 68,
+    "5": 462,
+    "6": 40,
+    "7": 250,
+    "8": 220,
+    "9": 109,
+    "0b": 118
+   }
+  },
+  "1833": {
+   "name": "Rana - Raane",
+   "level": "kommune",
+   "by_group": {
+    "1": 1098,
+    "2": 3054,
+    "3_01-03": 1847,
+    "4": 623,
+    "5": 2697,
+    "6": 77,
+    "7": 1412,
+    "8": 1219,
+    "9": 831,
+    "0b": 381
+   }
+  },
+  "1834": {
+   "name": "Lurøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 93,
+    "2": 132,
+    "3_01-03": 114,
+    "4": 44,
+    "5": 188,
+    "6": 60,
+    "7": 56,
+    "8": 152,
+    "9": 47,
+    "0b": 95
+   }
+  },
+  "1835": {
+   "name": "Træna",
+   "level": "kommune",
+   "by_group": {
+    "1": 18,
+    "2": 30,
+    "3_01-03": 21,
+    "4": 8,
+    "5": 51,
+    "6": 11,
+    "7": 12,
+    "8": 40,
+    "9": 11,
+    "0b": 38
+   }
+  },
+  "1836": {
+   "name": "Rødøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 35,
+    "2": 76,
+    "3_01-03": 55,
+    "4": 16,
+    "5": 117,
+    "6": 63,
+    "7": 25,
+    "8": 35,
+    "9": 36,
+    "0b": 88
+   }
+  },
+  "1837": {
+   "name": "Meløy",
+   "level": "kommune",
+   "by_group": {
+    "1": 199,
+    "2": 459,
+    "3_01-03": 293,
+    "4": 105,
+    "5": 691,
+    "6": 141,
+    "7": 228,
+    "8": 403,
+    "9": 191,
+    "0b": 209
+   }
+  },
+  "1838": {
+   "name": "Gildeskål",
+   "level": "kommune",
+   "by_group": {
+    "1": 76,
+    "2": 166,
+    "3_01-03": 95,
+    "4": 36,
+    "5": 194,
+    "6": 72,
+    "7": 69,
+    "8": 88,
+    "9": 79,
+    "0b": 66
+   }
+  },
+  "1839": {
+   "name": "Beiarn",
+   "level": "kommune",
+   "by_group": {
+    "1": 27,
+    "2": 80,
+    "3_01-03": 41,
+    "4": 11,
+    "5": 115,
+    "6": 11,
+    "7": 43,
+    "8": 38,
+    "9": 33,
+    "0b": 51
+   }
+  },
+  "1840": {
+   "name": "Saltdal",
+   "level": "kommune",
+   "by_group": {
+    "1": 166,
+    "2": 398,
+    "3_01-03": 211,
+    "4": 87,
+    "5": 617,
+    "6": 21,
+    "7": 188,
+    "8": 335,
+    "9": 137,
+    "0b": 90
+   }
+  },
+  "1841": {
+   "name": "Fauske - Fuossko",
+   "level": "kommune",
+   "by_group": {
+    "1": 352,
+    "2": 941,
+    "3_01-03": 587,
+    "4": 216,
+    "5": 1085,
+    "6": 102,
+    "7": 500,
+    "8": 425,
+    "9": 262,
+    "0b": 167
+   }
+  },
+  "1845": {
+   "name": "Sørfold - Fuolldá",
+   "level": "kommune",
+   "by_group": {
+    "1": 47,
+    "2": 115,
+    "3_01-03": 87,
+    "4": 32,
+    "5": 175,
+    "6": 51,
+    "7": 89,
+    "8": 93,
+    "9": 99,
+    "0b": 44
+   }
+  },
+  "1848": {
+   "name": "Steigen",
+   "level": "kommune",
+   "by_group": {
+    "1": 110,
+    "2": 189,
+    "3_01-03": 161,
+    "4": 52,
+    "5": 270,
+    "6": 113,
+    "7": 78,
+    "8": 170,
+    "9": 81,
+    "0b": 133
+   }
+  },
+  "1851": {
+   "name": "Lødingen",
+   "level": "kommune",
+   "by_group": {
+    "1": 45,
+    "2": 132,
+    "3_01-03": 90,
+    "4": 69,
+    "5": 232,
+    "6": 29,
+    "7": 50,
+    "8": 91,
+    "9": 65,
+    "0b": 62
+   }
+  },
+  "1853": {
+   "name": "Evenes - Evenássi",
+   "level": "kommune",
+   "by_group": {
+    "1": 46,
+    "2": 93,
+    "3_01-03": 135,
+    "4": 41,
+    "5": 161,
+    "6": 6,
+    "7": 64,
+    "8": 43,
+    "9": 54,
+    "0b": 24
+   }
+  },
+  "1856": {
+   "name": "Røst",
+   "level": "kommune",
+   "by_group": {
+    "1": 24,
+    "2": 21,
+    "3_01-03": 11,
+    "4": 18,
+    "5": 50,
+    "6": 3,
+    "7": 13,
+    "8": 54,
+    "9": 10,
+    "0b": 59
+   }
+  },
+  "1857": {
+   "name": "Værøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 34,
+    "2": 26,
+    "3_01-03": 12,
+    "4": 17,
+    "5": 76,
+    "6": 3,
+    "7": 30,
+    "8": 60,
+    "9": 20,
+    "0b": 51
+   }
+  },
+  "1859": {
+   "name": "Flakstad",
+   "level": "kommune",
+   "by_group": {
+    "1": 34,
+    "2": 86,
+    "3_01-03": 41,
+    "4": 32,
+    "5": 123,
+    "6": 14,
+    "7": 51,
+    "8": 50,
+    "9": 36,
+    "0b": 120
+   }
+  },
+  "1860": {
+   "name": "Vestvågøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 454,
+    "2": 1141,
+    "3_01-03": 652,
+    "4": 297,
+    "5": 1356,
+    "6": 108,
+    "7": 519,
+    "8": 458,
+    "9": 334,
+    "0b": 573
+   }
+  },
+  "1865": {
+   "name": "Vågan",
+   "level": "kommune",
+   "by_group": {
+    "1": 438,
+    "2": 917,
+    "3_01-03": 510,
+    "4": 315,
+    "5": 1283,
+    "6": 48,
+    "7": 470,
+    "8": 414,
+    "9": 330,
+    "0b": 355
+   }
+  },
+  "1866": {
+   "name": "Hadsel",
+   "level": "kommune",
+   "by_group": {
+    "1": 297,
+    "2": 903,
+    "3_01-03": 464,
+    "4": 189,
+    "5": 958,
+    "6": 66,
+    "7": 325,
+    "8": 509,
+    "9": 241,
+    "0b": 180
+   }
+  },
+  "1867": {
+   "name": "Bø",
+   "level": "kommune",
+   "by_group": {
+    "1": 91,
+    "2": 184,
+    "3_01-03": 115,
+    "4": 42,
+    "5": 289,
+    "6": 41,
+    "7": 95,
+    "8": 110,
+    "9": 67,
+    "0b": 152
+   }
+  },
+  "1868": {
+   "name": "Øksnes",
+   "level": "kommune",
+   "by_group": {
+    "1": 145,
+    "2": 310,
+    "3_01-03": 208,
+    "4": 121,
+    "5": 485,
+    "6": 35,
+    "7": 186,
+    "8": 386,
+    "9": 96,
+    "0b": 220
+   }
+  },
+  "1870": {
+   "name": "Sortland - Suortá",
+   "level": "kommune",
+   "by_group": {
+    "1": 496,
+    "2": 979,
+    "3_01-03": 703,
+    "4": 286,
+    "5": 1344,
+    "6": 108,
+    "7": 460,
+    "8": 459,
+    "9": 290,
+    "0b": 269
+   }
+  },
+  "1871": {
+   "name": "Andøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 170,
+    "2": 451,
+    "3_01-03": 300,
+    "4": 116,
+    "5": 538,
+    "6": 23,
+    "7": 167,
+    "8": 142,
+    "9": 143,
+    "0b": 208
+   }
+  },
+  "1874": {
+   "name": "Moskenes",
+   "level": "kommune",
+   "by_group": {
+    "1": 50,
+    "2": 42,
+    "3_01-03": 35,
+    "4": 28,
+    "5": 100,
+    "6": 3,
+    "7": 25,
+    "8": 35,
+    "9": 43,
+    "0b": 117
+   }
+  },
+  "1875": {
+   "name": "Hábmer - Hamarøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 102,
+    "2": 260,
+    "3_01-03": 128,
+    "4": 56,
+    "5": 267,
+    "6": 67,
+    "7": 83,
+    "8": 144,
+    "9": 76,
+    "0b": 85
+   }
+  },
+  "55": {
+   "name": "Troms - Romsa - Tromssa",
+   "level": "fylke",
+   "by_group": {
+    "1": 7210,
+    "2": 23925,
+    "3_01-03": 12873,
+    "4": 3974,
+    "5": 20482,
+    "6": 1265,
+    "7": 6314,
+    "8": 5583,
+    "9": 4877,
+    "0b": 4343
+   }
+  },
+  "56": {
+   "name": "Finnmark - Finnmárku - Finmarkku",
+   "level": "fylke",
+   "by_group": {
+    "1": 3121,
+    "2": 8816,
+    "3_01-03": 4533,
+    "4": 2020,
+    "5": 8774,
+    "6": 858,
+    "7": 2793,
+    "8": 3026,
+    "9": 2299,
+    "0b": 2841
+   }
+  },
+  "5501": {
+   "name": "Tromsø",
+   "level": "kommune",
+   "by_group": {
+    "1": 3854,
+    "2": 14836,
+    "3_01-03": 6442,
+    "4": 2196,
+    "5": 9814,
+    "6": 220,
+    "7": 2641,
+    "8": 1720,
+    "9": 2235,
+    "0b": 1787
+   }
+  },
+  "5503": {
+   "name": "Harstad - Hárstták",
+   "level": "kommune",
+   "by_group": {
+    "1": 1080,
+    "2": 3438,
+    "3_01-03": 1846,
+    "4": 622,
+    "5": 2972,
+    "6": 96,
+    "7": 976,
+    "8": 582,
+    "9": 701,
+    "0b": 430
+   }
+  },
+  "5510": {
+   "name": "Kvæfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 83,
+    "2": 300,
+    "3_01-03": 130,
+    "4": 57,
+    "5": 366,
+    "6": 43,
+    "7": 108,
+    "8": 75,
+    "9": 82,
+    "0b": 66
+   }
+  },
+  "5512": {
+   "name": "Dielddanuorri - Tjeldsund",
+   "level": "kommune",
+   "by_group": {
+    "1": 134,
+    "2": 374,
+    "3_01-03": 270,
+    "4": 94,
+    "5": 478,
+    "6": 50,
+    "7": 222,
+    "8": 133,
+    "9": 124,
+    "0b": 91
+   }
+  },
+  "5514": {
+   "name": "Ibestad",
+   "level": "kommune",
+   "by_group": {
+    "1": 51,
+    "2": 87,
+    "3_01-03": 52,
+    "4": 13,
+    "5": 148,
+    "6": 43,
+    "7": 34,
+    "8": 65,
+    "9": 24,
+    "0b": 54
+   }
+  },
+  "5516": {
+   "name": "Gratangen - Rivtták",
+   "level": "kommune",
+   "by_group": {
+    "1": 41,
+    "2": 76,
+    "3_01-03": 34,
+    "4": 18,
+    "5": 112,
+    "6": 20,
+    "7": 59,
+    "8": 55,
+    "9": 33,
+    "0b": 44
+   }
+  },
+  "5518": {
+   "name": "Loabák - Lavangen",
+   "level": "kommune",
+   "by_group": {
+    "1": 35,
+    "2": 74,
+    "3_01-03": 53,
+    "4": 14,
+    "5": 126,
+    "6": 3,
+    "7": 46,
+    "8": 31,
+    "9": 30,
+    "0b": 25
+   }
+  },
+  "5520": {
+   "name": "Bardu",
+   "level": "kommune",
+   "by_group": {
+    "1": 137,
+    "2": 376,
+    "3_01-03": 754,
+    "4": 54,
+    "5": 433,
+    "6": 19,
+    "7": 147,
+    "8": 75,
+    "9": 111,
+    "0b": 87
+   }
+  },
+  "5522": {
+   "name": "Salangen",
+   "level": "kommune",
+   "by_group": {
+    "1": 92,
+    "2": 212,
+    "3_01-03": 114,
+    "4": 37,
+    "5": 269,
+    "6": 32,
+    "7": 55,
+    "8": 79,
+    "9": 74,
+    "0b": 48
+   }
+  },
+  "5524": {
+   "name": "Målselv",
+   "level": "kommune",
+   "by_group": {
+    "1": 226,
+    "2": 620,
+    "3_01-03": 914,
+    "4": 123,
+    "5": 727,
+    "6": 33,
+    "7": 330,
+    "8": 220,
+    "9": 242,
+    "0b": 199
+   }
+  },
+  "5526": {
+   "name": "Sørreisa",
+   "level": "kommune",
+   "by_group": {
+    "1": 134,
+    "2": 325,
+    "3_01-03": 256,
+    "4": 69,
+    "5": 366,
+    "6": 45,
+    "7": 175,
+    "8": 196,
+    "9": 89,
+    "0b": 88
+   }
+  },
+  "5528": {
+   "name": "Dyrøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 25,
+    "2": 79,
+    "3_01-03": 53,
+    "4": 22,
+    "5": 111,
+    "6": 21,
+    "7": 33,
+    "8": 56,
+    "9": 29,
+    "0b": 30
+   }
+  },
+  "5530": {
+   "name": "Senja",
+   "level": "kommune",
+   "by_group": {
+    "1": 525,
+    "2": 1294,
+    "3_01-03": 807,
+    "4": 239,
+    "5": 1863,
+    "6": 340,
+    "7": 560,
+    "8": 971,
+    "9": 420,
+    "0b": 456
+   }
+  },
+  "5532": {
+   "name": "Balsfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 171,
+    "2": 396,
+    "3_01-03": 260,
+    "4": 114,
+    "5": 687,
+    "6": 33,
+    "7": 311,
+    "8": 360,
+    "9": 150,
+    "0b": 246
+   }
+  },
+  "5534": {
+   "name": "Karlsøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 64,
+    "2": 162,
+    "3_01-03": 93,
+    "4": 26,
+    "5": 270,
+    "6": 41,
+    "7": 57,
+    "8": 146,
+    "9": 55,
+    "0b": 147
+   }
+  },
+  "5536": {
+   "name": "Lyngen - Ivgu - Yykeä",
+   "level": "kommune",
+   "by_group": {
+    "1": 98,
+    "2": 222,
+    "3_01-03": 142,
+    "4": 60,
+    "5": 324,
+    "6": 29,
+    "7": 92,
+    "8": 150,
+    "9": 72,
+    "0b": 125
+   }
+  },
+  "5538": {
+   "name": "Storfjord - Omasvuotna - Omasvuono",
+   "level": "kommune",
+   "by_group": {
+    "1": 61,
+    "2": 151,
+    "3_01-03": 113,
+    "4": 42,
+    "5": 200,
+    "6": 10,
+    "7": 82,
+    "8": 91,
+    "9": 59,
+    "0b": 65
+   }
+  },
+  "5540": {
+   "name": "Gáivuotna - Kåfjord - Kaivuono",
+   "level": "kommune",
+   "by_group": {
+    "1": 66,
+    "2": 169,
+    "3_01-03": 79,
+    "4": 26,
+    "5": 214,
+    "6": 19,
+    "7": 75,
+    "8": 80,
+    "9": 73,
+    "0b": 83
+   }
+  },
+  "5542": {
+   "name": "Skjervøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 98,
+    "2": 189,
+    "3_01-03": 131,
+    "4": 51,
+    "5": 308,
+    "6": 53,
+    "7": 73,
+    "8": 255,
+    "9": 103,
+    "0b": 84
+   }
+  },
+  "5544": {
+   "name": "Nordreisa - Ráisa - Raisi",
+   "level": "kommune",
+   "by_group": {
+    "1": 190,
+    "2": 468,
+    "3_01-03": 277,
+    "4": 85,
+    "5": 566,
+    "6": 79,
+    "7": 203,
+    "8": 199,
+    "9": 136,
+    "0b": 147
+   }
+  },
+  "5546": {
+   "name": "Kvænangen",
+   "level": "kommune",
+   "by_group": {
+    "1": 45,
+    "2": 77,
+    "3_01-03": 53,
+    "4": 12,
+    "5": 128,
+    "6": 36,
+    "7": 35,
+    "8": 44,
+    "9": 35,
+    "0b": 41
+   }
+  },
+  "5601": {
+   "name": "Alta",
+   "level": "kommune",
+   "by_group": {
+    "1": 992,
+    "2": 2690,
+    "3_01-03": 1372,
+    "4": 607,
+    "5": 2685,
+    "6": 332,
+    "7": 1037,
+    "8": 706,
+    "9": 694,
+    "0b": 463
+   }
+  },
+  "5603": {
+   "name": "Hammerfest - Hámmerfeasta",
+   "level": "kommune",
+   "by_group": {
+    "1": 453,
+    "2": 1406,
+    "3_01-03": 755,
+    "4": 355,
+    "5": 1369,
+    "6": 105,
+    "7": 389,
+    "8": 657,
+    "9": 432,
+    "0b": 238
+   }
+  },
+  "5605": {
+   "name": "Sør-Varanger",
+   "level": "kommune",
+   "by_group": {
+    "1": 428,
+    "2": 1266,
+    "3_01-03": 830,
+    "4": 244,
+    "5": 1260,
+    "6": 47,
+    "7": 370,
+    "8": 300,
+    "9": 334,
+    "0b": 160
+   }
+  },
+  "5607": {
+   "name": "Vadsø",
+   "level": "kommune",
+   "by_group": {
+    "1": 292,
+    "2": 891,
+    "3_01-03": 343,
+    "4": 130,
+    "5": 697,
+    "6": 12,
+    "7": 164,
+    "8": 111,
+    "9": 136,
+    "0b": 126
+   }
+  },
+  "5610": {
+   "name": "Kárásjohka - Karasjok",
+   "level": "kommune",
+   "by_group": {
+    "1": 102,
+    "2": 407,
+    "3_01-03": 109,
+    "4": 39,
+    "5": 260,
+    "6": 16,
+    "7": 88,
+    "8": 65,
+    "9": 70,
+    "0b": 172
+   }
+  },
+  "5612": {
+   "name": "Guovdageaidnu - Kautokeino",
+   "level": "kommune",
+   "by_group": {
+    "1": 103,
+    "2": 423,
+    "3_01-03": 102,
+    "4": 60,
+    "5": 280,
+    "6": 25,
+    "7": 64,
+    "8": 94,
+    "9": 61,
+    "0b": 305
+   }
+  },
+  "5614": {
+   "name": "Loppa",
+   "level": "kommune",
+   "by_group": {
+    "1": 30,
+    "2": 61,
+    "3_01-03": 47,
+    "4": 18,
+    "5": 89,
+    "6": 17,
+    "7": 17,
+    "8": 68,
+    "9": 23,
+    "0b": 37
+   }
+  },
+  "5616": {
+   "name": "Hasvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 33,
+    "2": 63,
+    "3_01-03": 37,
+    "4": 17,
+    "5": 103,
+    "6": 21,
+    "7": 20,
+    "8": 62,
+    "9": 26,
+    "0b": 89
+   }
+  },
+  "5618": {
+   "name": "Måsøy",
+   "level": "kommune",
+   "by_group": {
+    "1": 44,
+    "2": 63,
+    "3_01-03": 40,
+    "4": 21,
+    "5": 111,
+    "6": 22,
+    "7": 33,
+    "8": 71,
+    "9": 28,
+    "0b": 109
+   }
+  },
+  "5620": {
+   "name": "Nordkapp",
+   "level": "kommune",
+   "by_group": {
+    "1": 116,
+    "2": 263,
+    "3_01-03": 134,
+    "4": 97,
+    "5": 341,
+    "6": 53,
+    "7": 94,
+    "8": 162,
+    "9": 67,
+    "0b": 265
+   }
+  },
+  "5622": {
+   "name": "Porsanger - Porsángu - Porsanki",
+   "level": "kommune",
+   "by_group": {
+    "1": 161,
+    "2": 421,
+    "3_01-03": 348,
+    "4": 119,
+    "5": 438,
+    "6": 25,
+    "7": 196,
+    "8": 91,
+    "9": 114,
+    "0b": 103
+   }
+  },
+  "5624": {
+   "name": "Lebesby",
+   "level": "kommune",
+   "by_group": {
+    "1": 40,
+    "2": 78,
+    "3_01-03": 46,
+    "4": 27,
+    "5": 129,
+    "6": 63,
+    "7": 27,
+    "8": 65,
+    "9": 29,
+    "0b": 119
+   }
+  },
+  "5626": {
+   "name": "Gamvik",
+   "level": "kommune",
+   "by_group": {
+    "1": 23,
+    "2": 48,
+    "3_01-03": 22,
+    "4": 37,
+    "5": 103,
+    "6": 13,
+    "7": 55,
+    "8": 36,
+    "9": 22,
+    "0b": 116
+   }
+  },
+  "5628": {
+   "name": "Deatnu - Tana",
+   "level": "kommune",
+   "by_group": {
+    "1": 109,
+    "2": 267,
+    "3_01-03": 111,
+    "4": 89,
+    "5": 292,
+    "6": 35,
+    "7": 93,
+    "8": 141,
+    "9": 99,
+    "0b": 164
+   }
+  },
+  "5630": {
+   "name": "Berlevåg",
+   "level": "kommune",
+   "by_group": {
+    "1": 21,
+    "2": 59,
+    "3_01-03": 40,
+    "4": 25,
+    "5": 91,
+    "7": 26,
+    "8": 48,
+    "9": 17,
+    "0b": 75
+   }
+  },
+  "5632": {
+   "name": "Båtsfjord",
+   "level": "kommune",
+   "by_group": {
+    "1": 67,
+    "2": 126,
+    "3_01-03": 73,
+    "4": 56,
+    "5": 215,
+    "6": 39,
+    "7": 66,
+    "8": 245,
+    "9": 68,
+    "0b": 106
+   }
+  },
+  "5634": {
+   "name": "Vardø",
+   "level": "kommune",
+   "by_group": {
+    "1": 71,
+    "2": 195,
+    "3_01-03": 91,
+    "4": 61,
+    "5": 217,
+    "6": 19,
+    "7": 38,
+    "8": 78,
+    "9": 63,
+    "0b": 129
+   }
+  },
+  "5636": {
+   "name": "Unjárga - Nesseby",
+   "level": "kommune",
+   "by_group": {
+    "1": 36,
+    "2": 89,
+    "3_01-03": 33,
+    "4": 18,
+    "5": 94,
+    "6": 14,
+    "7": 16,
+    "8": 26,
+    "9": 16,
+    "0b": 65
+   }
+  }
+ }
+}

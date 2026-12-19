@@ -42,6 +42,7 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
 utdanning.no API → fetch_occupations.py → yrker.json (~550 yrker)
 SSB Klass API    → fetch_styrk.py       → styrk_categories.json
 SSB StatBank     → fetch_ssb.py         → ssb_data.json (lønn + sysselsetting)
+SSB StatBank     → fetch_ssb_profile.py → ssb_profile.json (kjønn, alder, vekst, fylker/kommuner)
 SSB StatBank     → fetch_students.py    → students_data.json (studenttrender)
 NAV Feed API     → fetch_nav.py         → nav_data.json (ledige stillinger, valgfritt)
                                           ↓
@@ -55,7 +56,7 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (næring �
                                           ↓
                    build_site_data.py   → site/data.json (sammenstilt for frontend)
                                           ↓
-                   build_pages.py       → site/yrke/<slug>/ (én side per yrke), sitemap.xml
+                   build_pages.py       → site/yrke/<slug>/ (én side per yrke), site/kommune/, sitemap.xml
                                           ↓
                    site/index.html        (interaktiv treemap-visualisering)
 ```
@@ -93,6 +94,7 @@ ANTHROPIC_API_KEY=din_nøkkel_her
 uv run python fetch_occupations.py
 uv run python fetch_styrk.py
 uv run python fetch_ssb.py
+uv run python fetch_ssb_profile.py      # kjønn, alder, vekst og regioner (tabell 12542, 11658, 11619)
 uv run python fetch_students.py
 uv run python fetch_nav.py              # valgfritt
 
