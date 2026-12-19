@@ -1,0 +1,274 @@
+[
+  {
+    "nace": "90-99",
+    "disruption_risk": 4,
+    "rationale": "Næringen er en blanding av frisører, reparatører, kultur, idrett og interesseorganisasjoner, der mye av leveransen er fysisk eller avhenger av at folk møtes. KI treffer tydelig organisasjonenes sekretariats- og kommunikasjonsarbeid og deler av kreativ produksjon, men de personlige tjenestene og opplevelsene står seg.",
+    "most_exposed": [
+      "sekretariat og medlemsadministrasjon",
+      "kommunikasjon og innholdsproduksjon",
+      "booking og kundedialog"
+    ],
+    "least_exposed": [
+      "personlig pleie og frisør",
+      "reparasjoner",
+      "levende kultur og idrett"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "86-88",
+    "disruption_risk": 3,
+    "rationale": "KI kan ta mye av dokumentasjon, journalføring, triage og bildediagnostikk, men kjernen er pleie, behandling og omsorg som krever fysisk tilstedeværelse. Etterspørselen vokser med en eldre befolkning og tjenestene er offentlig finansiert og strengt regulert, så effektivisering vil heller dekke mangel på personell enn redusere næringen.",
+    "most_exposed": [
+      "journalføring og dokumentasjon",
+      "diagnostisk støtte og bildetolkning",
+      "timebestilling og administrasjon"
+    ],
+    "least_exposed": [
+      "pleie og omsorg",
+      "fysisk behandling",
+      "ansvar for pasientbeslutninger"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "85",
+    "disruption_risk": 4,
+    "rationale": "Undervisning er kunnskapsarbeid, og KI kan lage materiell, gi tilbakemeldinger og fungere som personlig lærer, noe som utfordrer vurderingsformer og private kurs- og leksehjelptilbud. Skolene og barnehagene er likevel offentlig finansiert, lovpålagt og bygger på relasjoner og tilsyn, så hoveddelen av leveransen endres i form snarere enn i omfang.",
+    "most_exposed": [
+      "vurdering og retting",
+      "læremidler og undervisningsopplegg",
+      "kurs og etterutdanning"
+    ],
+    "least_exposed": [
+      "barnehage og tilsyn",
+      "relasjon og klasseledelse",
+      "praktisk opplæring"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "84",
+    "disruption_risk": 5,
+    "rationale": "Store deler av offentlig forvaltning er saksbehandling, utredning og veiledning, som KI kan gjøre mye raskere. Lovkrav om forsvarlig saksbehandling, rettssikkerhet, politisk styring og forsiktig innføring gjør at endringen kommer gradvis, og det er ingen konkurrenter som kan ta over brukerne.",
+    "most_exposed": [
+      "saksbehandling",
+      "utredning og dokumentarbeid",
+      "veiledning av innbyggere"
+    ],
+    "least_exposed": [
+      "myndighetsutøvelse og ansvar",
+      "politi og forsvar i felt",
+      "politiske avveininger"
+    ],
+    "horizon": "over 5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "68-82",
+    "disruption_risk": 6,
+    "rationale": "Næringen samler mange kunnskapsintensive tjenester som juss, regnskap, rådgivning, reklame og arkitektur der KI kan levere mye av produktet, og der nye aktører kan presse prisene. Samtidig inneholder den eiendomsdrift, renhold, vakthold og utleie med fysisk leveranse, noe som trekker helheten ned fra toppen av skalaen.",
+    "most_exposed": [
+      "regnskap og rapportering",
+      "juridisk og rådgivende dokumentarbeid",
+      "reklame og innholdsproduksjon"
+    ],
+    "least_exposed": [
+      "renhold og vakthold",
+      "eiendomsforvaltning på stedet",
+      "utleie av utstyr"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "64-66",
+    "disruption_risk": 7,
+    "rationale": "Verdien i bank og forsikring er nesten bare informasjonsbehandling: kredittvurdering, skadebehandling, rådgivning og kundeservice, som KI kan gjøre store deler av. Regulering, kapitalkrav og kundenes behov for tillit beskytter de etablerte, men det blir færre som trengs for samme volum.",
+    "most_exposed": [
+      "kundeservice og rådgivning",
+      "skadebehandling",
+      "kreditt- og risikovurdering"
+    ],
+    "least_exposed": [
+      "balanse og kapital",
+      "regulatorisk ansvar",
+      "komplekse bedriftskunder"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "høy"
+  },
+  {
+    "nace": "58-63",
+    "disruption_risk": 7,
+    "rationale": "Programvareutvikling, publisering og medier er kunnskapsarbeid der KI allerede gjør mye av produksjonen, og der standardiserte produkter og innhold kan lages langt billigere av nye aktører. Etterspørselen etter programvare øker når prisen faller, og telekom bygger på fysisk infrastruktur, så næringen omstilles mer enn den krymper.",
+    "most_exposed": [
+      "programmering og testing",
+      "innholdsproduksjon og redigering",
+      "brukerstøtte"
+    ],
+    "least_exposed": [
+      "telenett og infrastruktur",
+      "systemarkitektur og ansvar",
+      "kundenære leveranser"
+    ],
+    "horizon": "under 2 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "55-56",
+    "disruption_risk": 2,
+    "rationale": "Kjernen er matlaging, servering, renhold og opplevelsen av å være på stedet, som KI ikke endrer. Effekten ligger i booking, prissetting, innkjøp og markedsføring, der mye allerede er digitalisert gjennom plattformer.",
+    "most_exposed": [
+      "booking og prissetting",
+      "markedsføring",
+      "innkjøp og bemanningsplanlegging"
+    ],
+    "least_exposed": [
+      "matlaging og servering",
+      "renhold",
+      "gjestemøtet"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "høy"
+  },
+  {
+    "nace": "49-53",
+    "disruption_risk": 3,
+    "rationale": "Det meste av verdien er fysisk forflytning av gods og personer, som språkmodeller ikke overtar. Kontor- og planleggingsleddene som ruteplanlegging, ordrebehandling, toll og kundeservice kan effektiviseres mye, og speditører som lever av informasjonsflyt får mer press.",
+    "most_exposed": [
+      "ruteplanlegging og disponering",
+      "ordre- og tolldokumentasjon",
+      "kundeservice"
+    ],
+    "least_exposed": [
+      "kjøring og fysisk transport",
+      "lagerhåndtering",
+      "vedlikehold av materiell"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "45-47",
+    "disruption_risk": 4,
+    "rationale": "Butikkdrift og varehåndtering er fysisk, men KI endrer markedsføring, kundeservice, prissetting og innkjøp, og KI-assistenter kan flytte mer av kundereisen og valget av leverandør bort fra butikken. Det øker prispresset og fordelen for store aktører med gode data, mens bilverksteder og lokal handel står seg bedre.",
+    "most_exposed": [
+      "markedsføring og produktinnhold",
+      "kundeservice",
+      "innkjøp og prissetting"
+    ],
+    "least_exposed": [
+      "butikkdrift og varehåndtering",
+      "bilreparasjon",
+      "lokal personlig betjening"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "41-43",
+    "disruption_risk": 2,
+    "rationale": "Verdien skapes på byggeplassen av håndverkere og maskinførere, og det endrer ikke KI. Prosjektering, anbud, kalkulasjon og dokumentasjon kan effektiviseres, men det er en liten del av verdikjeden.",
+    "most_exposed": [
+      "kalkulasjon og anbud",
+      "prosjektering",
+      "dokumentasjon og HMS-papirarbeid"
+    ],
+    "least_exposed": [
+      "håndverk på byggeplass",
+      "anleggsarbeid",
+      "montering"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "høy"
+  },
+  {
+    "nace": "35-39",
+    "disruption_risk": 2,
+    "rationale": "Næringen drifter fysisk infrastruktur for kraft, vann og avfall under regulering og ofte offentlig eierskap, så kunder og inntekter er godt beskyttet. KI kan bedre prognoser, kraftomsetning og kundeservice, men det endrer ikke hvordan næringen tjener penger.",
+    "most_exposed": [
+      "kundeservice og fakturering",
+      "prognoser og krafthandel",
+      "driftsplanlegging"
+    ],
+    "least_exposed": [
+      "nettdrift og vedlikehold",
+      "avfallshåndtering",
+      "vannforsyning"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "høy"
+  },
+  {
+    "nace": "10-33",
+    "disruption_risk": 3,
+    "rationale": "Hoveddelen av verdien er fysisk produksjon i fabrikker og verksteder, der språkmodeller har lite å si. Ingeniørarbeid, tilbudsarbeid, dokumentasjon og administrasjon kan effektiviseres tydelig, men det gir mest produktivitet og lite fare for at nye aktører tar kundene.",
+    "most_exposed": [
+      "konstruksjon og teknisk dokumentasjon",
+      "tilbud og ordrebehandling",
+      "administrasjon og innkjøp"
+    ],
+    "least_exposed": [
+      "produksjon og montering",
+      "vedlikehold av anlegg",
+      "kvalitetskontroll på stedet"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "05-09",
+    "disruption_risk": 2,
+    "rationale": "Verdien kommer fra ressursene og kapitaltunge fysiske anlegg, ikke fra kunnskapsarbeidet i seg selv. KI kan effektivisere geofaglig analyse, ingeniørarbeid og rapportering blant de mange høyt utdannede, men det endrer ikke hvordan næringen tjener penger og truer ikke posisjonen til aktørene.",
+    "most_exposed": [
+      "ingeniør- og analysearbeid",
+      "rapportering og dokumentasjon",
+      "vedlikeholdsplanlegging"
+    ],
+    "least_exposed": [
+      "drift av plattformer og gruver",
+      "boring og utvinning",
+      "sikkerhetskritiske operasjoner"
+    ],
+    "horizon": "2-5 år",
+    "confidence": "middels"
+  },
+  {
+    "nace": "03",
+    "disruption_risk": 1,
+    "rationale": "Fiske og oppdrett er fysisk arbeid på sjøen og i anlegg, og verdien ligger i ressursen. KI kan hjelpe med fôring, fiskehelse, rapportering og salg, men dette er effektivisering av støttefunksjoner.",
+    "most_exposed": [
+      "rapportering og dokumentasjon",
+      "fôrings- og driftsplanlegging",
+      "salg og eksportadministrasjon"
+    ],
+    "least_exposed": [
+      "fiske på sjøen",
+      "røkting av anlegg",
+      "fysisk håndtering av fisk"
+    ],
+    "horizon": "over 5 år",
+    "confidence": "høy"
+  },
+  {
+    "nace": "01-02",
+    "disruption_risk": 1,
+    "rationale": "Jordbruk og skogbruk er stedbundet fysisk arbeid drevet av små enheter, og KI berører i hovedsak søknader, regnskap og planlegging. Hvordan næringen tjener penger og hvor mange som trengs endres lite av språkmodeller.",
+    "most_exposed": [
+      "søknader og tilskuddsadministrasjon",
+      "regnskap",
+      "driftsplanlegging"
+    ],
+    "least_exposed": [
+      "dyrestell",
+      "jord- og skogsarbeid",
+      "maskinkjøring"
+    ],
+    "horizon": "over 5 år",
+    "confidence": "høy"
+  }
+]

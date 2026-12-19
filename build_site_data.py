@@ -61,6 +61,20 @@ def load_profile():
     return profile.get("occupations", {}), profile.get("regions", {}), profile.get("years", {})
 
 
+def group_exposure(data):
+    """National employment-weighted exposure per STYRK main group (0 and 3 merged,
+    as in SSB's regional tables)."""
+    group_sum, group_jobs = {}, {}
+    for d in data:
+        code = d.get("_styrk") or ""
+        if not code or d.get("exposure") is None or not d.get("jobs"):
+            continue
+        g = "3_01-03" if code[0] in "03" else code[0]
+        group_sum[g] = group_sum.get(g, 0) + d["exposure"] * d["jobs"]
+        group_jobs[g] = group_jobs.get(g, 0) + d["jobs"]
+    return {g: group_sum[g] / group_jobs[g] for g in group_sum}
+
+
 def build_regions_json(data, regions, years):
     """Estimate AI exposure per county and municipality from its occupational mix.
 
@@ -71,15 +85,7 @@ def build_regions_json(data, regions, years):
     """
     if not regions:
         return
-    group_sum, group_jobs = {}, {}
-    for d in data:
-        code = d.get("_styrk") or ""
-        if not code or d.get("exposure") is None or not d.get("jobs"):
-            continue
-        g = "3_01-03" if code[0] in "03" else code[0]
-        group_sum[g] = group_sum.get(g, 0) + d["exposure"] * d["jobs"]
-        group_jobs[g] = group_jobs.get(g, 0) + d["jobs"]
-    group_exp = {g: group_sum[g] / group_jobs[g] for g in group_sum}
+    group_exp = group_exposure(data)
 
     out = []
     for code, r in regions.items():
@@ -99,7 +105,17 @@ def build_regions_json(data, regions, years):
     print(f"Wrote {len(out)} regions to site/regions.json")
 
 
-def build_industries_json():
+def industry_exposure(styrk, group_exp):
+    """Bottom-up exposure for an industry: its occupational mix (SSB, main groups)
+    weighted by each group's national exposure from the current occupation scores."""
+    known = {g: v for g, v in styrk.items() if v > 0 and (g in group_exp or g in "03" and "3_01-03" in group_exp)}
+    total = sum(known.values())
+    if not total:
+        return None
+    return round(sum(group_exp.get(g, group_exp.get("3_01-03")) * v for g, v in known.items()) / total, 1)
+
+
+def build_industries_json(group_exp):
     """Build site/industries.json from SSB business data and industry scores."""
     if not os.path.exists("ssb_business_data.json"):
         print("  No ssb_business_data.json found — skipping industries.json.")
@@ -125,7 +141,7 @@ def build_industries_json():
         entry = {
             "nace": nace,
             "name": ind["name"],
-            "exposure_weighted": ind.get("exposure_weighted"),
+            "exposure_weighted": industry_exposure(ind.get("styrk_distribution", {}), group_exp),
             "employed_thousands": ind.get("employed_thousands"),
             "enterprises": ind.get("enterprises"),
             "revenue_mnok": ind.get("revenue_mnok"),
@@ -138,9 +154,12 @@ def build_industries_json():
         if score:
             entry["disruption_risk"] = score.get("disruption_risk")
             entry["rationale"] = score.get("rationale")
+            for key in ("most_exposed", "least_exposed", "horizon", "confidence", "spread"):
+                if score.get(key) is not None:
+                    entry[key] = score[key]
         else:
             # Fallback: use bottom-up exposure as proxy for disruption risk
-            entry["disruption_risk"] = ind.get("exposure_weighted")
+            entry["disruption_risk"] = entry["exposure_weighted"]
             entry["rationale"] = None
 
         # Compute top occupations from STYRK distribution
@@ -255,6 +274,7 @@ def main():
 
     os.makedirs("site", exist_ok=True)
     build_regions_json(data, regions, years)
+    data_with_styrk = [dict(e) for e in data]
     for entry in data:
         del entry["_styrk"]
     with open("site/data.json", "w", encoding="utf-8") as f:
@@ -271,7 +291,7 @@ def main():
 
     # Build industries data
     print("\nBuilding industries data...")
-    build_industries_json()
+    build_industries_json(group_exposure(data_with_styrk))
 
 
 if __name__ == "__main__":
