@@ -2659,6 +2659,7 @@ function renderIndustrySection(indData) {
     </div>
     <div class="industry-detail" id="indDetail${idx}">
       ${ind.rationale ? `<p>${ind.rationale}</p>` : ""}
+      ${ind.most_exposed ? `<p class="ind-parts"><strong>Endres mest:</strong> ${ind.most_exposed.join(", ")}<br><strong>Står seg:</strong> ${ind.least_exposed.join(", ")}${ind.horizon ? `<br><strong>Når:</strong> ${ind.horizon}` : ""}</p>` : ""}
       ${ind.enterprises ? `Foretak: ${ind.enterprises.toLocaleString("nb-NO")}` : ""}
       ${ind.revenue_mnok ? ` \u00b7 Omsetning: ${Math.round(ind.revenue_mnok / 1000)} mrd. kr` : ""}
       ${ind.small_pct ? ` \u00b7 Sm\u00e5bedrifter: ${ind.small_pct}%` : ""}

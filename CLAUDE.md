@@ -26,7 +26,7 @@ uv run python score.py                  # LLM: AI exposure → scores.json
 uv run python score_agents.py           # LLM: agent autonomy → agent_scores.json
 uv run python qa_agents.py              # LLM: QA pass over agent scores (optional)
 uv run python fetch_ssb_business.py     # SSB industry data → ssb_business_data.json (needs scores.json)
-uv run python score_industries.py       # LLM: industry disruption → industry_scores.json
+uv run python score_industries.py score # LLM: industry disruption (v2, 3 runs, median) → industry_scores.json
 uv run python build_site_data.py        # Merge → site/data.json + site/industries.json
 uv run python make_prompt.py            # prompt.md for LLM analysis
 uv run python build_pages.py            # site/yrke/<slug>/ pages, A–Z index, /kommune/, sitemap.xml, robots.txt
@@ -81,6 +81,10 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 ### Scoring v2 (`score_v2.py`)
 
 Replaces score.py + score_agents.py + qa_agents.py for new runs (those stay for reference; note that `llm.py` sends `temperature`, which Claude Opus 5.5 rejects). One structured call per occupation (JSON schema via `output_config.format`, Opus 5.5, adaptive thinking, `effort` flag, cached system prompt) returns tasks with time shares, exposure, agent autonomy, augment/automate shares, horizon, protective skills and confidence. Flow: `pilot` (calibration set, repeated runs, spread and anchor check) → `submit`/`collect` (Message Batches) → `qa` (review per main group, rescore flagged) → `export` (writes scores.json/agent_scores.json and a snapshot in `scoring/history/`). Needs `uv sync --group scoring` and ANTHROPIC_API_KEY. The 2026-12-v2 results (`scores_v2.json`, `method: blind-session`) were produced without the API: Claude sessions that saw only the system prompt, schema and occupation text (not `PILOT_SET`), validated against the same rules as `validate()`; the blind pilot is in `scoring/pilot_report.json` and the QA rescoring in `scoring/qa_v2.json`.
+
+### Industry scoring v2 (`score_industries.py`)
+
+Scores 16 NACE industries on disruption risk with a rubric whose anchors are narrow sub-industries (not the industries being scored), structured output (most/least exposed parts of the value chain, horizon, confidence) and three independent runs per industry (median kept, `runs`/`spread` stored). Inputs come from `site/industries.json`, whose `exposure_weighted` `build_site_data.py` now recomputes from the current occupation scores (SSB occupational mix × national exposure per STYRK main group). `prompts` writes the rubric and inputs to `scoring/industries/` for blind session scoring; `merge` combines run files. The 2026-12 results were made that way (`scoring/industries/runs/`); v1 is kept in `scoring/history/industries_2025-v1.json`.
 
 ### Occupation pages (`build_pages.py`)
 
