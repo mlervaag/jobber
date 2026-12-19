@@ -82,6 +82,8 @@ body {
   background: rgba(0,0,0,0.55);
   z-index: 9;
   backdrop-filter: blur(2px);
+  cursor: pointer; /* iOS only fires click on elements that look clickable */
+  touch-action: none;
 }
 #sidebarOverlay.open { display: block; }
 
@@ -1434,7 +1436,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
 </div>
 <div id="mobileSearchResults"></div>
 <div id="tooltipBackdrop"></div>
-<div id="sidebarOverlay" onclick="closeSidebar()"></div>
+<div id="sidebarOverlay"></div>
 
 <div id="sidebar">
   <div class="logo-wrap">
@@ -3544,6 +3546,17 @@ function closeSidebar() {
   document.getElementById("sidebar").classList.remove("open");
   document.getElementById("sidebarOverlay").classList.remove("open");
 }
+
+// A tap or swipe anywhere outside the open panel closes it. Handled on the
+// touch itself, since iOS Safari does not send click to a plain div.
+(function() {
+  const ov = document.getElementById("sidebarOverlay");
+  ov.addEventListener("touchend", (e) => { e.preventDefault(); closeSidebar(); }, { passive: false });
+  ov.addEventListener("click", closeSidebar);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.getElementById("sidebar").classList.contains("open")) closeSidebar();
+  });
+})();
 
 // ── Mobile search ──────────────────────────────────────────────────────
 
