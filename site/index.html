@@ -909,6 +909,93 @@ canvas#canvas {
   color: var(--fg2);
 }
 
+/* ── Start card ───────────────────────────────────────── */
+
+#startOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(4,4,8,0.72);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  z-index: 101;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+#startOverlay.visible { opacity: 1; pointer-events: auto; }
+#startCard {
+  position: relative;
+  width: min(600px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background: var(--bg2);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 20px;
+  padding: 40px 40px 32px;
+  box-shadow: 0 30px 90px rgba(0,0,0,0.6);
+}
+.start-eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.02em; color: var(--fg2); margin-bottom: 14px; }
+.start-eyebrow .ki { color: var(--danger); }
+#startCard h1 { font-size: 34px; line-height: 1.12; letter-spacing: -0.035em; font-weight: 700; margin-bottom: 12px; }
+.start-lead { font-size: 15px; line-height: 1.6; color: var(--fg2); margin-bottom: 24px; }
+.start-search { position: relative; }
+#startSearch {
+  width: 100%;
+  font: inherit;
+  font-size: 17px;
+  padding: 15px 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: var(--bg);
+  color: var(--fg);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+#startSearch:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(99,102,241,0.18); }
+#startResults { list-style: none; margin-top: 8px; }
+#startResults:empty { display: none; }
+#startResults a {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 11px 14px; border-radius: 10px; color: var(--fg); text-decoration: none; font-size: 15px;
+}
+#startResults a:hover, #startResults a:focus { background: rgba(255,255,255,0.05); outline: none; }
+#startResults b { font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.start-empty { font-size: 14px; color: var(--fg3); padding: 10px 4px; }
+.start-examples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; font-size: 13px; color: var(--fg3); }
+.start-examples a {
+  color: var(--fg); text-decoration: none; padding: 5px 11px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.1); transition: background 0.15s;
+}
+.start-examples a:hover { background: rgba(255,255,255,0.06); }
+.start-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
+.start-primary {
+  font: inherit; font-size: 14px; font-weight: 600; padding: 12px 18px; border-radius: 10px;
+  border: none; background: var(--accent); color: #fff; cursor: pointer; transition: background 0.15s;
+}
+.start-primary:hover { background: #5558e6; }
+.start-actions a { font-size: 14px; color: var(--accent2); text-decoration: none; }
+.start-actions a:hover { text-decoration: underline; }
+.start-note { margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.06); font-size: 12px; line-height: 1.6; color: var(--fg3); }
+.start-note a { color: var(--fg2); }
+@media (max-width: 600px) {
+  #startOverlay { padding: 12px; align-items: flex-start; }
+  #startCard { padding: 28px 22px 24px; border-radius: 16px; max-height: calc(100vh - 24px); }
+  #startCard h1 { font-size: 27px; }
+}
+
+.find-job-btn {
+  margin-top: 14px; width: 100%; font: inherit; font-size: 13px; font-weight: 600;
+  padding: 9px 12px; border-radius: 9px; border: none; background: var(--accent); color: #fff; cursor: pointer;
+  transition: background 0.15s;
+}
+.find-job-btn:hover { background: #5558e6; }
+.mode-hint { font-size: 11px; line-height: 1.5; color: var(--fg3); margin: -4px 0 14px; }
+.h3-hint { font-weight: 400; color: var(--fg3); text-transform: none; letter-spacing: 0; font-size: 10px; margin-left: 4px; }
+
 /* ── About modal ─────────────────────────────────────── */
 
 #aboutOverlay {
@@ -1336,7 +1423,8 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   <div class="logo-wrap">
     <button class="sidebar-close" onclick="closeSidebar()" aria-label="Lukk meny">&#x2715;</button>
     <div class="logo"><span class="ki">KI</span><span class="trusselen">Trusselen</span></div>
-    <div class="tagline">Hvordan kunstig intelligens påvirker det norske arbeidsmarkedet</div>
+    <div class="tagline">Hvor mye kan KI endre jobben din? 599 norske yrker vurdert fra 0 til 10.</div>
+    <button type="button" class="find-job-btn" onclick="showStart()">Finn ditt yrke</button>
   </div>
 
   <div class="view-toggle">
@@ -1350,6 +1438,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <button class="view-btn active" data-colormode="exposure" onclick="setColorMode('exposure')">KI-eksponering</button>
     <button class="view-btn" data-colormode="agent" onclick="setColorMode('agent')">Agentrisiko</button>
   </div>
+  <p class="mode-hint" id="modeHint">Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.</p>
   <div class="search-wrap">
     <span class="search-icon">&#x1F50D;</span>
     <input type="text" id="searchBox" placeholder="S&oslash;k etter yrke...">
@@ -1357,11 +1446,11 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   </div>
 
   <div class="stat-section" id="filterChipsSection">
-    <div class="filter-group-label">Hurtigfiltre</div>
+    <div class="filter-group-label">Snarveier</div>
     <div class="filter-chips" id="quickFilters">
-      <button class="filter-chip" data-filter="vulnerable" title="KI-eksponering &ge;6 og ingen krav om h&oslash;yere utdanning (grunnskole, VGS, fagbrev/fagskole eller ingen formelle krav)">S&aring;rbare yrker</button>
-      <button class="filter-chip" data-filter="transform" title="KI-eksponering &ge;7 og &aring;rsl&oslash;nn &ge;700 000 kr">Transformasjon</button>
-      <button class="filter-chip" data-filter="agent_replace" title="Agent-autonomi &ge;7 &mdash; yrker der en KI-agent kan gj&oslash;re jobben n&aelig;rmest alene">Kan erstattes av agent</button>
+      <button class="filter-chip" data-filter="vulnerable" title="KI-eksponering 6 eller h&oslash;yere, og ingen krav om h&oslash;yere utdanning. Her kan omstilling bli tyngst.">Utsatt uten h&oslash;yere utdanning</button>
+      <button class="filter-chip" data-filter="transform" title="KI-eksponering 7 eller h&oslash;yere og &aring;rsl&oslash;nn over 700 000 kr. Godt betalte jobber som trolig endres mye.">H&oslash;y l&oslash;nn, mye endring</button>
+      <button class="filter-chip" data-filter="agent_replace" title="Agentrisiko 7 eller h&oslash;yere: en KI-agent kan gj&oslash;re det meste av jobben uten et menneske.">KI-agent kan gj&oslash;re jobben</button>
     </div>
   </div>
 
@@ -1388,9 +1477,9 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       <div class="stat-big" id="statTotalJobs">&mdash;</div>
     </div>
     <div class="stat-section">
-      <h3>Gj.snitt eksponering</h3>
+      <h3>Snitt, KI-eksponering</h3>
       <div class="stat-big" id="statAvgExposure">&mdash;</div>
-      <div class="stat-label">sysselsettingsvektet</div>
+      <div class="stat-label">vektet etter antall sysselsatte</div>
     </div>
   </div>
 
@@ -1406,7 +1495,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   </div>
 
   <div class="stat-section">
-    <h3>Fordeling</h3>
+    <h3>Fordeling <span class="h3-hint">klikk for &aring; filtrere</span></h3>
     <div class="tier-bar" id="tierBar"></div>
     <div id="filterClear" onclick="clearFilter()">&#x2715;&ensp;Vis alle yrker</div>
   </div>
@@ -1422,16 +1511,18 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   </div>
 
   <div class="stat-section">
-    <h3>Sektorranking</h3>
+    <h3>Etter yrkesgruppe</h3>
     <div class="cat-ranking" id="categoryRanking"></div>
     <!-- Hidden container for filter compatibility -->
     <div id="categoryFilters" style="display:none"></div>
   </div>
 
-  <div class="stat-section">
+  <div style="display:none">
+  <div>
     <h3>Andel av l&oslash;nnssum eksponert</h3>
     <div class="stat-big" id="statWages">&mdash;</div>
     <div class="stat-label" id="statWagesLabel">i yrker med eksponering 6+</div>
+  </div>
   </div>
 
   <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:8px 0">
@@ -1490,12 +1581,15 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   </div><!-- /indView -->
 
   <div class="sidebar-footer">
-    <button type="button" class="about-link" onclick="showAbout()">&#9432; Om analysen</button>
+    <button type="button" class="about-link" onclick="showAbout()">&#9432; Slik leser du kartet</button>
+    <a href="about.html">&#128202; Hele analysen og metoden</a>
     <div class="credits">
       Data fra <a href="https://utdanning.no">utdanning.no</a> og <a href="https://www.ssb.no">SSB</a><br>
       KI-scoring via <a href="https://openai.com">OpenAI</a> / <a href="https://anthropic.com">Anthropic</a><br>
       Bedriftsdata: SSB StatBank (tabell 09789, 12817, 07091)
     </div>
+    <a href="/yrke/">&#9776; Alle yrker A–Å</a>
+    <a href="/kommune/">&#9873; Fylker og kommuner</a>
     <a href="https://github.com/mlervaag/jobber">&#9734; GitHub</a>
   </div>
 </div>
@@ -1526,11 +1620,38 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   <div class="tt-link"></div>
 </div>
 
+<div id="startOverlay" onclick="if(event.target===this)hideStart()" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+  <div id="startCard">
+    <button class="about-close" onclick="hideStart()" aria-label="Lukk">&#x2715;</button>
+    <div class="start-eyebrow"><span class="ki">KI</span>-trusselen</div>
+    <h1 id="startTitle">Hvor utsatt er jobben din for KI?</h1>
+    <p class="start-lead">Vi har vurdert <span id="startCount">599</span> norske yrker fra 0 (trygg) til 10 (sv&aelig;rt eksponert), og koblet dem til l&oslash;nn og sysselsetting fra SSB.</p>
+    <div class="start-search">
+      <input type="search" id="startSearch" placeholder="Skriv yrket ditt, for eksempel sykepleier" autocomplete="off" aria-label="S&oslash;k etter yrke" aria-controls="startResults">
+      <ul id="startResults" role="listbox"></ul>
+    </div>
+    <div class="start-examples" id="startExamples">
+      <span>Pr&oslash;v:</span>
+      <a href="/yrke/sykepleier/">Sykepleier</a>
+      <a href="/yrke/laerer/">L&aelig;rer</a>
+      <a href="/yrke/regnskapsfoerer/">Regnskapsf&oslash;rer</a>
+      <a href="/yrke/elektriker/">Elektriker</a>
+      <a href="/yrke/journalist/">Journalist</a>
+    </div>
+    <div class="start-actions">
+      <button type="button" class="start-primary" onclick="hideStart()">Utforsk kartet over alle yrker</button>
+      <a href="/yrke/">Alle yrker A&ndash;&Aring;</a>
+      <a href="/kommune/">Der du bor</a>
+    </div>
+    <p class="start-note">Scorene er anslag laget av en KI-modell ut fra yrkesbeskrivelsen p&aring; utdanning.no. De sier noe om hvor mye arbeidet kan endres, ikke om jobben forsvinner. <a href="about.html">Les om metoden</a>.</p>
+  </div>
+</div>
+
 <div id="aboutOverlay" onclick="if(event.target===this)hideAbout()">
   <div id="aboutModal">
     <button class="about-close" onclick="hideAbout()" aria-label="Lukk">&#x2715;</button>
-    <div class="about-title">Hva viser denne siden?</div>
-    <div class="about-subtitle">En datadrevet analyse av hvor eksponert norske yrker er for kunstig intelligens &mdash; og hva det kan bety.</div>
+    <div class="about-title">Slik leser du kartet</div>
+    <div class="about-subtitle">Hvert felt er et yrke. St&oslash;rrelsen viser hvor mange som jobber i det, fargen hvor mye KI kan endre arbeidet. Klikk p&aring; et felt for &aring; se begrunnelsen.</div>
     <div class="about-body">
       <h3>Det store bildet</h3>
       <p>
@@ -1553,7 +1674,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
 
       <h3>Eksponering er ikke det samme som erstatning</h3>
       <p>
-        Portalen skiller mellom to dimensjoner: <em>KI-eksponering</em> (hvor mye KI kan endre jobben)
+        Vi m&aring;ler to ting: <em>KI-eksponering</em> (hvor mye KI kan endre jobben)
         og <em>agentrisiko</em> (om en KI-agent kan gj&oslash;re jobben helt alene).
         En advokat har h&oslash;y eksponering (8/10) men lav agentrisiko (4/10) &mdash;
         KI hjelper mye, men klienttillit og rettssalen krever mennesker.
@@ -1573,7 +1694,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
 
       <h3>Bedriftsperspektivet</h3>
       <p>
-        Portalen kobler ogs&aring; yrkesdata mot n&aelig;ringsdata fra SSB StatBank.
+        Nettstedet kobler ogs&aring; yrkesdata mot n&aelig;ringsdata fra SSB StatBank.
         Ved &aring; se p&aring; hvordan yrker fordeler seg p&aring; bransjer (SSB tabell 09789) beregner vi
         en vektet KI-eksponering per n&aelig;ring. Antall foretak, omsetning og bedriftsst&oslash;rrelse
         er hentet fra SSB tabell 12817 og 07091. Dette gir innsikt i hvor mange <em>bedrifter</em>
@@ -1601,7 +1722,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     </div>
     <div class="about-cta">
       <a href="about.html" class="about-more">Les hele analysen</a>
-      <button onclick="hideAbout()">Utforsk dataen</button>
+      <button onclick="hideAbout()">Utforsk kartet</button>
     </div>
   </div>
 </div>
@@ -2098,6 +2219,13 @@ function showTooltip(d, mx, my) {
 
   const linkEl = tt.querySelector(".tt-link");
   linkEl.textContent = "";
+  if (!d._isIndustry && d.slug) {
+    const page = document.createElement("a");
+    page.href = "/yrke/" + encodeURIComponent(d.slug) + "/";
+    page.textContent = "Hva betyr KI for dette yrket? \u2192";
+    linkEl.appendChild(page);
+    linkEl.appendChild(document.createTextNode("\u2003"));
+  }
   if (d.url) {
     const a = document.createElement("a");
     a.href = d.url;
@@ -2419,6 +2547,12 @@ function agentColorCSS(score, alpha) {
 
 function setColorMode(mode) {
   colorMode = mode;
+  const hint = document.getElementById("modeHint");
+  if (hint) {
+    hint.textContent = mode === "agent"
+      ? "Fargen viser om en KI-agent kan gjøre hele jobben alene, ikke bare hjelpe til. Større felt betyr flere sysselsatte."
+      : "Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.";
+  }
   document.querySelectorAll("#colorModeToggle .view-btn").forEach(b => {
     b.classList.toggle("active", b.dataset.colormode === mode);
   });
@@ -3174,6 +3308,73 @@ function resize() {
   }
 }
 
+// ── Start card: "Hvor utsatt er jobben din?" ─────────────────────────
+
+function foldText(s) {
+  return s.toLowerCase().replace(/æ/g, "ae").replace(/ø/g, "o").replace(/å/g, "a")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function showStart() {
+  closeSidebar();
+  document.getElementById("startOverlay").classList.add("visible");
+  setTimeout(() => document.getElementById("startSearch").focus(), 50);
+}
+
+function hideStart() {
+  document.getElementById("startOverlay").classList.remove("visible");
+  try { localStorage.setItem("kitrusselen-start-seen", "1"); } catch(e) {}
+}
+
+function renderStartResults() {
+  const q = foldText(document.getElementById("startSearch").value.trim());
+  const list = document.getElementById("startResults");
+  document.getElementById("startExamples").style.display = q ? "none" : "";
+  list.textContent = "";
+  if (!q) return;
+  const hits = data
+    .map(d => {
+      const t = foldText(d.title);
+      const rank = t.startsWith(q) ? 0 : t.split(/[\s\-\/(]+/).some(w => w.startsWith(q)) ? 1 : t.includes(q) ? 2 : -1;
+      return { d, rank };
+    })
+    .filter(x => x.rank >= 0)
+    .sort((a, b) => a.rank - b.rank || (b.d.jobs || 0) - (a.d.jobs || 0))
+    .slice(0, 7);
+  if (!hits.length) {
+    const li = document.createElement("li");
+    li.className = "start-empty";
+    li.textContent = "Fant ikke yrket. Prøv et annet ord, eller se listen over alle yrker.";
+    list.appendChild(li);
+    return;
+  }
+  for (const { d } of hits) {
+    const li = document.createElement("li");
+    li.setAttribute("role", "option");
+    const a = document.createElement("a");
+    a.href = "/yrke/" + encodeURIComponent(d.slug) + "/";
+    const t = document.createElement("span");
+    t.textContent = d.title;
+    const sc = document.createElement("b");
+    sc.textContent = d.exposure + "/10";
+    sc.style.color = exposureColorCSS(d.exposure);
+    sc.style.background = exposureColorCSS(d.exposure, 0.12);
+    a.append(t, sc);
+    li.appendChild(a);
+    list.appendChild(li);
+  }
+}
+
+document.getElementById("startSearch").addEventListener("input", renderStartResults);
+document.getElementById("startSearch").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    const first = document.querySelector("#startResults a");
+    if (first) window.location.href = first.href;
+  } else if (e.key === "Escape") {
+    hideStart();
+  }
+});
+
 // ── About modal ────────────────────────────────────────────────────────
 
 function showAbout() {
@@ -3226,6 +3427,7 @@ function populateAboutModal() {
 
   const el = id => document.getElementById(id);
   el("aboutNumOcc").textContent = fmt(totalOcc);
+  el("startCount").textContent = fmt(totalOcc);
   el("aboutNumJobs").textContent = totalJobs >= 1e6 ? fmtM(totalJobs) : fmt(totalJobs);
   el("aboutWeightedAvg").textContent = fmtD(weightedAvg);
   el("aboutUnweightedAvg").textContent = fmtD(unweightedAvg);
@@ -3586,10 +3788,10 @@ Promise.all([
       selectOccupation(sharedSlug);
       return;
     }
-    // Show about modal on first visit
+    // First visit: ask for the visitor's own occupation before showing the map
     try {
-      if (!localStorage.getItem("kitrusselen-about-seen")) showAbout();
-    } catch(e) { showAbout(); }
+      if (!localStorage.getItem("kitrusselen-start-seen")) showStart();
+    } catch(e) { showStart(); }
   }, 300);
 }).catch(err => {
   console.error(err);

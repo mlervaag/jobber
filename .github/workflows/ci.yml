@@ -21,7 +21,7 @@ jobs:
 
       - name: Check inline JavaScript syntax
         run: |
-          for page in site/index.html site/about.html; do
+          for page in site/index.html site/about.html site/yrke/index.html site/yrke/regnskapsfoerer/index.html site/kommune/index.html; do
             uv run python - "$page" > /tmp/page.js <<'EOF'
           import re, sys
           html = open(sys.argv[1], encoding="utf-8").read()
@@ -36,7 +36,9 @@ jobs:
           uv run python build_data.py
           uv run python build_site_data.py
           uv run python make_prompt.py
-          git diff --exit-code -- yrker.csv site/data.json site/industries.json prompt.md \
+          uv run python build_pages.py
+          git add -N site/yrke site/kommune site/regions.json
+          git diff --exit-code -- yrker.csv site/data.json site/industries.json prompt.md site/regions.json site/yrke site/kommune site/sitemap.xml site/robots.txt \
             || { echo "::error::Committed data is stale — run the build scripts and commit the result"; exit 1; }
 
       - name: Validate site data
