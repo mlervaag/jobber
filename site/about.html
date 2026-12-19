@@ -144,12 +144,13 @@ a:hover { text-decoration: underline; }
 <body>
 <div class="page">
 
-<a href="index.html" class="back-link">&larr; Tilbake til visualiseringen</a>
+<a href="/" class="back-link">&larr; Tilbake til kartet</a>
 
-<h1>Om analysen</h1>
+<h1>Hva tallene viser</h1>
 <p class="subtitle">
-  En datadrevet analyse av hvor eksponert norske yrker er for kunstig intelligens,
-  hva tallene faktisk viser, og hva de kan bety for norsk arbeidsliv.
+  Hvor mye av arbeidet i norske yrker kan endres av kunstig intelligens, hvem som
+  jobber i de mest utsatte yrkene, og hva det kan bety for arbeidslivet. Leter du etter
+  ett bestemt yrke, finner du det i <a href="/yrke/">oversikten over alle yrker</a>.
 </p>
 
 <h2>Datagrunnlaget</h2>
@@ -204,10 +205,10 @@ a:hover { text-decoration: underline; }
   koordinering og skjermarbeid, desto h&oslash;yere eksponering.
 </p>
 <p>
-  Noen av de st&oslash;rste h&oslash;yt eksponerte yrkene er service- og
+  Blant de st&oslash;rste yrkene med h&oslash;y eksponering er <span id="aBigHigh">service- og
   administrasjonsmedarbeidere, &oslash;konomikonsulenter, revisorer, advokater
-  og systemutviklere. I den andre enden finner vi renholdsoperat&oslash;rer,
-  barnehageassistenter, elektrikere og hjelpepleiere.
+  og systemutviklere</span>. I den andre enden finner vi <span id="aBigLow">renholdsoperat&oslash;rer,
+  barnehageassistenter, elektrikere og hjelpepleiere</span>.
 </p>
 
 <h2>Utdanningsparadokset</h2>
@@ -215,6 +216,7 @@ a:hover { text-decoration: underline; }
   Utdanningsm&oslash;nsteret bryter med den vanlige automatiseringsnarrativen:
   yrker som krever master, doktorgrad og bachelor ligger <em>klart h&oslash;yere</em>
   i eksponering enn fagbrev og videreg&aring;ende.
+  <span id="aEduLine"></span>
 </p>
 <p>
   KI treffer ofte hardest der arbeidet er kognitivt, spr&aring;klig, analytisk og
@@ -225,21 +227,42 @@ a:hover { text-decoration: underline; }
 
 <h2>Eksponering vs. agentrisiko</h2>
 <p>
-  Portalen skiller mellom to dimensjoner. <strong>KI-eksponering</strong> m&aring;ler
+  Vi skiller mellom to dimensjoner. <strong>KI-eksponering</strong> m&aring;ler
   hvor mye av arbeidet som kan ber&oslash;res av KI. <strong>Agentrisiko</strong> m&aring;ler
   om en KI-agent kan gj&oslash;re jobben <em>helt alene</em>, uten menneskelig involvering.
 </p>
 <p>
-  Denne forskjellen er avgj&oslash;rende. En advokat har h&oslash;y eksponering (8/10) fordi
-  KI kan hjelpe med juridisk research, dokumentutkast og analyse. Men agentrisikoen
-  er lav (4/10) fordi klienttillit, rettssalen og juridisk ansvar krever et menneske.
-  En regnskapsf&oslash;rer har ogs&aring; h&oslash;y eksponering (8/10), men agentrisikoen er sv&aelig;rt
-  h&oslash;y (9/10) &mdash; arbeidet er strukturert, regelstyrt og digitalt nok til at en
-  agent kan utf&oslash;re det meste fra ende til annen.
+  Forskjellen er viktig. En <a href="/yrke/advokat/">advokat</a> har
+  KI-eksponering <span id="aAdvExp">8</span>/10 fordi KI kan hjelpe med juridisk research,
+  dokumentutkast og analyse, men agentrisiko <span id="aAdvAg">4</span>/10 fordi klienttillit,
+  rettssalen og juridisk ansvar krever et menneske. En
+  <a href="/yrke/regnskapsfoerer/">regnskapsf&oslash;rer</a> har eksponering
+  <span id="aRegExp">8</span>/10 og agentrisiko <span id="aRegAg">9</span>/10: arbeidet er
+  strukturert, regelstyrt og digitalt nok til at en agent kan gj&oslash;re mye av det fra start til slutt.
 </p>
 <p>
   Bruk bryteren &laquo;KI-eksponering / Agentrisiko&raquo; &oslash;verst i sidepanelet for &aring; bytte
   mellom de to dimensjonene og se hvordan bildet endrer seg.
+</p>
+
+<h2>Hvem jobber i de utsatte yrkene?</h2>
+<p id="aPeople">
+  Tall fra SSB om kj&oslash;nn, alder og utvikling lastes inn.
+</p>
+<p>
+  Alder betyr noe for hvordan endringen kan merkes. I yrker der mange n&aelig;rmer seg
+  pensjonsalder, kan virksomheter tilpasse seg ved &aring; ansette f&aelig;rre nye heller
+  enn ved &aring; si opp folk. Da merkes endringen f&oslash;rst av dem som skal inn i yrket.
+</p>
+
+<h2>Hvor i landet?</h2>
+<p id="aRegions">
+  Fordi yrkesmiksen er ulik, er jobbene i noen deler av landet mer utsatt enn i andre.
+</p>
+<p>
+  Tallet for et fylke eller en kommune bygger bare p&aring; hvilke yrkesgrupper folk som bor
+  der jobber i, ikke p&aring; egne lokale vurderinger. Se alle fylker og kommuner p&aring;
+  <a href="/kommune/">siden om hvor du bor</a>.
 </p>
 
 <hr class="divider">
@@ -278,7 +301,7 @@ a:hover { text-decoration: underline; }
   <h3>Metode og forbehold</h3>
   <p>
     Hvert yrke er scoret p&aring; en skala fra 0 (minimal eksponering) til 10 (maksimal)
-    av en KI-modell (OpenAI GPT), basert p&aring; yrkesbeskrivelser fra
+    av en <span id="aModel">KI-modell (OpenAI GPT)</span>, basert p&aring; yrkesbeskrivelser fra
     <a href="https://utdanning.no">utdanning.no</a>.
     Scoringen vurderer hvor stor andel av arbeidet som kan ber&oslash;res av
     spr&aring;kmodeller og KI-verkt&oslash;y. I tillegg er hvert yrke scoret p&aring;
@@ -290,7 +313,8 @@ a:hover { text-decoration: underline; }
   </p>
   <p>
     L&oslash;nns- og sysselsettingsdata er hentet fra
-    <a href="https://www.ssb.no">SSB</a> (tabell 11418 og 12542),
+    <a href="https://www.ssb.no">SSB</a> (tabell 11418 og 12542). Kj&oslash;nn og tiårsutvikling
+    kommer fra tabell 12542, alder fra 11658 og fylker og kommuner fra 11619. Data er
     koblet via STYRK-08 yrkeskoder. N&aring;r flere yrker deler samme STYRK-kode, fordeles
     sysselsettingen likt mellom dem, s&aring; tallene for enkeltyrker er omtrentlige.
     Bransjedata kommer fra SSB tabell 09789, 12817 og 07091.
@@ -308,7 +332,7 @@ a:hover { text-decoration: underline; }
 
 <div class="footer">
   Data fra <a href="https://utdanning.no">utdanning.no</a> og <a href="https://www.ssb.no">SSB</a>.
-  Scoring av <a href="https://openai.com">OpenAI</a>.
+  Scoring med spr&aring;kmodell, se metode over.
   Inspirert av <a href="https://github.com/karpathy/2025-ai-job-exposure">karpathy/2025-ai-job-exposure</a>.
   Kildekode p&aring; <a href="https://github.com/mlervaag/jobber">GitHub</a>.
 </div>
@@ -390,6 +414,64 @@ fetch("data.json")
 
     el("aWagePct6").textContent = fmtD(wagePctAbove(6)) + "\u00a0%";
     el("aWagePct8").textContent = fmtD(wagePctAbove(8)) + "\u00a0%";
+
+    // Biggest high/low occupations (follows the current scores)
+    const lcList = arr => {
+      const t = arr.map(d => d.title.toLowerCase());
+      return t.length > 1 ? t.slice(0, -1).join(", ") + " og " + t[t.length - 1] : t.join("");
+    };
+    const byJobs = withJobs.slice().sort((a, b) => b.jobs - a.jobs);
+    const bigHigh = byJobs.filter(d => d.exposure >= 7).slice(0, 5);
+    const bigLow = byJobs.filter(d => d.exposure != null && d.exposure <= 2).slice(0, 4);
+    if (bigHigh.length) el("aBigHigh").textContent = lcList(bigHigh);
+    if (bigLow.length) el("aBigLow").textContent = lcList(bigLow);
+
+    // Education averages
+    const eduAvg = levels => {
+      let s = 0, n = 0;
+      for (const d of withJobs) if (levels.includes(d.education) && d.exposure != null) { s += d.exposure * d.jobs; n += d.jobs; }
+      return n ? s / n : null;
+    };
+    const hi = eduAvg(["Master", "Doktorgrad", "Bachelor"]);
+    const lo = eduAvg(["Fagbrev/fagskole", "Videregående"]);
+    if (hi != null && lo != null) {
+      el("aEduLine").textContent = "Vektet etter antall sysselsatte er snittet " + fmtD(hi) +
+        " for yrker med høyere utdanning og " + fmtD(lo) + " for fagbrev, fagskole og videregående.";
+    }
+
+    // Example occupations
+    const bySlug = Object.fromEntries(data.map(d => [d.slug, d]));
+    const setScore = (id, slug, key) => { const d = bySlug[slug]; if (d && d[key] != null) el(id).textContent = d[key]; };
+    setScore("aAdvExp", "advokat", "exposure"); setScore("aAdvAg", "advokat", "agent_autonomy");
+    setScore("aRegExp", "regnskapsfoerer", "exposure"); setScore("aRegAg", "regnskapsfoerer", "agent_autonomy");
+
+    // Who works in exposed occupations
+    const wavg = (rows, key) => {
+      let s = 0, n = 0;
+      for (const d of rows) if (d[key] != null) { s += d[key] * d.jobs; n += d.jobs; }
+      return n ? s / n : null;
+    };
+    const exposed = withJobs.filter(d => d.exposure >= 6);
+    const rest = withJobs.filter(d => d.exposure != null && d.exposure < 6);
+    const pct = v => Math.round(v * 100) + "\u00a0%";
+    const wE = wavg(exposed, "women_share"), wR = wavg(rest, "women_share");
+    const aE = wavg(exposed, "age_55_share"), aR = wavg(rest, "age_55_share");
+    if (wE != null && wR != null && aE != null && aR != null) {
+      el("aPeople").textContent = "I yrkene med eksponering 6 eller høyere er " + pct(wE) +
+        " kvinner, mot " + pct(wR) + " i resten av arbeidslivet. Andelen som er 55 år eller eldre er " +
+        pct(aE) + " i de utsatte yrkene og " + pct(aR) + " ellers. Tallene er vektet etter antall sysselsatte og bygger på SSBs registerdata per yrkeskode.";
+    }
+
+    fetch("regions.json").then(r => r.ok ? r.json() : null).then(reg => {
+      if (!reg) return;
+      const list = Array.isArray(reg) ? reg : (reg.regions || []);
+      const counties = list.filter(r => r.level === "fylke").sort((a, b) => b.exposure - a.exposure);
+      if (counties.length < 2) return;
+      const top = counties[0], bot = counties[counties.length - 1];
+      el("aRegions").textContent = "Fordi yrkesmiksen er ulik, er jobbene i noen deler av landet mer utsatt enn i andre. " +
+        top.name + " ligger høyest med " + fmtD(top.exposure) + " av 10, og " + bot.name + " lavest med " +
+        fmtD(bot.exposure) + ". Forskjellen kommer først og fremst av hvor mange som jobber med kontor- og kunnskapsarbeid.";
+    }).catch(() => {});
   })
   .catch(err => console.error("Kunne ikke laste data.json", err));
 </script>
