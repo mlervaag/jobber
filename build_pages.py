@@ -252,7 +252,54 @@ strong { color:var(--fg); font-weight:600; }
 .rlist .v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
 .rlist .sub { grid-column:2 / -1; font-size:12px; color:var(--fg3); }
 #filter { width:100%; font:inherit; font-size:15px; padding:11px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.1); background:var(--bg2); color:var(--fg); margin-bottom:8px; }
+.tasks { list-style:none; border-top:1px solid var(--line); }
+.tasks li { display:grid; grid-template-columns:1fr auto; gap:6px 14px; padding:12px 2px; border-bottom:1px solid var(--line); }
+.tasks .tn { font-size:14px; color:var(--fg); }
+.tasks .tm { grid-column:1; display:flex; align-items:center; gap:10px; font-size:12px; color:var(--fg3); }
+.tasks .tb { flex:0 0 90px; height:6px; border-radius:3px; background:rgba(255,255,255,0.06); overflow:hidden; }
+.tasks .tb i { display:block; height:100%; background:var(--fg3); border-radius:3px; }
+.tasks .s { grid-row:1 / span 2; grid-column:2; align-self:center; }
+.mode { font-size:11px; font-weight:600; padding:1px 7px; border-radius:999px; border:1px solid currentColor; opacity:.9; }
+.mode-forsterke { color:#a5b4fc; }
+.mode-automatisere { color:#fb923c; }
+.mode-lite_paavirket { color:#4ade80; }
+.split { display:flex; height:10px; border-radius:5px; overflow:hidden; margin:14px 0 8px; background:rgba(255,255,255,0.06); }
+.split i { display:block; height:100%; }
+.legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:12px; color:var(--fg2); }
+.legend span::before { content:""; display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:6px; background:var(--c); vertical-align:-1px; }
+.skills { list-style:none; display:grid; gap:8px; }
+.skills li { font-size:14px; color:var(--fg); padding:12px 14px 12px 40px; border:1px solid var(--line); border-radius:10px; position:relative; }
+.skills li::before { content:"✓"; position:absolute; left:15px; top:11px; color:#4ade80; font-weight:700; }
+.ext { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.ext .card { margin:0; }
+.ext b { display:block; font-size:16px; font-weight:600; margin:2px 0 4px; }
+.ext .src { font-size:11px; letter-spacing:.04em; text-transform:uppercase; color:var(--fg3); font-weight:600; }
+.ext p { font-size:12.5px; line-height:1.5; }
+.change { font-size:13px; color:var(--fg2); margin-top:10px; }
+.facts { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.facts span { font-size:12px; color:var(--fg2); padding:4px 10px; border-radius:999px; border:1px solid var(--line); background:var(--bg2); }
+details.embed { margin-top:18px; font-size:13px; color:var(--fg2); }
+details.embed summary { cursor:pointer; color:var(--fg2); }
+details.embed textarea { width:100%; margin-top:10px; font:12px/1.5 ui-monospace,Menlo,monospace; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.1); background:var(--bg2); color:var(--fg); resize:vertical; }
+.cmp { width:100%; border-collapse:collapse; font-size:14px; }
+.cmp th, .cmp td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+.cmp th { color:var(--fg3); font-weight:500; font-size:12px; width:28%; }
+.cmp td { color:var(--fg); width:36%; }
+.cmp ul { list-style:none; } .cmp li { font-size:13px; color:var(--fg2); }
+.pick { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:18px; }
+.pick input { width:100%; font:inherit; font-size:15px; padding:11px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.1); background:var(--bg2); color:var(--fg); }
+.toplist { list-style:none; counter-reset:n; border-top:1px solid var(--line); }
+.toplist li { counter-increment:n; display:grid; grid-template-columns:28px 1fr auto; gap:2px 12px; padding:9px 2px; border-bottom:1px solid var(--line); font-size:14px; }
+.toplist li::before { content:counter(n); color:var(--fg3); font-size:12px; font-variant-numeric:tabular-nums; padding-top:2px; }
+.toplist .m { grid-column:2; font-size:12px; color:var(--fg3); }
+.toplist .s { grid-row:1 / span 2; grid-column:3; align-self:center; }
+.kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin:18px 0; }
+.kpis div { background:var(--bg); padding:16px; }
+.kpis b { display:block; font-size:24px; font-weight:700; letter-spacing:-0.02em; font-variant-numeric:tabular-nums; }
+.kpis span { font-size:12px; color:var(--fg3); }
 @media (max-width:600px) {
+  .ext, .kpis { grid-template-columns:1fr; }
+  .pick { grid-template-columns:1fr; }
   h1 { font-size:25px; }
   .hero { grid-template-columns:1fr; gap:14px; }
   .big { font-size:52px; }
@@ -322,20 +369,21 @@ def head(title, description, url, og_type="article", image="/og.png"):
 
 
 FOOT = f"""<footer class="foot">
-<p>Scorene er anslag laget av en KI-modell ut fra yrkesbeskrivelsen på utdanning.no. De sier noe om hvor mye
+<p>Scorene er anslag laget av en KI-modell (Claude Opus 5.5) ut fra yrkesbeskrivelsen på utdanning.no. De sier noe om hvor mye
 KI kan endre arbeidsoppgavene, ikke om jobben forsvinner. Lønn og sysselsetting er fra SSB.
 <a href="/about.html">Les om metoden</a>.</p>
 <p><a href="/">KI-trusselen</a> · <a href="/yrke/">Alle yrker</a> · <a href="/kommune/">Fylker og kommuner</a> ·
+<a href="/sammenlign/">Sammenlign yrker</a> · <a href="/presse/">Presse og data</a> ·
 <a href="https://github.com/mlervaag/jobber">Kildekode</a></p>
 </footer>
 <script defer src="/_vercel/insights/script.js"></script>
 """
 
 
-def score_pill(score, rgb_fn=exposure_rgb, prefix=""):
+def score_pill(score, rgb_fn=exposure_rgb, prefix="", label=None):
     rgb = rgb_fn(score)
     return (f'<span class="pill" style="color:{css_rgb(rgb)};background:rgba({rgb[0]},{rgb[1]},{rgb[2]},0.12)">'
-            f"{prefix}{score}/10</span>")
+            f"{prefix}{score if label is None else label}/10</span>")
 
 
 def neighbour_list(items, me):
@@ -384,6 +432,142 @@ def people_section(d, noun):
             f'<p class="note">Kilde: SSB, registerbasert sysselsetting. Gjelder yrkeskoden yrket er koblet til.</p>')
 
 
+MODE_LABELS = {
+    "forsterke": "KI hjelper",
+    "automatisere": "KI kan overta",
+    "lite_paavirket": "Lite påvirket",
+}
+MODE_COLORS = {"forsterke": "#818cf8", "automatisere": "#fb923c", "lite_paavirket": "#22c55e"}
+HORIZON_TEXT = {
+    "0-2 år": "allerede i løpet av de neste par årene",
+    "2-5 år": "om to til fem år",
+    "5-10 år": "om fem til ti år",
+    "over 10 år": "først om mer enn ti år",
+}
+ILO_LABELS = ["Ikke eksponert", "Minimal", "Lav (nivå 1 av 4)", "Middels (nivå 2 av 4)",
+              "Høy (nivå 3 av 4)", "Svært høy (nivå 4 av 4)"]
+
+
+def robot_label(x):
+    if x < 0.1:
+        return "Svært lav"
+    if x < 0.5:
+        return "Lav"
+    if x < 1.0:
+        return "Middels"
+    return "Høy"
+
+
+def tasks_section(v2, noun):
+    """What in the job is affected: tasks with time share, exposure and mode."""
+    if not v2 or not v2.get("tasks"):
+        return ""
+    tasks = sorted(v2["tasks"], key=lambda t: -t["time_share"])
+    total = sum(t["time_share"] for t in tasks) or 1
+    shares = {m: sum(t["time_share"] for t in tasks if t["mode"] == m) * 100 / total for m in MODE_LABELS}
+    bar = "".join(f'<i style="width:{shares[m]:.1f}%;background:{MODE_COLORS[m]}" title="{MODE_LABELS[m]}"></i>'
+                  for m in ("automatisere", "forsterke", "lite_paavirket") if shares[m])
+    legend = "".join(f'<span style="--c:{MODE_COLORS[m]}">{MODE_LABELS[m]}: {round(shares[m])}{NBSP}% av tiden</span>'
+                     for m in ("automatisere", "forsterke", "lite_paavirket") if round(shares[m]))
+    rows = "".join(
+        f'<li><span class="tn">{esc(t["task"])}</span>'
+        f'<span class="tm"><span class="tb"><i style="width:{min(100, t["time_share"] * 2.5):.0f}%"></i></span>'
+        f'{t["time_share"]}{NBSP}% av tiden · <span class="mode mode-{t["mode"]}">{MODE_LABELS[t["mode"]]}</span></span>'
+        f'<span class="s">{score_pill(t["exposure"])}</span></li>'
+        for t in tasks)
+    when = HORIZON_TEXT.get(v2.get("horizon"), "")
+    when_html = f" Endringen blir trolig stor på norske arbeidsplasser <strong>{when}</strong>." if when else ""
+    return (f'<h2>Hva i jobben blir påvirket?</h2>'
+            f'<p>Slik fordeler arbeidstiden til en {esc(noun)} seg, og hva KI kan gjøre med hver del.{when_html}</p>'
+            f'<div class="split" role="img" aria-label="Fordeling av arbeidstiden">{bar}</div>'
+            f'<div class="legend">{legend}</div>'
+            f'<ul class="tasks" style="margin-top:16px">{rows}</ul>'
+            f'<p class="note">«KI hjelper» betyr at en person fortsatt gjør jobben, men raskere. «KI kan overta» betyr '
+            f'at oppgaven kan gjøres uten et menneske. Tallet til høyre er eksponeringen for oppgaven alene.</p>')
+
+
+def skills_section(v2, noun):
+    skills = (v2 or {}).get("protective_skills") or []
+    if not skills:
+        return ""
+    lis = "".join(f"<li>{esc(sk)}</li>" for sk in skills)
+    return (f'<h2>Dette gjør deg vanskeligere å erstatte</h2>'
+            f'<p>Ferdigheter som gir en {esc(noun)} et forsprang når KI tar over mer av rutinearbeidet.</p>'
+            f'<ul class="skills">{lis}</ul>')
+
+
+def external_section(ext):
+    """Other public measures for the same occupation code (fetch_external.py)."""
+    if not ext:
+        return ""
+    cards = []
+    if "ilo_level" in ext:
+        cards.append(("ILO", ILO_LABELS[ext["ilo_level"]],
+                      "FNs arbeidsorganisasjon sin indeks for generativ KI, vurdert oppgave for oppgave for samme yrkeskode."))
+    if "observed" in ext:
+        cards.append(("Anthropic", f"{round(ext['observed'] * 100)}{NBSP}% i faktisk bruk",
+                      "Andel av arbeidsoppgavene i tilsvarende amerikanske yrker der folk allerede bruker Claude til dem."))
+    if "robot" in ext:
+        cards.append(("Roboter", robot_label(ext["robot"]),
+                      "Hvor mye av det fysiske arbeidet dagens roboter kan gjøre, ifølge Anthropic sin robotindeks."))
+    if not cards:
+        return ""
+    html_cards = "".join(f'<div class="card"><span class="src">{esc(a)}</span><b>{esc(b)}</b><p>{esc(c)}</p></div>'
+                         for a, b, c in cards)
+    return (f'<h2>Hva sier andre målinger?</h2>'
+            f'<p>Vår score er én vurdering. Her er tre offentlige målinger for samme type yrke, '
+            f'laget på andre måter. Når de peker samme vei, er bildet sikrere.</p>'
+            f'<div class="ext">{html_cards}</div>'
+            f'<p class="note">ILO: Gmyrek mfl. (2025), ILO Working Paper 140. Anthropic Economic Index (2026). '
+            f'Amerikanske yrkeskoder er oversatt til norske, så tallene er grove. <a href="/about.html#kilder">Mer om kildene</a>.</p>')
+
+
+def change_note(d, prev):
+    """One line on how the score moved since the previous scoring run."""
+    if not prev or prev.get("exposure") is None:
+        return ""
+    old, new = prev["exposure"], d["exposure"]
+    when = prev.get("label", "forrige vurdering")
+    if old == new:
+        return f'<p class="change">Samme score som i {esc(when)}.</p>'
+    direction = "Opp" if new > old else "Ned"
+    return (f'<p class="change">{direction} fra {old}/10 i {esc(when)}. '
+            f'<a href="/about.html#endringer">Hvorfor er scorene endret?</a></p>')
+
+
+def embed_snippet(slug, title):
+    return (f'<iframe src="{SITE_URL}/yrke/{slug}/embed.html" title="KI-eksponering for {esc(title)}" '
+            f'width="100%" height="170" style="border:0;max-width:480px" loading="lazy"></iframe>')
+
+
+def embed_page(d):
+    """Small card for other sites to embed with an iframe."""
+    exp = d["exposure"]
+    rgb = exposure_rgb(exp)
+    band_name, _ = band(exp)
+    noun = lower_first(d["title"])
+    return f"""<!DOCTYPE html>
+<html lang="no"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(d["title"])} – KI-trusselen</title><meta name="robots" content="noindex">
+<link rel="canonical" href="{SITE_URL}/yrke/{esc(d["slug"])}/">
+<style>
+body {{ margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif; background:#0e0e16; color:#e2e4ea; }}
+a.c {{ display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:center; padding:18px 20px; color:inherit; text-decoration:none; border:1px solid rgba({rgb[0]},{rgb[1]},{rgb[2]},0.4); border-radius:14px; height:calc(100vh - 2px); box-sizing:border-box; }}
+.n {{ font-size:48px; font-weight:700; line-height:1; color:{css_rgb(rgb)}; letter-spacing:-0.03em; }}
+.n small {{ font-size:16px; color:#5a5c6a; }}
+.t {{ font-size:16px; font-weight:600; margin-bottom:2px; }}
+.b {{ font-size:13px; color:#8b8d9a; }}
+.f {{ font-size:11px; color:#5a5c6a; margin-top:8px; }}
+.f span {{ color:#818cf8; }}
+</style></head>
+<body><a class="c" href="{SITE_URL}/yrke/{esc(d["slug"])}/" target="_blank" rel="noopener">
+<div class="n">{exp}<small>/10</small></div>
+<div><div class="t">KI-eksponering for {esc(noun)}</div><div class="b">{band_name} eksponering · agentrisiko {d["agent_autonomy"]}/10</div>
+<div class="f">KI-trusselen · <span>Se hva som påvirkes →</span></div></div>
+</a></body></html>
+"""
+
+
 def occupation_page(d, info, ctx):
     slug, title = d["slug"], d["title"]
     url = f"{SITE_URL}/yrke/{slug}/"
@@ -394,7 +578,7 @@ def occupation_page(d, info, ctx):
 
     page_title = f"Hva betyr KI for jobben som {noun}? – KI-trusselen"
     description = (f"{title} har KI-eksponering {exp} av 10 ({band_name.lower()}). "
-                   f"Se hvorfor, hvor yrket står blant alle norske jobber, og hvilke nærliggende yrker som er tryggere.")
+                   f"Se hvilke oppgaver som påvirkes, hva som gjør deg vanskeligere å erstatte, og hvilke nærliggende yrker som er tryggere.")
 
     lower_share = ctx["lower_share"][slug]
     rank = (f"<strong>{round(lower_share * 100)}{NBSP}%</strong> av de sysselsatte i Norge jobber i yrker "
@@ -430,6 +614,18 @@ def occupation_page(d, info, ctx):
     similar_html = neighbour_list(ctx["similar"][slug], d)
 
     people = people_section(d, noun)
+    v2 = ctx["v2"].get(slug)
+    ext = ctx["external"].get(ctx["styrk"].get(slug, ""))
+    tasks = tasks_section(v2, noun)
+    skills = skills_section(v2, noun)
+    external = external_section(ext)
+    change = change_note(d, ctx["previous"].get(slug))
+
+    facts = []
+    if v2:
+        facts.append(f"Tidshorisont: {esc(v2['horizon'])}")
+        facts.append(f"Sikkerhet i vurderingen: {esc(v2['confidence'])}")
+    facts_html = f'<div class="facts">{"".join(f"<span>{x}</span>" for x in facts)}</div>' if facts else ""
 
     pay_label = fmt_pay(d["pay"]) if d["pay"] else "—"
     jobs_label = fmt_int(d["jobs"]) if d["jobs"] else "—"
@@ -449,6 +645,7 @@ def occupation_page(d, info, ctx):
 </section>
 <div class="scale" role="img" aria-label="KI-eksponering {exp} av 10"><i style="left:{exp * 10}%"></i></div>
 <div class="scale-labels"><span>0 Trygg</span><span>10 Svært eksponert</span></div>
+{change}
 
 <div class="stats">
   <div class="stat"><b>{pay_label}</b><span>Median årslønn</span></div>
@@ -456,9 +653,10 @@ def occupation_page(d, info, ctx):
   <div class="stat"><b>{esc(d["education"] or "—")}</b><span>Utdanning</span></div>
   <div class="stat"><b style="color:{css_rgb(agent_rgb(agent))}">{agent}/10</b><span>Agentrisiko</span></div>
 </div>
+{facts_html}
 <p class="rank">{rank}</p>
 
-{people}
+{tasks}
 
 <h2>Hvorfor {exp} av 10?</h2>
 <div class="card">
@@ -471,6 +669,12 @@ def occupation_page(d, info, ctx):
   {qa}
 </div>
 
+{skills}
+
+{external}
+
+{people}
+
 <h2>Tryggere yrker i nærheten</h2>
 {safer_html}
 
@@ -481,8 +685,13 @@ def occupation_page(d, info, ctx):
 
 <div class="actions">
   <a class="btn primary" href="/?yrke={esc(slug)}">Se yrket i kartet</a>
+  <a class="btn" href="/sammenlign/?a={esc(slug)}">Sammenlign med et annet yrke</a>
   <button class="btn" id="share" type="button">Del siden</button>
 </div>
+<details class="embed"><summary>Bygg inn på din egen side</summary>
+<p class="note">Lim inn koden der du vil vise kortet. Det oppdateres når scorene oppdateres.</p>
+<textarea rows="3" readonly onclick="this.select()">{esc(embed_snippet(slug, title))}</textarea>
+</details>
 
 {FOOT}
 </main>
@@ -579,6 +788,272 @@ innad i et yrke, og små kommuner kan svinge mer fra år til år.</p>
 """
 
 
+COMPARE_JS = """
+var params = new URLSearchParams(location.search);
+var data = [], details = {}, bySlug = {};
+var inA = document.getElementById('a'), inB = document.getElementById('b'), out = document.getElementById('out');
+function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''); }
+function find(q) {
+  q = norm(q.trim());
+  if (!q) return null;
+  var exact = data.find(function (d) { return norm(d.title) === q; });
+  if (exact) return exact;
+  return data.find(function (d) { return norm(d.title).indexOf(q) === 0; }) ||
+         data.find(function (d) { return norm(d.title).indexOf(q) !== -1; }) || null;
+}
+function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
+function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
+function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\\u00a0%'; }
+function color(v) {
+  var t = Math.max(0, Math.min(10, v)) / 10, s;
+  if (t < 0.4) { s = t / 0.4; return 'rgb(' + Math.round(34 + s * 170) + ',' + Math.round(197 - s * 40) + ',' + Math.round(94 - s * 50) + ')'; }
+  if (t < 0.7) { s = (t - 0.4) / 0.3; return 'rgb(' + Math.round(204 + s * 40) + ',' + Math.round(157 - s * 80) + ',' + Math.round(44 - s * 10) + ')'; }
+  s = (t - 0.7) / 0.3; return 'rgb(244,' + Math.round(77 - s * 14) + ',' + Math.round(34 + s * 60) + ')';
+}
+function score(v) { return v == null ? '—' : '<strong style="color:' + color(v) + '">' + v + '/10</strong>'; }
+function list(items) { return items && items.length ? '<ul>' + items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '—'; }
+function tasks(x) {
+  if (!x || !x.t) return '—';
+  return '<ul>' + x.t.slice(0, 4).map(function (t) { return '<li>' + esc(t[0]) + ' <span style="color:' + color(t[2]) + '">' + t[2] + '</span></li>'; }).join('') + '</ul>';
+}
+function render() {
+  var a = find(inA.value), b = find(inB.value);
+  if (!a || !b) { out.innerHTML = '<p class="empty">Skriv inn to yrker for å sammenligne dem.</p>'; return; }
+  var da = details[a.slug] || {}, db = details[b.slug] || {};
+  var rows = [
+    ['', '<a href="/yrke/' + a.slug + '/">' + esc(a.title) + '</a>', '<a href="/yrke/' + b.slug + '/">' + esc(b.title) + '</a>'],
+    ['KI-eksponering', score(a.exposure), score(b.exposure)],
+    ['Agentrisiko', score(a.agent_autonomy), score(b.agent_autonomy)],
+    ['Tid som kan overtas av KI', da.aut != null ? da.aut + '\\u00a0%' : '—', db.aut != null ? db.aut + '\\u00a0%' : '—'],
+    ['Tid der KI hjelper', da.aug != null ? da.aug + '\\u00a0%' : '—', db.aug != null ? db.aug + '\\u00a0%' : '—'],
+    ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
+    ['Median årslønn', a.pay ? num(a.pay) + '\\u00a0kr' : '—', b.pay ? num(b.pay) + '\\u00a0kr' : '—'],
+    ['Sysselsatte', num(a.jobs), num(b.jobs)],
+    ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
+    ['Kvinner', pct(a.women_share), pct(b.women_share)],
+    ['Vekst siste ti år', a.growth_10y == null ? '—' : (a.growth_10y > 0 ? '+' : '') + Math.round(a.growth_10y * 100) + '\\u00a0%', b.growth_10y == null ? '—' : (b.growth_10y > 0 ? '+' : '') + Math.round(b.growth_10y * 100) + '\\u00a0%'],
+    ['Største oppgaver', tasks(da), tasks(db)],
+    ['Gjør deg vanskeligere å erstatte', list(da.sk), list(db.sk)]
+  ];
+  out.innerHTML = '<table class="cmp">' + rows.map(function (r, i) {
+    var cell = i === 0 ? 'th' : 'td';
+    return '<tr><th>' + r[0] + '</th><' + cell + '>' + r[1] + '</' + cell + '><' + cell + '>' + r[2] + '</' + cell + '></tr>';
+  }).join('') + '</table>';
+  var url = '?a=' + a.slug + '&b=' + b.slug;
+  if (location.search !== url) history.replaceState(null, '', url);
+  document.title = a.title + ' eller ' + b.title + '? – KI-trusselen';
+}
+Promise.all([fetch('/data.json').then(function (r) { return r.json(); }),
+             fetch('/yrke/details.json').then(function (r) { return r.json(); })]).then(function (res) {
+  data = res[0]; details = res[1];
+  data.forEach(function (d) { bySlug[d.slug] = d; });
+  var dl = document.getElementById('titles');
+  dl.innerHTML = data.slice().sort(function (x, y) { return x.title.localeCompare(y.title, 'nb'); })
+    .map(function (d) { return '<option value="' + esc(d.title) + '">'; }).join('');
+  if (bySlug[params.get('a')]) inA.value = bySlug[params.get('a')].title;
+  if (bySlug[params.get('b')]) inB.value = bySlug[params.get('b')].title;
+  render();
+  (inA.value ? inB : inA).focus();
+});
+[inA, inB].forEach(function (el) { el.addEventListener('change', render); el.addEventListener('input', function () { if (find(el.value) && norm(find(el.value).title) === norm(el.value)) render(); }); });
+"""
+
+
+def compare_page():
+    url = f"{SITE_URL}/sammenlign/"
+    return head("Sammenlign yrker – KI-trusselen",
+                "Sett to yrker side om side: KI-eksponering, hvilke oppgaver som påvirkes, lønn og hva som gjør deg vanskeligere å erstatte.",
+                url, "website") + f"""<body>
+<main class="page">
+<nav class="crumbs"><a href="/">KI-trusselen</a> / Sammenlign yrker</nav>
+<h1>Sammenlign to yrker</h1>
+<p>Vurderer du å bytte jobb eller velge utdanning? Sett to yrker side om side og se hvor utsatt de er for KI, og hvorfor.</p>
+<div class="pick">
+  <input id="a" list="titles" placeholder="Første yrke, f.eks. regnskapsfører" aria-label="Første yrke" autocomplete="off">
+  <input id="b" list="titles" placeholder="Andre yrke, f.eks. revisor" aria-label="Andre yrke" autocomplete="off">
+</div>
+<datalist id="titles"></datalist>
+<div id="out"><p class="empty">Laster …</p></div>
+{FOOT}
+</main>
+<script>{COMPARE_JS}</script>
+</body>
+</html>
+"""
+
+
+def details_json(occupations, v2):
+    """Compact per-occupation details for the compare page."""
+    out = {}
+    for d in occupations:
+        r = v2.get(d["slug"])
+        if not r:
+            continue
+        total = sum(t["time_share"] for t in r["tasks"]) or 1
+        share = lambda mode: round(100 * sum(t["time_share"] for t in r["tasks"] if t["mode"] == mode) / total)
+        out[d["slug"]] = {
+            "h": r["horizon"], "aug": share("forsterke"), "aut": share("automatisere"),
+            "sk": r["protective_skills"],
+            "t": [[t["task"], t["time_share"], t["exposure"]] for t in sorted(r["tasks"], key=lambda t: -t["time_share"])],
+        }
+    return out
+
+
+def correlation(pairs):
+    if len(pairs) < 10:
+        return None
+    xs, ys = zip(*pairs)
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    sxy = sum((x - mx) * (y - my) for x, y in pairs)
+    sxx = sum((x - mx) ** 2 for x in xs)
+    syy = sum((y - my) ** 2 for y in ys)
+    return sxy / math.sqrt(sxx * syy) if sxx and syy else None
+
+
+def fmt_dec(x, n=1):
+    return f"{x:.{n}f}".replace(".", ",")
+
+
+def top_list(items, meta_fn, score_key="exposure"):
+    return '<ol class="toplist">' + "".join(
+        f'<li><a href="/yrke/{esc(o["slug"])}/">{esc(o["title"])}</a>'
+        f'<span class="m">{meta_fn(o)}</span><span class="s">{score_pill(o[score_key])}</span></li>'
+        for o in items) + "</ol>"
+
+
+def press_page(occupations, ctx, regions_doc, industries_doc):
+    """/presse/: key numbers, top lists, how the scores compare with other
+    measures, and where to get the data."""
+    url = f"{SITE_URL}/presse/"
+    scored = [o for o in occupations if o["exposure"] is not None]
+    total = sum(o["jobs"] or 0 for o in scored) or 1
+    weighted = sum(o["exposure"] * (o["jobs"] or 0) for o in scored) / total
+    high_jobs = sum(o["jobs"] or 0 for o in scored if o["exposure"] >= 6)
+    big = [o for o in scored if (o["jobs"] or 0) >= 2000]
+    jobs_meta = lambda o: f"{fmt_int(o['jobs'])} sysselsatte" if o["jobs"] else ""
+
+    most = sorted(big, key=lambda o: (-o["exposure"], -(o["jobs"] or 0)))[:15]
+    least = sorted(big, key=lambda o: (o["exposure"], -(o["jobs"] or 0)))[:10]
+    largest = sorted(scored, key=lambda o: -(o["jobs"] or 0))[:10]
+    agent = sorted(big, key=lambda o: (-(o["agent_autonomy"] or 0), -(o["jobs"] or 0)))[:10]
+
+    changes_html = ""
+    prev = ctx["previous"]
+    if prev:
+        label = next(iter(prev.values()))["label"]
+        moved = [(o, o["exposure"] - prev[o["slug"]]["exposure"]) for o in big
+                 if o["slug"] in prev and prev[o["slug"]].get("exposure") is not None]
+        down = sorted((m for m in moved if m[1] < 0), key=lambda m: (m[1], -(m[0]["jobs"] or 0)))[:8]
+        up = sorted((m for m in moved if m[1] > 0), key=lambda m: (-m[1], -(m[0]["jobs"] or 0)))[:8]
+        old_w = sum(prev[o["slug"]]["exposure"] * (o["jobs"] or 0) for o in scored if o["slug"] in prev) / total
+        changes_html = f"""<h2 id="endringer">Endringer siden {esc(label)}</h2>
+<p>Alle yrkene ble vurdert på nytt i desember 2026 med en ny og mer grundig metode der jobben deles opp i oppgaver
+først. Den nye vurderingen er mer forsiktig: snittet for alle sysselsatte gikk fra {fmt_dec(old_w)} til
+{fmt_dec(weighted)}. Det meste av endringen kommer av metoden, ikke av at KI har blitt svakere.</p>
+<div class="pick"><div><h3 class="eyebrow">Mest ned</h3>{top_list([o for o, _ in down], lambda o: f"fra {prev[o['slug']]['exposure']}/10 · " + jobs_meta(o))}</div>
+<div><h3 class="eyebrow">Opp</h3>{top_list([o for o, _ in up], lambda o: f"fra {prev[o['slug']]['exposure']}/10 · " + jobs_meta(o)) if up else '<p class="empty">Ingen store yrker gikk opp.</p>'}</div></div>"""
+
+    regions_html = ""
+    if regions_doc:
+        counties = sorted((r for r in regions_doc["regions"] if r["level"] == "fylke"), key=lambda r: -r["exposure"])
+        regions_html = ('<h2>Fylker</h2><ol class="toplist">' + "".join(
+            f'<li><span>{esc(r["name"])}</span><span class="m">{fmt_int(r["employed"])} sysselsatte</span>'
+            f'<span class="s">{score_pill(r["exposure"], label=fmt_dec(r["exposure"]))}</span></li>' for r in counties)
+            + '</ol><p class="note">Se alle kommuner på <a href="/kommune/">fylker og kommuner</a>.</p>')
+
+    industries_html = ""
+    if industries_doc:
+        inds = sorted(industries_doc["industries"], key=lambda i: -(i.get("disruption_risk") or 0))
+        industries_html = ('<h2>Bransjer</h2><ol class="toplist">' + "".join(
+            f'<li><span>{esc(i["name"])}</span><span class="m">{fmt_int((i.get("employed_thousands") or 0) * 1000)} sysselsatte</span>'
+            f'<span class="s">{score_pill(i["disruption_risk"])}</span></li>' for i in inds) + "</ol>")
+
+    agree = []
+    for key, name in (("ilo_task_mean", "ILO sin indeks for generativ KI"), ("observed", "faktisk KI-bruk fra Anthropic")):
+        pairs = [(o["exposure"], ctx["external"][c][key]) for o in scored
+                 for c in [ctx["styrk"].get(o["slug"])] if c in ctx["external"] and ctx["external"][c].get(key) is not None]
+        r = correlation(pairs)
+        if r is not None:
+            agree.append(f"<li><strong>{fmt_dec(r, 2)}</strong> med {name} ({len(pairs)} yrker)</li>")
+    agree_html = ""
+    if agree:
+        agree_html = f"""<h2>Stemmer det med andre målinger?</h2>
+<p>Scorene våre er laget uavhengig av internasjonale målinger, men følger dem tett. Korrelasjon (1 = helt lik rangering):</p>
+<ul class="skills">{"".join(agree)}</ul>
+<p class="note">Beregnet på yrkesnivå. Amerikanske yrkeskoder er oversatt til norske, se <a href="/about.html#kilder">kildene</a>.</p>"""
+
+    return head("Presse og data – KI-trusselen",
+                "Nøkkeltall, topplister og fri data om hvor utsatte norske yrker er for KI. Til fri bruk med kildehenvisning.",
+                url, "website") + f"""<body>
+<main class="page">
+<nav class="crumbs"><a href="/">KI-trusselen</a> / Presse og data</nav>
+<h1>Presse og data</h1>
+<p>Tallene og listene her er fritt tilgjengelige. Bruk dem gjerne i saker, presentasjoner og undervisning, og oppgi
+<strong>KI-trusselen (kitrusselen.vercel.app)</strong> som kilde.</p>
+
+<div class="kpis">
+  <div><b>{len(scored)}</b><span>yrker vurdert</span></div>
+  <div><b>{fmt_int(high_jobs)}</b><span>sysselsatte i yrker med høy eksponering (6+)</span></div>
+  <div><b>{fmt_dec(weighted)}</b><span>snittlig eksponering, vektet etter sysselsatte</span></div>
+</div>
+
+<h2>Mest eksponerte yrker</h2>
+<p>Yrker med minst 2 000 sysselsatte, sortert etter KI-eksponering. Når flere yrker deler samme yrkeskode hos SSB,
+er de sysselsatte delt likt mellom dem, så noen yrker har samme tall.</p>
+{top_list(most, jobs_meta)}
+
+<h2>Minst eksponerte yrker</h2>
+{top_list(least, jobs_meta)}
+
+<h2>Høyest agentrisiko</h2>
+<p>Yrker der en KI-agent i størst grad kan gjøre jobben selv, ikke bare hjelpe.</p>
+{top_list(agent, jobs_meta, "agent_autonomy")}
+
+<h2>De største yrkene</h2>
+{top_list(largest, jobs_meta)}
+
+{regions_html}
+{industries_html}
+{changes_html}
+{agree_html}
+
+<h2>Last ned</h2>
+<ul class="skills">
+  <li><a href="/data/kitrusselen-yrker.csv">Alle yrker som CSV</a> (score, begrunnelse, lønn, sysselsatte, utdanning)</li>
+  <li><a href="/data.json">Yrker som JSON</a> · <a href="/industries.json">Bransjer som JSON</a> · <a href="/regions.json">Fylker og kommuner som JSON</a></li>
+  <li>Delingsbilde for hvert yrke: <code>/og/&lt;yrke&gt;.png</code>, for eksempel <a href="/og/regnskapsfoerer.png">regnskapsfører</a></li>
+  <li>Hvert yrke kan bygges inn på andre nettsider. Se «Bygg inn» nederst på yrkessiden.</li>
+</ul>
+
+<h2>Metode i korte trekk</h2>
+<p>Hvert yrke er vurdert ut fra beskrivelsen på utdanning.no. Jobben deles først opp i de viktigste oppgavene med
+andel av arbeidstiden, så vurderes hver oppgave. Scoren fra 0 til 10 sier hvor mye av arbeidet KI kan gjøre eller
+endre, ikke om jobben forsvinner. Lønn, sysselsetting, kjønn og alder er fra SSB. <a href="/about.html">Les hele metoden</a>.</p>
+<p>Spørsmål og feil kan meldes på <a href="https://github.com/mlervaag/jobber/issues">GitHub</a>.</p>
+{FOOT}
+</main>
+</body>
+</html>
+"""
+
+
+def data_csv(occupations, ctx):
+    import csv
+    import io
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["yrke", "slug", "styrk08", "kategori", "ki_eksponering", "agentrisiko", "tidshorisont",
+                "andel_tid_ki_hjelper", "andel_tid_ki_overtar", "median_aarslonn", "sysselsatte", "utdanning",
+                "andel_kvinner", "vekst_10_aar", "begrunnelse", "url"])
+    for o in sorted(occupations, key=lambda o: o["title"].lower()):
+        v2 = ctx["v2"].get(o["slug"], {})
+        w.writerow([o["title"], o["slug"], ctx["styrk"].get(o["slug"], ""), o["category"], o["exposure"],
+                    o["agent_autonomy"], v2.get("horizon", ""), ctx["details"].get(o["slug"], {}).get("aug", ""), ctx["details"].get(o["slug"], {}).get("aut", ""),
+                    o["pay"] or "", o["jobs"] or "", o["education"] or "", o.get("women_share", ""),
+                    o.get("growth_10y", ""), o["exposure_rationale"], f"{SITE_URL}/yrke/{o['slug']}/"])
+    return buf.getvalue()
+
+
 # ── Build ──────────────────────────────────────────────────────────────
 
 def build_context(occupations, yrker):
@@ -617,7 +1092,52 @@ def build_context(occupations, yrker):
         ][:MAX_SAFER]
 
     return info, {"lower_share": lower_share, "by_category": by_category,
-                  "safer": safer, "similar": similar}
+                  "safer": safer, "similar": similar, **load_extras()}
+
+
+MONTHS = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august",
+          "september", "oktober", "november", "desember"]
+
+
+def load_history():
+    """Occupation score snapshots in scoring/history/ (<version>_<date>.json),
+    oldest first: [(label, {slug: row})]."""
+    folder = os.path.join("scoring", "history")
+    snaps = []
+    for name in os.listdir(folder) if os.path.isdir(folder) else []:
+        m = re.match(r"(\d{4}-\d{2})-v\w*_(\d{4})-(\d{2})-\d{2}\.json$", name)
+        if not m:
+            continue
+        with open(os.path.join(folder, name), encoding="utf-8") as f:
+            rows = {r["slug"]: r for r in json.load(f)}
+        snaps.append((f"{m.group(2)}-{m.group(3)}", f"{MONTHS[int(m.group(3)) - 1]} {m.group(2)}", rows))
+    snaps.sort()
+    return [(label, rows) for _, label, rows in snaps]
+
+
+def load_extras():
+    """Task breakdown (scores_v2.json), outside measures (external_scores.json),
+    STYRK code per occupation and the previous scoring run, where present."""
+    def load(path, default):
+        if not os.path.exists(path):
+            return default
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+
+    v2 = {r["slug"]: r for r in load("scores_v2.json", [])}
+    external = load("external_scores.json", {}).get("occupations", {})
+    styrk = {}
+    if os.path.exists("yrker.csv"):
+        import csv
+        with open("yrker.csv", encoding="utf-8") as f:
+            styrk = {r["slug"]: r["styrk_code"] for r in csv.DictReader(f)}
+    history = load_history()
+    previous = {}
+    if len(history) >= 2:
+        label, rows = history[-2]
+        previous = {slug: {**r, "label": label} for slug, r in rows.items()}
+    return {"v2": v2, "external": external, "styrk": styrk, "previous": previous,
+            "history": history}
 
 
 def main():
@@ -634,12 +1154,21 @@ def main():
         os.makedirs(os.path.join(OUT_DIR, d["slug"]), exist_ok=True)
         with open(os.path.join(OUT_DIR, d["slug"], "index.html"), "w", encoding="utf-8") as f:
             f.write(occupation_page(d, info.get(d["slug"]), ctx))
+        with open(os.path.join(OUT_DIR, d["slug"], "embed.html"), "w", encoding="utf-8") as f:
+            f.write(embed_page(d))
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_page(occupations))
     with open(os.path.join(OUT_DIR, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS.lstrip())
 
-    urls = [f"{SITE_URL}/", f"{SITE_URL}/about.html", f"{SITE_URL}/yrke/"]
+    ctx["details"] = details_json(occupations, ctx["v2"])
+    with open(os.path.join(OUT_DIR, "details.json"), "w", encoding="utf-8") as f:
+        json.dump(ctx["details"], f, ensure_ascii=False, separators=(",", ":"))
+    os.makedirs(os.path.join("site", "sammenlign"), exist_ok=True)
+    with open(os.path.join("site", "sammenlign", "index.html"), "w", encoding="utf-8") as f:
+        f.write(compare_page())
+
+    urls = [f"{SITE_URL}/", f"{SITE_URL}/about.html", f"{SITE_URL}/yrke/", f"{SITE_URL}/sammenlign/"]
     if os.path.exists(os.path.join("site", "regions.json")):
         with open(os.path.join("site", "regions.json"), encoding="utf-8") as f:
             regions_doc = json.load(f)
@@ -647,6 +1176,19 @@ def main():
         with open(os.path.join("site", "kommune", "index.html"), "w", encoding="utf-8") as f:
             f.write(region_page(regions_doc))
         urls.append(f"{SITE_URL}/kommune/")
+    else:
+        regions_doc = None
+    industries_doc = None
+    if os.path.exists(os.path.join("site", "industries.json")):
+        with open(os.path.join("site", "industries.json"), encoding="utf-8") as f:
+            industries_doc = json.load(f)
+    os.makedirs(os.path.join("site", "presse"), exist_ok=True)
+    with open(os.path.join("site", "presse", "index.html"), "w", encoding="utf-8") as f:
+        f.write(press_page(occupations, ctx, regions_doc, industries_doc))
+    os.makedirs(os.path.join("site", "data"), exist_ok=True)
+    with open(os.path.join("site", "data", "kitrusselen-yrker.csv"), "w", encoding="utf-8", newline="") as f:
+        f.write(data_csv(occupations, ctx))
+    urls.append(f"{SITE_URL}/presse/")
     urls += [f"{SITE_URL}/yrke/{d['slug']}/" for d in sorted(occupations, key=lambda o: o["slug"])]
     with open(os.path.join("site", "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'

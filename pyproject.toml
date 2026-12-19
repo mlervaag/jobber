@@ -13,6 +13,10 @@ dependencies = [
 og = [
     "pillow>=11",
 ]
+external = [
+    "pandas>=2",
+    "openpyxl>=3",
+]
 scoring = [
     "anthropic>=1.0",
 ]

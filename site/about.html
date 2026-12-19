@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Om analysen – KI Trusselen</title>
+<title>Om analysen – KI-trusselen</title>
 <meta name="description" content="Fullstendig analyse av KI-eksponering i norsk arbeidsliv. Datagrunnlag, metode, fordeling, lønnsmasse og tolkninger.">
-<meta property="og:title" content="Om analysen – KI Trusselen">
+<meta property="og:title" content="Om analysen – KI-trusselen">
 <meta property="og:description" content="Datagrunnlag, metode og tolkninger bak KI-eksponeringen for 599 norske yrker.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://kitrusselen.vercel.app/og.png">
@@ -297,6 +297,40 @@ a:hover { text-decoration: underline; }
   mer enn den tar.
 </p>
 
+<h2 id="kilder">Hva sier andre m&aring;linger?</h2>
+<p>
+  V&aring;re scorer er &eacute;n modell sin vurdering av yrkesbeskrivelsene. For &aring; sjekke dem viser hver
+  yrkesside ogs&aring; tre offentlige m&aring;linger for samme yrkeskode:
+</p>
+<p>
+  <strong>ILO</strong> (FNs arbeidsorganisasjon) har vurdert eksponeringen for generativ KI oppgave for
+  oppgave for alle 4-sifrede ISCO-08-yrker, kontrollert mot en sp&oslash;rreunders&oslash;kelse blant arbeidstakere
+  og ekspertpaneler (<a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">Gmyrek mfl. 2025, Working Paper 140</a>).
+  STYRK-08 er den norske utgaven av ISCO-08, s&aring; kodene passer direkte.
+  <strong>Anthropic Economic Index</strong> m&aring;ler hvor stor del av oppgavene i hvert amerikanske yrke
+  folk faktisk bruker Claude til, og har en egen indeks for hvor mye av det fysiske arbeidet roboter kan gj&oslash;re
+  (<a href="https://huggingface.co/datasets/Anthropic/EconomicIndex">datasett</a>). De amerikanske yrkeskodene er
+  oversatt til ISCO-08 med de offisielle kryssn&oslash;klene fra BLS og O*NET, og n&aring;r ett norsk yrke svarer til flere
+  amerikanske, brukes snittet. Det gj&oslash;r tallene grove.
+</p>
+<p>
+  M&aring;lingene er laget p&aring; helt andre m&aring;ter, men peker samme vei: korrelasjonen mellom v&aring;re scorer og ILO
+  sin indeks er om lag 0,8, og med faktisk KI-bruk om lag 0,7. Robotindeksen g&aring;r motsatt vei, som ventet:
+  yrkene som er minst utsatt for spr&aring;kmodeller, er de der roboter kan gj&oslash;re mest. Se
+  <a href="/presse/">presse og data</a> for de oppdaterte tallene.
+</p>
+
+<h2 id="endringer">Hvorfor er scorene endret?</h2>
+<p>
+  F&oslash;rste versjon (mars 2026) ble scoret med GPT-5.4 og &eacute;n kort vurdering per yrke. I desember 2026 ble
+  alle 599 yrkene vurdert p&aring; nytt med en grundigere metode: jobben deles f&oslash;rst opp i oppgaver med andel av
+  arbeidstiden, hver oppgave vurderes for seg, og metoden ble kalibrert p&aring; 28 kjente yrker f&oslash;r full kj&oslash;ring.
+  Den nye vurderingen er mer forsiktig. Det vektede snittet gikk ned fra 4,8 til 4,0, og om lag to av tre yrker
+  fikk lavere score. Det betyr ikke at KI har blitt svakere, men at den nye metoden skiller tydeligere mellom
+  oppgaver KI kan gj&oslash;re og oppgaver der KI bare hjelper. Bransjene er vurdert p&aring; nytt p&aring; samme m&aring;te.
+  Hver yrkesside viser hva scoren var forrige gang, og nye vurderinger vil bli lagt til p&aring; samme m&aring;te.
+</p>
+
 <div class="method-box">
   <h3>Metode og forbehold</h3>
   <p>
@@ -322,6 +356,7 @@ a:hover { text-decoration: underline; }
     koblet via STYRK-08 yrkeskoder. N&aring;r flere yrker deler samme STYRK-kode, fordeles
     sysselsettingen likt mellom dem, s&aring; tallene for enkeltyrker er omtrentlige.
     Bransjedata kommer fra SSB tabell 09789, 12817 og 07091.
+    Alle tallene kan lastes ned fra <a href="/presse/">presse og data</a>.
   </p>
   <p>
     <strong>Viktige forbehold:</strong> Scorene er indikatorer for trender og vekter,
