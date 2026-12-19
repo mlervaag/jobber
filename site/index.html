@@ -1706,9 +1706,9 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
         <ul style="margin:6px 0 0 16px;font-size:11px;color:var(--fg2);line-height:1.6">
           <li><strong>Yrkesdata:</strong> 599 yrker fra <a href="https://utdanning.no" style="color:var(--accent2)">utdanning.no</a> med beskrivelser, utdanningskrav og STYRK-08 koder</li>
           <li><strong>L&oslash;nn og sysselsetting:</strong> SSB StatBank tabell 11418 (l&oslash;nn) og 12542 (sysselsatte) via STYRK-08</li>
-          <li><strong>KI-scoring av yrker:</strong> Hvert yrke er scoret 0&ndash;10 av en KI-modell (GPT-4o/Claude) basert p&aring; yrkesbeskrivelsen</li>
+          <li><strong>KI-scoring av yrker:</strong> Hvert yrke er scoret 0&ndash;10 av en KI-modell (Claude Opus 5.5) basert p&aring; yrkesbeskrivelsen, ut fra hvilke oppgaver yrket best&aring;r av</li>
           <li><strong>Bedriftsdata:</strong> SSB tabell 09789 (sysselsatte etter n&aelig;ring &times; yrke), 12817 (foretak og omsetning), 07091 (bedriftsst&oslash;rrelse)</li>
-          <li><strong>Agentrisiko:</strong> Hvert yrke er i tillegg scoret 0&ndash;10 p&aring; om en KI-agent kan <em>erstatte</em> rollen end-to-end, ikke bare assistere. QA-validert av GPT-5.4</li>
+          <li><strong>Agentrisiko:</strong> Hvert yrke er i tillegg scoret 0&ndash;10 p&aring; om en KI-agent kan <em>erstatte</em> rollen end-to-end, ikke bare assistere. Kvalitetskontrollert per hovedgruppe</li>
           <li><strong>Bransjerisiko:</strong> Hver n&aelig;ring er scoret 0&ndash;10 av en KI-modell, med yrkessammensetning, bedriftsstruktur og vektet yrkeseksponering (SSB tabell 09789) som grunnlag</li>
         </ul>
         <p style="margin-top:8px">
