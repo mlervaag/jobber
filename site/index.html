@@ -994,6 +994,17 @@ canvas#canvas {
 }
 .find-job-btn:hover { background: #5558e6; }
 .mode-hint { font-size: 11px; line-height: 1.5; color: var(--fg3); margin: -4px 0 14px; }
+.side-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--fg3); margin-bottom: 6px; }
+.side-search { margin-bottom: 16px; }
+.kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.kpi-grid .impact-card { min-width: 0; }
+.insight-card a { color: inherit; text-decoration: none; }
+.insight-card a:hover strong { text-decoration: underline; }
+.side-links { display: flex; flex-direction: column; gap: 2px; margin-bottom: 12px; }
+.side-links a, .side-links .about-link { font-size: 12.5px; color: var(--fg2); padding: 5px 0; text-decoration: none; }
+.side-links a::after, .side-links .about-link::after { content: " \2192"; color: var(--fg3); opacity: 0; transition: opacity 0.15s; }
+.side-links a:hover, .side-links .about-link:hover { color: var(--fg); }
+.side-links a:hover::after, .side-links .about-link:hover::after { opacity: 1; }
 .h3-hint { font-weight: 400; color: var(--fg3); text-transform: none; letter-spacing: 0; font-size: 10px; margin-left: 4px; }
 
 /* ── About modal ─────────────────────────────────────── */
@@ -1423,8 +1434,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   <div class="logo-wrap">
     <button class="sidebar-close" onclick="closeSidebar()" aria-label="Lukk meny">&#x2715;</button>
     <div class="logo"><span class="ki">KI</span><span class="trusselen">Trusselen</span></div>
-    <div class="tagline">Hvor mye kan KI endre jobben din? 599 norske yrker vurdert fra 0 til 10.</div>
-    <button type="button" class="find-job-btn" onclick="showStart()">Finn ditt yrke</button>
+    <div class="tagline">Hvor mye kan KI endre jobben din? 599 norske yrker, vurdert oppgave for oppgave.</div>
   </div>
 
   <div class="view-toggle">
@@ -1434,15 +1444,19 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
 
   <div id="occView">
 
-  <div class="view-toggle" id="colorModeToggle" style="margin-top:-8px" aria-label="Fargelegg etter">
+  <div class="search-wrap side-search">
+    <span class="search-icon">&#x1F50D;</span>
+    <input type="text" id="searchBox" placeholder="Finn yrket ditt, f.eks. sykepleier" aria-label="S&oslash;k etter yrke" autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+
+  <div>
+  <div class="side-label">Fargelegg etter</div>
+  <div class="view-toggle" id="colorModeToggle" aria-label="Fargelegg etter">
     <button class="view-btn active" data-colormode="exposure" onclick="setColorMode('exposure')">KI-eksponering</button>
     <button class="view-btn" data-colormode="agent" onclick="setColorMode('agent')">Agentrisiko</button>
   </div>
-  <p class="mode-hint" id="modeHint">Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.</p>
-  <div class="search-wrap">
-    <span class="search-icon">&#x1F50D;</span>
-    <input type="text" id="searchBox" placeholder="S&oslash;k etter yrke...">
-    <div id="searchResults"></div>
+  <p class="mode-hint" id="modeHint" style="margin-top:8px">Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.</p>
   </div>
 
   <div class="stat-section" id="filterChipsSection">
@@ -1454,15 +1468,25 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     </div>
   </div>
 
-  <!-- Impact KPI cards -->
-  <div class="impact-row" id="impactKPIs">
-    <div class="impact-card">
-      <div class="impact-value" id="kpiExposedJobs">&mdash;</div>
-      <div class="impact-label">sysselsatte i h&oslash;yt eksponerte yrker (6+)</div>
-    </div>
-    <div class="impact-card">
-      <div class="impact-value" id="kpiExposedWages">&mdash;</div>
-      <div class="impact-label">mrd. kr i l&oslash;nnssum i disse yrkene</div>
+  <div class="stat-section">
+    <h3 id="kpiHeading">N&oslash;kkeltall</h3>
+    <div class="kpi-grid" id="impactKPIs">
+      <div class="impact-card">
+        <div class="impact-value" id="kpiExposedJobs">&mdash;</div>
+        <div class="impact-label">jobber i h&oslash;yt eksponerte yrker (6+)</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value" id="statAvgExposure">&mdash;</div>
+        <div class="impact-label">snittlig eksponering, vektet etter sysselsatte</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value" id="statTotalJobs">&mdash;</div>
+        <div class="impact-label">sysselsatte i utvalget</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value" id="kpiExposedWages">&mdash;</div>
+        <div class="impact-label">mrd. kr i l&oslash;nn i h&oslash;yt eksponerte yrker</div>
+      </div>
     </div>
   </div>
 
@@ -1471,37 +1495,19 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <div class="insights-list" id="insightsList"></div>
   </div>
 
-  <div class="stat-row">
-    <div class="stat-section">
-      <h3>Sysselsatte</h3>
-      <div class="stat-big" id="statTotalJobs">&mdash;</div>
-    </div>
-    <div class="stat-section">
-      <h3>Snitt, KI-eksponering</h3>
-      <div class="stat-big" id="statAvgExposure">&mdash;</div>
-      <div class="stat-label">vektet etter antall sysselsatte</div>
-    </div>
+  <div hidden>
+    <div id="histogram"></div>
+    <div id="statWages"></div><div id="statWagesLabel"></div>
   </div>
 
   <div class="stat-section">
-    <h3>Sysselsatte etter eksponering</h3>
-    <div class="histogram" id="histogram"></div>
-    <div class="hist-labels"><span>0</span><span>5</span><span>10</span></div>
-    <div class="gradient-legend" style="margin-top:6px">
-      <span>Trygg</span>
-      <div class="gradient-bar"></div>
-      <span>Eksponert</span>
-    </div>
-  </div>
-
-  <div class="stat-section">
-    <h3>Fordeling <span class="h3-hint">klikk for &aring; filtrere</span></h3>
+    <h3>Hvor mange er utsatt? <span class="h3-hint">klikk for &aring; filtrere</span></h3>
     <div class="tier-bar" id="tierBar"></div>
     <div id="filterClear" onclick="clearFilter()">&#x2715;&ensp;Vis alle yrker</div>
   </div>
 
   <div class="stat-section">
-    <h3>Eksponering etter l&oslash;nn</h3>
+    <h3>Eksponering etter l&oslash;nn <span class="h3-hint">snitt 0&ndash;10</span></h3>
     <div class="hbar-chart" id="payChart"></div>
   </div>
 
@@ -1511,25 +1517,15 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   </div>
 
   <div class="stat-section">
-    <h3>Etter yrkesgruppe</h3>
+    <h3>Etter yrkesgruppe <span class="h3-hint">snitt &middot; sysselsatte</span></h3>
     <div class="cat-ranking" id="categoryRanking"></div>
     <!-- Hidden container for filter compatibility -->
     <div id="categoryFilters" style="display:none"></div>
   </div>
 
-  <div style="display:none">
-  <div>
-    <h3>Andel av l&oslash;nnssum eksponert</h3>
-    <div class="stat-big" id="statWages">&mdash;</div>
-    <div class="stat-label" id="statWagesLabel">i yrker med eksponering 6+</div>
-  </div>
-  </div>
-
-  <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:8px 0">
-
   <div class="stat-section">
     <h3>Agentrisiko</h3>
-    <div class="stat-label" style="margin-bottom:6px">Kan en KI-agent gj&oslash;re jobben alene?</div>
+    <div class="stat-label" style="margin-bottom:6px">Sysselsatte etter hvor mye av jobben en KI-agent kan gj&oslash;re alene.</div>
     <div class="tier-bar" id="agentTierBar"></div>
   </div>
 
@@ -1542,7 +1538,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
         <div class="stat-big" id="indCount">&mdash;</div>
       </div>
       <div class="stat-section">
-        <h3>Gj.snitt disrupsjon</h3>
+        <h3>Snitt, risiko</h3>
         <div class="stat-big" id="indAvgRisk">&mdash;</div>
       </div>
     </div>
@@ -1575,24 +1571,25 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     </div>
 
     <div class="stat-section" id="industryRankingSection" style="display:none">
-      <h3>Bransjeranking</h3>
+      <h3>Alle bransjer <span class="h3-hint">klikk for detaljer</span></h3>
       <div class="industry-ranking" id="industryRanking"></div>
     </div>
   </div><!-- /indView -->
 
   <div class="sidebar-footer">
-    <button type="button" class="about-link" onclick="showAbout()">&#9432; Slik leser du kartet</button>
-    <a href="about.html">&#128202; Hele analysen og metoden</a>
+    <div class="side-label">Utforsk mer</div>
+    <nav class="side-links">
+      <a href="/yrke/">Alle yrker A&ndash;&Aring;</a>
+      <a href="/sammenlign/">Sammenlign to yrker</a>
+      <a href="/kommune/">Fylker og kommuner</a>
+      <a href="/presse/">Presse og data</a>
+      <a href="about.html">Analysen og metoden</a>
+      <button type="button" class="about-link" onclick="showAbout()">Slik leser du kartet</button>
+    </nav>
     <div class="credits">
-      Data fra <a href="https://utdanning.no">utdanning.no</a> og <a href="https://www.ssb.no">SSB</a><br>
-      KI-scoring med Claude Opus 5.5 (<a href="https://anthropic.com">Anthropic</a>)<br>
-      Bedriftsdata: SSB StatBank (tabell 09789, 12817, 07091)
+      Data fra <a href="https://utdanning.no">utdanning.no</a> og <a href="https://www.ssb.no">SSB</a>.
+      Scoret med Claude Opus 5.5. <a href="https://github.com/mlervaag/jobber">Kildekode</a>.
     </div>
-    <a href="/yrke/">&#9776; Alle yrker A–Å</a>
-    <a href="/kommune/">&#9873; Fylker og kommuner</a>
-    <a href="/sammenlign/">&#8644; Sammenlign yrker</a>
-    <a href="/presse/">&#9638; Presse og data</a>
-    <a href="https://github.com/mlervaag/jobber">&#9734; GitHub</a>
   </div>
 </div>
 
@@ -2378,7 +2375,8 @@ function generateInsights(src) {
 
   const insights = [];
 
-  // 1. Category contrast: highest vs lowest exposure
+  // The largest group of highly exposed occupations, and the largest highly
+  // exposed occupation, for the current selection.
   const catStats = {};
   for (const d of src) {
     const cat = d.category || "";
@@ -2388,45 +2386,21 @@ function generateInsights(src) {
     catStats[cat].wCount += d.jobs;
     catStats[cat].jobs += d.jobs;
   }
-  const catList = Object.entries(catStats)
-    .map(([name, s]) => ({ name, avg: s.wSum / s.wCount, jobs: s.jobs }))
-    .filter(c => c.jobs > 10000)
-    .sort((a, b) => b.avg - a.avg);
-
-  if (catList.length >= 2) {
-    const hi = catList[0];
-    const lo = catList[catList.length - 1];
-    const ratio = (hi.avg / lo.avg).toFixed(1).replace(".", ",");
+  const biggest = Object.entries(catStats)
+    .map(([name, st]) => ({ name, avg: st.wSum / st.wCount, jobs: st.jobs }))
+    .filter(c => c.avg >= 5.5 && c.jobs > 10000)
+    .sort((a, b) => b.jobs - a.jobs)[0];
+  if (biggest) {
     insights.push(
-      `<strong>${hi.name}</strong> har ${ratio}\u00d7 h\u00f8yere eksponering enn <strong>${lo.name.toLowerCase()}</strong>`
+      `<strong>${biggest.name}</strong> er den st\u00f8rste utsatte gruppen: ${formatNumber(biggest.jobs)} sysselsatte, snitt ${biggest.avg.toFixed(1).replace(".", ",")}`
     );
   }
-
-  // 2. Biggest exposed group
-  if (catList.length > 0) {
-    const biggest = catList.filter(c => c.avg >= 5.5).sort((a, b) => b.jobs - a.jobs)[0];
-    if (biggest) {
-      insights.push(
-        `<strong>${biggest.name}</strong>: ${formatNumber(biggest.jobs)} sysselsatte med snitt ${biggest.avg.toFixed(1).replace(".", ",")}/10 \u2014 st\u00f8rste eksponerte gruppe`
-      );
-    }
-  }
-
-  // 3. Wage share exposed
-  let wagesTotal = 0, wagesExposed = 0;
-  for (const d of src) {
-    if (d.jobs && d.pay) {
-      wagesTotal += d.jobs * d.pay;
-      if (d.exposure != null && d.exposure >= 6) wagesExposed += d.jobs * d.pay;
-    }
-  }
-  if (wagesTotal > 0) {
-    const pct = Math.round(wagesExposed / wagesTotal * 100);
-    if (pct > 30) {
-      insights.push(
-        `<strong>${pct}%</strong> av total l\u00f8nnssum er i yrker med h\u00f8y KI-eksponering`
-      );
-    }
+  const topJob = src.filter(d => d.exposure != null && d.exposure >= 6 && d.jobs)
+    .sort((a, b) => b.jobs - a.jobs)[0];
+  if (topJob) {
+    insights.push(
+      `Det st\u00f8rste h\u00f8yt eksponerte yrket er <a href="/yrke/${topJob.slug}/"><strong>${topJob.title.toLowerCase()}</strong></a> med ${formatNumber(topJob.jobs)} sysselsatte`
+    );
   }
 
   if (insights.length === 0) {
@@ -2472,8 +2446,8 @@ function renderCategoryRanking(src) {
   container.innerHTML = cats.map(c => {
     const pct = (c.avg / maxAvg * 100).toFixed(0);
     const jobsStr = c.jobs >= 1000000
-      ? (c.jobs / 1e6).toFixed(1).replace(".", ",") + "M"
-      : Math.round(c.jobs / 1000) + "k";
+      ? (c.jobs / 1e6).toFixed(1).replace(".", ",") + "\u00a0mill."
+      : Math.round(c.jobs / 1000) + "\u00a0000";
     return `<div class="cat-rank-row" role="button" tabindex="0" data-category="${c.name}" onclick="setCategoryFilter('${c.name.replace(/'/g, "\\'")}')">
       <span class="cat-rank-name" title="${c.name}">${c.name}</span>
       <div class="cat-rank-bar"><div class="cat-rank-bar-fill" style="width:${pct}%;background:${exposureColorCSS(c.avg, 0.85)}"></div></div>
@@ -2493,7 +2467,7 @@ function computeAgentTiers(src) {
     { name: "Lav", range: [0, 3], color: "#22c55e", desc: "Agent hjelper litt" },
     { name: "Moderat", range: [4, 5], color: "#f59e0b", desc: "Agent gj\u00f8r mye, menneske leder" },
     { name: "H\u00f8y", range: [6, 7], color: "#f97316", desc: "Agent gj\u00f8r det meste" },
-    { name: "Erstattbar", range: [8, 10], color: "#f43f5e", desc: "Agent overtar rollen" },
+    { name: "Sv\u00e6rt h\u00f8y", range: [8, 10], color: "#f43f5e", desc: "Agent overtar rollen" },
   ];
   for (const tier of tiers) {
     tier.jobs = 0;
