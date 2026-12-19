@@ -20,6 +20,10 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
 - **Interaktivt treemap** — Zoom, pan, klikk for detaljer
 - **Delbare lenker** — `?yrke=<slug>` åpner et bestemt yrke direkte
 - **Egen side per yrke** — `/yrke/<slug>/` svarer på «Hva betyr KI for jobben som …?» med score, begrunnelse, plassering blant alle norske jobber og tryggere nærliggende yrker. `/yrke/` lister alle yrker A–Å
+- **Oppgaver og ferdigheter per yrke** — Yrkessiden viser hvilke oppgaver KI hjelper med eller kan overta, med andel av arbeidstiden, ferdigheter som gjør deg vanskeligere å erstatte, tidshorisont, endring fra forrige vurdering og hva ILO og Anthropic sine målinger sier
+- **Sammenlign yrker** — `/sammenlign/?a=<slug>&b=<slug>` setter to yrker side om side
+- **Presse og data** — `/presse/` med nøkkeltall, topplister, endringer og nedlastbar CSV
+- **Bygg inn** — `/yrke/<slug>/embed.html` er et lite kort som kan vises i en iframe på andre sider
 - **Sidepanel** — Sanntidsstatistikk, fordelingsdiagrammer og sektorrangering som oppdateres med filtre
 - **Bransjevisning** — Disrupsjonrisiko per bransje med bedrifts- og omsetningsdata
 - **Mobilstøtte** — Responsivt design med touch-vennlige interaksjoner
@@ -35,6 +39,8 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
 | [SSB StatBank](https://www.ssb.no/statbank/) | Studentopptakstrender (2001–2024) |
 | [SSB Tabell 09789, 12817, 07091](https://www.ssb.no/statbank/) | Sysselsatte per næring × yrke, foretak, omsetning, bedriftsstørrelse |
 | [NAV Stillingsannonser](https://www.nav.no) | Ledige stillinger per STYRK-kode (valgfritt) |
+| [ILO Working Paper 140](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) | Eksponering for generativ KI per ISCO-08-yrke (sammenligning) |
+| [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex) | Observert KI-bruk og robotindeks per amerikansk yrke, oversatt til ISCO-08 (sammenligning) |
 
 ## Datapipeline
 

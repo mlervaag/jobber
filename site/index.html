@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KI Trusselen – Hvordan kunstig intelligens påvirker norske jobber</title>
+<title>KI-trusselen – Hvor utsatt er jobben din for KI?</title>
 <meta name="description" content="Se hvordan kunstig intelligens påvirker det norske arbeidsmarkedet. Utforsk KI-eksponering for over 500 yrker med interaktiv visualisering.">
-<meta property="og:title" content="KI Trusselen – Norske jobber vs. kunstig intelligens">
+<meta property="og:title" content="KI-trusselen – Hvor utsatt er jobben din for KI?">
 <meta property="og:description" content="Interaktiv treemap som viser KI-eksponering for 599 norske yrker. Basert på data fra utdanning.no og SSB.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kitrusselen.vercel.app">
@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="nb_NO">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KI Trusselen – Norske jobber vs. kunstig intelligens">
+<meta name="twitter:title" content="KI-trusselen – Hvor utsatt er jobben din for KI?">
 <meta name="twitter:description" content="Interaktiv treemap: KI-eksponering for 599 norske yrker">
 <meta name="twitter:image" content="https://kitrusselen.vercel.app/og.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
@@ -1585,16 +1585,18 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <a href="about.html">&#128202; Hele analysen og metoden</a>
     <div class="credits">
       Data fra <a href="https://utdanning.no">utdanning.no</a> og <a href="https://www.ssb.no">SSB</a><br>
-      KI-scoring via <a href="https://openai.com">OpenAI</a> / <a href="https://anthropic.com">Anthropic</a><br>
+      KI-scoring med Claude Opus 5.5 (<a href="https://anthropic.com">Anthropic</a>)<br>
       Bedriftsdata: SSB StatBank (tabell 09789, 12817, 07091)
     </div>
     <a href="/yrke/">&#9776; Alle yrker A–Å</a>
     <a href="/kommune/">&#9873; Fylker og kommuner</a>
+    <a href="/sammenlign/">&#8644; Sammenlign yrker</a>
+    <a href="/presse/">&#9638; Presse og data</a>
     <a href="https://github.com/mlervaag/jobber">&#9734; GitHub</a>
   </div>
 </div>
 
-<noscript><div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:50;background:#08080d;color:#e2e4ea;font:14px system-ui;padding:24px;text-align:center">KI Trusselen trenger JavaScript for &aring; vise visualiseringen.</div></noscript>
+<noscript><div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:50;background:#08080d;color:#e2e4ea;font:14px system-ui;padding:24px;text-align:center">KI-trusselen trenger JavaScript for &aring; vise visualiseringen.</div></noscript>
 
 <div id="loading" role="status" aria-live="polite">
   <div class="spinner" id="loadingSpinner"></div>
@@ -1625,7 +1627,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <button class="about-close" onclick="hideStart()" aria-label="Lukk">&#x2715;</button>
     <div class="start-eyebrow"><span class="ki">KI</span>-trusselen</div>
     <h1 id="startTitle">Hvor utsatt er jobben din for KI?</h1>
-    <p class="start-lead">Vi har vurdert <span id="startCount">599</span> norske yrker fra 0 (trygg) til 10 (sv&aelig;rt eksponert), og koblet dem til l&oslash;nn og sysselsetting fra SSB.</p>
+    <p class="start-lead">Vi har g&aring;tt gjennom <span id="startCount">599</span> norske yrker oppgave for oppgave og gitt dem en score fra 0 (trygg) til 10 (sv&aelig;rt eksponert). Se hva KI kan gj&oslash;re i jobben din, og hva som gj&oslash;r deg vanskeligere &aring; erstatte.</p>
     <div class="start-search">
       <input type="search" id="startSearch" placeholder="Skriv yrket ditt, for eksempel sykepleier" autocomplete="off" aria-label="S&oslash;k etter yrke" aria-controls="startResults">
       <ul id="startResults" role="listbox"></ul>
@@ -1642,6 +1644,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       <button type="button" class="start-primary" onclick="hideStart()">Utforsk kartet over alle yrker</button>
       <a href="/yrke/">Alle yrker A&ndash;&Aring;</a>
       <a href="/kommune/">Der du bor</a>
+      <a href="/sammenlign/">Sammenlign yrker</a>
     </div>
     <p class="start-note">Scorene er anslag laget av en KI-modell ut fra yrkesbeskrivelsen p&aring; utdanning.no. De sier noe om hvor mye arbeidet kan endres, ikke om jobben forsvinner. <a href="about.html">Les om metoden</a>.</p>
   </div>
@@ -2222,7 +2225,7 @@ function showTooltip(d, mx, my) {
   if (!d._isIndustry && d.slug) {
     const page = document.createElement("a");
     page.href = "/yrke/" + encodeURIComponent(d.slug) + "/";
-    page.textContent = "Hva betyr KI for dette yrket? \u2192";
+    page.textContent = "Se oppgavene, ferdighetene og tryggere yrker \u2192";
     linkEl.appendChild(page);
     linkEl.appendChild(document.createTextNode("\u2003"));
   }
@@ -2628,7 +2631,7 @@ function renderIndustrySection(indData) {
   if (highRisk.length > 0) {
     const topRisk = highRisk[0];
     bizInsights.push(
-      `<strong>${topRisk.name}</strong> er mest eksponert (${(topRisk.disruption_risk || 0).toFixed(1).replace(".", ",")}/10) \u2014 ${topRisk.enterprises ? topRisk.enterprises.toLocaleString("nb-NO") + " foretak" : "tusenvis av bedrifter"} ber\u00f8rt`
+      `<strong>${topRisk.name}</strong> er mest eksponert (${topRisk.disruption_risk || 0}/10) \u2014 ${topRisk.enterprises ? topRisk.enterprises.toLocaleString("nb-NO") + " foretak" : "tusenvis av bedrifter"} ber\u00f8rt`
     );
   }
 
@@ -2655,7 +2658,7 @@ function renderIndustrySection(indData) {
     return `<div class="industry-row" role="button" tabindex="0" onclick="toggleIndustryDetail(${idx})" title="${ind.name}">
       <span class="industry-name">${shortName}</span>
       <div class="industry-bar"><div class="industry-bar-fill" style="width:${pct}%;background:${exposureColorCSS(risk, 0.85)}"></div></div>
-      <span class="industry-stats">${risk.toFixed(1).replace(".", ",")} \u00b7 ${entStr}</span>
+      <span class="industry-stats">${risk} \u00b7 ${entStr}</span>
     </div>
     <div class="industry-detail" id="indDetail${idx}">
       ${ind.rationale ? `<p>${ind.rationale}</p>` : ""}

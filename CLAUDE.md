@@ -21,6 +21,7 @@ uv run python fetch_ssb.py              # SSB wages & employment → ssb_data.js
 uv run python fetch_ssb_profile.py      # SSB gender/age/10-year growth + county/municipality mix → ssb_profile.json
 uv run python fetch_students.py         # SSB student enrollment → students_data.json (not used by the site)
 uv run python fetch_nav.py              # NAV job vacancies → nav_data.json (optional)
+uv run python fetch_external.py         # ILO + Anthropic Economic Index → external_scores.json (needs --group external)
 uv run python build_data.py             # Combine sources → yrker.csv
 uv run python score.py                  # LLM: AI exposure → scores.json
 uv run python score_agents.py           # LLM: agent autonomy → agent_scores.json
@@ -88,7 +89,7 @@ Scores 16 NACE industries on disruption risk with a rubric whose anchors are nar
 
 ### Occupation pages (`build_pages.py`)
 
-Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs. Share images (`site/og/<slug>.png`, 1200×630) come from `build_og.py` (Pillow, `--group og`, fonts in `assets/fonts/`); they are not checked in CI, so rerun it when scores or titles change.
+Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), plus `/yrke/` (A–Z) and a shared `site/yrke/style.css`. "Tryggere yrker i nærheten" = exposure at least `SAFER_MARGIN` lower and similar enough: TF-IDF over the utdanning.no texts (words cut to 7 letters) plus small bonuses for shared STYRK group, category and education. Below `SAFER_MIN_SCORE`/`SAFER_MIN_TEXT` the page says it found none rather than showing noise. Regenerated in CI like the other outputs. Each page also shows the v2 task breakdown and protective skills from `scores_v2.json`, the outside measures from `external_scores.json` (ILO GenAI index, Anthropic observed usage and robot index, mapped from US SOC codes to ISCO-08 via the BLS/IBS and O*NET crosswalks) and the change since the previous snapshot in `scoring/history/` (`<version>_<date>.json`; the newest two are compared, so a new run only needs to export a snapshot). The script also writes `/yrke/<slug>/embed.html` (iframe card), `/yrke/details.json` and `/sammenlign/` (compare two occupations), `/presse/` (key numbers, top lists, changes, agreement with ILO/Anthropic) and `/data/kitrusselen-yrker.csv`. Share images (`site/og/<slug>.png`, 1200×630) come from `build_og.py` (Pillow, `--group og`, fonts in `assets/fonts/`); they are not checked in CI, so rerun it when scores or titles change.
 
 ### SSB profile and regions
 

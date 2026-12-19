@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sammenlign yrker – KI-trusselen</title>
+<meta name="description" content="Sett to yrker side om side: KI-eksponering, hvilke oppgaver som påvirkes, lønn og hva som gjør deg vanskeligere å erstatte.">
+<link rel="canonical" href="https://kitrusselen.vercel.app/sammenlign/">
+<meta property="og:title" content="Sammenlign yrker – KI-trusselen">
+<meta property="og:description" content="Sett to yrker side om side: KI-eksponering, hvilke oppgaver som påvirkes, lønn og hva som gjør deg vanskeligere å erstatte.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kitrusselen.vercel.app/sammenlign/">
+<meta property="og:image" content="https://kitrusselen.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="/yrke/style.css">
+</head>
+<body>
+<main class="page">
+<nav class="crumbs"><a href="/">KI-trusselen</a> / Sammenlign yrker</nav>
+<h1>Sammenlign to yrker</h1>
+<p>Vurderer du å bytte jobb eller velge utdanning? Sett to yrker side om side og se hvor utsatt de er for KI, og hvorfor.</p>
+<div class="pick">
+  <input id="a" list="titles" placeholder="Første yrke, f.eks. regnskapsfører" aria-label="Første yrke" autocomplete="off">
+  <input id="b" list="titles" placeholder="Andre yrke, f.eks. revisor" aria-label="Andre yrke" autocomplete="off">
+</div>
+<datalist id="titles"></datalist>
+<div id="out"><p class="empty">Laster …</p></div>
+<footer class="foot">
+<p>Scorene er anslag laget av en KI-modell (Claude Opus 5.5) ut fra yrkesbeskrivelsen på utdanning.no. De sier noe om hvor mye
+KI kan endre arbeidsoppgavene, ikke om jobben forsvinner. Lønn og sysselsetting er fra SSB.
+<a href="/about.html">Les om metoden</a>.</p>
+<p><a href="/">KI-trusselen</a> · <a href="/yrke/">Alle yrker</a> · <a href="/kommune/">Fylker og kommuner</a> ·
+<a href="/sammenlign/">Sammenlign yrker</a> · <a href="/presse/">Presse og data</a> ·
+<a href="https://github.com/mlervaag/jobber">Kildekode</a></p>
+</footer>
+<script defer src="/_vercel/insights/script.js"></script>
+
+</main>
+<script>
+var params = new URLSearchParams(location.search);
+var data = [], details = {}, bySlug = {};
+var inA = document.getElementById('a'), inB = document.getElementById('b'), out = document.getElementById('out');
+function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+function find(q) {
+  q = norm(q.trim());
+  if (!q) return null;
+  var exact = data.find(function (d) { return norm(d.title) === q; });
+  if (exact) return exact;
+  return data.find(function (d) { return norm(d.title).indexOf(q) === 0; }) ||
+         data.find(function (d) { return norm(d.title).indexOf(q) !== -1; }) || null;
+}
+function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
+function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
+function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\u00a0%'; }
+function color(v) {
+  var t = Math.max(0, Math.min(10, v)) / 10, s;
+  if (t < 0.4) { s = t / 0.4; return 'rgb(' + Math.round(34 + s * 170) + ',' + Math.round(197 - s * 40) + ',' + Math.round(94 - s * 50) + ')'; }
+  if (t < 0.7) { s = (t - 0.4) / 0.3; return 'rgb(' + Math.round(204 + s * 40) + ',' + Math.round(157 - s * 80) + ',' + Math.round(44 - s * 10) + ')'; }
+  s = (t - 0.7) / 0.3; return 'rgb(244,' + Math.round(77 - s * 14) + ',' + Math.round(34 + s * 60) + ')';
+}
+function score(v) { return v == null ? '—' : '<strong style="color:' + color(v) + '">' + v + '/10</strong>'; }
+function list(items) { return items && items.length ? '<ul>' + items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '—'; }
+function tasks(x) {
+  if (!x || !x.t) return '—';
+  return '<ul>' + x.t.slice(0, 4).map(function (t) { return '<li>' + esc(t[0]) + ' <span style="color:' + color(t[2]) + '">' + t[2] + '</span></li>'; }).join('') + '</ul>';
+}
+function render() {
+  var a = find(inA.value), b = find(inB.value);
+  if (!a || !b) { out.innerHTML = '<p class="empty">Skriv inn to yrker for å sammenligne dem.</p>'; return; }
+  var da = details[a.slug] || {}, db = details[b.slug] || {};
+  var rows = [
+    ['', '<a href="/yrke/' + a.slug + '/">' + esc(a.title) + '</a>', '<a href="/yrke/' + b.slug + '/">' + esc(b.title) + '</a>'],
+    ['KI-eksponering', score(a.exposure), score(b.exposure)],
+    ['Agentrisiko', score(a.agent_autonomy), score(b.agent_autonomy)],
+    ['Tid som kan overtas av KI', da.aut != null ? da.aut + '\u00a0%' : '—', db.aut != null ? db.aut + '\u00a0%' : '—'],
+    ['Tid der KI hjelper', da.aug != null ? da.aug + '\u00a0%' : '—', db.aug != null ? db.aug + '\u00a0%' : '—'],
+    ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
+    ['Median årslønn', a.pay ? num(a.pay) + '\u00a0kr' : '—', b.pay ? num(b.pay) + '\u00a0kr' : '—'],
+    ['Sysselsatte', num(a.jobs), num(b.jobs)],
+    ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
+    ['Kvinner', pct(a.women_share), pct(b.women_share)],
+    ['Vekst siste ti år', a.growth_10y == null ? '—' : (a.growth_10y > 0 ? '+' : '') + Math.round(a.growth_10y * 100) + '\u00a0%', b.growth_10y == null ? '—' : (b.growth_10y > 0 ? '+' : '') + Math.round(b.growth_10y * 100) + '\u00a0%'],
+    ['Største oppgaver', tasks(da), tasks(db)],
+    ['Gjør deg vanskeligere å erstatte', list(da.sk), list(db.sk)]
+  ];
+  out.innerHTML = '<table class="cmp">' + rows.map(function (r, i) {
+    var cell = i === 0 ? 'th' : 'td';
+    return '<tr><th>' + r[0] + '</th><' + cell + '>' + r[1] + '</' + cell + '><' + cell + '>' + r[2] + '</' + cell + '></tr>';
+  }).join('') + '</table>';
+  var url = '?a=' + a.slug + '&b=' + b.slug;
+  if (location.search !== url) history.replaceState(null, '', url);
+  document.title = a.title + ' eller ' + b.title + '? – KI-trusselen';
+}
+Promise.all([fetch('/data.json').then(function (r) { return r.json(); }),
+             fetch('/yrke/details.json').then(function (r) { return r.json(); })]).then(function (res) {
+  data = res[0]; details = res[1];
+  data.forEach(function (d) { bySlug[d.slug] = d; });
+  var dl = document.getElementById('titles');
+  dl.innerHTML = data.slice().sort(function (x, y) { return x.title.localeCompare(y.title, 'nb'); })
+    .map(function (d) { return '<option value="' + esc(d.title) + '">'; }).join('');
+  if (bySlug[params.get('a')]) inA.value = bySlug[params.get('a')].title;
+  if (bySlug[params.get('b')]) inB.value = bySlug[params.get('b')].title;
+  render();
+  (inA.value ? inB : inA).focus();
+});
+[inA, inB].forEach(function (el) { el.addEventListener('change', render); el.addEventListener('input', function () { if (find(el.value) && norm(find(el.value).title) === norm(el.value)) render(); }); });
+</script>
+</body>
+</html>
