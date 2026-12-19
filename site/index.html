@@ -48,6 +48,10 @@ body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
   overflow: hidden;
   height: 100vh;
+  height: 100dvh;
+  /* No double-tap zoom: taps register at once and the page never ends up zoomed */
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
 }
 
 /* ── Sidebar toggle (mobile) ──────────────────────────────── */
@@ -983,7 +987,7 @@ canvas#canvas {
 .start-note a { color: var(--fg2); }
 @media (max-width: 600px) {
   #startOverlay { padding: 12px; align-items: flex-start; }
-  #startCard { padding: 28px 22px 24px; border-radius: 16px; max-height: calc(100vh - 24px); }
+  #startCard { padding: 28px 22px 24px; border-radius: 16px; max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); }
   #startCard h1 { font-size: 27px; }
 }
 
@@ -1344,6 +1348,8 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
 /* ── Mobile ───────────────────────────────────────────── */
 
 @media (max-width: 700px) {
+  /* iOS zooms the page in when an input with text under 16px gets focus */
+  #mobileBar #mobileSearchBox, #searchBox, #startSearch { font-size: 16px; }
   .sidebar-close { display: flex; }
   :root { --sidebar-w: 0px; }
 
@@ -3366,6 +3372,15 @@ function renderStartResults() {
 }
 
 document.getElementById("startSearch").addEventListener("input", renderStartResults);
+// Tapping a result must not blur the input first: on phones that closes the
+// keyboard, the list jumps, and the tap lands beside the link.
+for (const id of ["startResults", "searchResults", "mobileSearchResults"]) {
+  for (const type of ["pointerdown", "mousedown"]) {
+    document.getElementById(id).addEventListener(type, (e) => {
+      if (e.target.closest("a, .sr-item")) e.preventDefault();
+    });
+  }
+}
 document.getElementById("startSearch").addEventListener("keydown", (e) => {
   if (e.key === "Enter") {
     const first = document.querySelector("#startResults a");
