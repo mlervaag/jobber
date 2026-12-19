@@ -3165,30 +3165,41 @@ canvas.addEventListener("wheel", (e) => {
   updateResetBtn();
 }, { passive: false });
 
-// ── Mobile touch: tap, pinch-zoom, two-finger pan ─────────────────────
+// ── Mobile touch: tap, pinch-zoom, one- and two-finger pan ────────────
+// A touch only counts as a tap (open the occupation) when it was a single
+// finger that stayed within TAP_SLOP pixels and was released quickly. Any
+// drag, pinch or long press is navigation, never a selection.
+const TAP_SLOP = 10;
+const TAP_MAX_MS = 450;
 let touches = [];
 let lastPinchDist = 0;
 let lastPinchCx = 0, lastPinchCy = 0;
 let touchStartTime = 0;
 let touchStartX = 0, touchStartY = 0;
+let panX = 0, panY = 0;
 let touchMoved = false;
+let gestureMulti = false;
+
+function touchOnOpenSidebar(x) {
+  const sidebar = document.getElementById("sidebar");
+  return sidebar.classList.contains("open") && x < sidebar.offsetWidth;
+}
 
 canvas.addEventListener("touchstart", (e) => {
-  // Ignore touches that land on the open sidebar (mobile)
-  const sidebar = document.getElementById("sidebar");
-  if (sidebar.classList.contains("open") && e.touches.length > 0) {
-    const tx = e.touches[0].clientX;
-    if (tx < sidebar.offsetWidth) return;
-  }
+  if (e.touches.length > 0 && touchOnOpenSidebar(e.touches[0].clientX)) return;
   touches = Array.from(e.touches);
   if (touches.length === 1) {
+    // A new gesture starts
     touchStartTime = Date.now();
-    touchStartX = touches[0].clientX;
-    touchStartY = touches[0].clientY;
+    touchStartX = panX = touches[0].clientX;
+    touchStartY = panY = touches[0].clientY;
     touchMoved = false;
+    gestureMulti = false;
   }
-  if (touches.length === 2) {
+  if (touches.length >= 2) {
     e.preventDefault();
+    gestureMulti = true;
+    touchMoved = true;
     const dx = touches[1].clientX - touches[0].clientX;
     const dy = touches[1].clientY - touches[0].clientY;
     lastPinchDist = Math.hypot(dx, dy);
@@ -3199,7 +3210,7 @@ canvas.addEventListener("touchstart", (e) => {
 
 canvas.addEventListener("touchmove", (e) => {
   const cur = Array.from(e.touches);
-  if (cur.length === 2) {
+  if (cur.length >= 2) {
     e.preventDefault();
     const dx = cur[1].clientX - cur[0].clientX;
     const dy = cur[1].clientY - cur[0].clientY;
@@ -3208,7 +3219,7 @@ canvas.addEventListener("touchmove", (e) => {
     const cy = (cur[0].clientY + cur[1].clientY) / 2;
 
     if (lastPinchDist > 0) {
-      // Pinch zoom
+      // Pinch zoom around the midpoint between the fingers
       const factor = dist / lastPinchDist;
       const [wx, wy] = screenToWorld(cx, cy);
       const newScale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, viewScale * factor));
@@ -3218,10 +3229,8 @@ canvas.addEventListener("touchmove", (e) => {
       viewScale = newScale;
 
       // Two-finger pan
-      const panDx = cx - lastPinchCx;
-      const panDy = cy - lastPinchCy;
-      viewX -= panDx / viewScale;
-      viewY -= panDy / viewScale;
+      viewX -= (cx - lastPinchCx) / viewScale;
+      viewY -= (cy - lastPinchCy) / viewScale;
 
       clampView();
       draw();
@@ -3230,31 +3239,34 @@ canvas.addEventListener("touchmove", (e) => {
     lastPinchDist = dist;
     lastPinchCx = cx;
     lastPinchCy = cy;
-  } else if (cur.length === 1 && viewScale > 1) {
-    // Single-finger pan when zoomed
-    const dx = cur[0].clientX - touchStartX;
-    const dy = cur[0].clientY - touchStartY;
-    if (Math.abs(dx) > 5 || Math.abs(dy) > 5) touchMoved = true;
+  } else if (cur.length === 1) {
+    const x = cur[0].clientX, y = cur[0].clientY;
+    if (!touchMoved && Math.hypot(x - touchStartX, y - touchStartY) > TAP_SLOP) touchMoved = true;
     if (touchMoved) {
       e.preventDefault();
-      viewX -= (cur[0].clientX - touchStartX) / viewScale;
-      viewY -= (cur[0].clientY - touchStartY) / viewScale;
-      touchStartX = cur[0].clientX;
-      touchStartY = cur[0].clientY;
-      clampView();
-      draw();
+      // One-finger pan (only has an effect when zoomed in)
+      if (viewScale > 1) {
+        viewX -= (x - panX) / viewScale;
+        viewY -= (y - panY) / viewScale;
+        clampView();
+        draw();
+      }
+      panX = x;
+      panY = y;
     }
   }
 }, { passive: false });
 
 canvas.addEventListener("touchend", (e) => {
-  // Ignore if sidebar is open and touch was in sidebar area
-  const sidebar = document.getElementById("sidebar");
-  if (sidebar.classList.contains("open") && touchStartX < sidebar.offsetWidth) return;
+  if (touchOnOpenSidebar(touchStartX)) return;
 
+  // Touches on the canvas are fully handled here; stop the browser from
+  // turning a long press or a drag into a synthetic mouse click.
+  e.preventDefault();
   const remaining = e.touches.length;
-  if (remaining === 0 && !touchMoved && touches.length === 1) {
-    // Single tap — select occupation
+  const isTap = remaining === 0 && !touchMoved && !gestureMulti &&
+    Date.now() - touchStartTime <= TAP_MAX_MS;
+  if (isTap) {
     const hit = hitTest(touchStartX, touchStartY);
     if (!hit) {
       if (pinnedTooltip) unpinTooltip();
@@ -3266,10 +3278,20 @@ canvas.addEventListener("touchend", (e) => {
       if (!hit._isIndustry) syncUrl(hit.slug);
     }
   }
-  if (remaining < 2) {
-    lastPinchDist = 0;
+  if (remaining < 2) lastPinchDist = 0;
+  if (remaining === 1) {
+    // Going from pinch to one finger: continue panning from where that
+    // finger is now instead of jumping back to the gesture's start.
+    panX = e.touches[0].clientX;
+    panY = e.touches[0].clientY;
   }
   touches = Array.from(e.touches);
+}, { passive: false });
+
+canvas.addEventListener("touchcancel", () => {
+  touches = [];
+  lastPinchDist = 0;
+  touchMoved = true;
 });
 
 function resize() {
