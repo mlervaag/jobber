@@ -1,0 +1,501 @@
+{
+  "same": {
+    "renholdsoperatoer": [
+      "renholder",
+      "vaskehjelp",
+      "vasker",
+      "renholdsarbeider",
+      "rengjører"
+    ],
+    "butikkmedarbeider": [
+      "kassemedarbeider",
+      "butikkansatt",
+      "butikkselger",
+      "butikk"
+    ],
+    "personalraadgiver": [
+      "HR",
+      "HR-rådgiver",
+      "HR-konsulent",
+      "HR-medarbeider",
+      "human resources"
+    ],
+    "personalsjef": [
+      "HR-sjef",
+      "HR-leder",
+      "HR-direktør"
+    ],
+    "leder": [
+      "daglig leder",
+      "administrerende direktør",
+      "CEO",
+      "avdelingsleder",
+      "teamleder",
+      "mellomleder"
+    ],
+    "logistikkoperatoer": [
+      "lagerarbeider",
+      "lagermedarbeider",
+      "lageransatt",
+      "truckfører",
+      "terminalarbeider"
+    ],
+    "regnskapsfoerer": [
+      "regnskap",
+      "autorisert regnskapsfører"
+    ],
+    "systemutvikler": [
+      "programmerer",
+      "programvareutvikler",
+      "softwareutvikler",
+      "webutvikler",
+      "utvikler",
+      "backend-utvikler",
+      "frontend-utvikler",
+      "fullstack-utvikler",
+      "app-utvikler"
+    ],
+    "dataviter-data-scientist": [
+      "data scientist",
+      "maskinlæringsingeniør",
+      "dataforsker"
+    ],
+    "laerer": [
+      "skolelærer",
+      "allmennlærer",
+      "kontaktlærer"
+    ],
+    "grunnskolelaerer": [
+      "barneskolelærer",
+      "ungdomsskolelærer"
+    ],
+    "lektor": [
+      "videregåendelærer"
+    ],
+    "barnehagelaerer": [
+      "førskolelærer",
+      "pedagogisk leder"
+    ],
+    "barnehageassistent": [
+      "barnehageansatt",
+      "barnehagemedarbeider"
+    ],
+    "helsefagarbeider": [
+      "hjelpepleier",
+      "omsorgsarbeider"
+    ],
+    "pleiemedarbeider": [
+      "sykepleierassistent",
+      "pleieassistent",
+      "helseassistent",
+      "assistent på sykehjem"
+    ],
+    "hjemmehjelp": [
+      "praktisk bistand"
+    ],
+    "lastebilsjaafoer": [
+      "trailersjåfør",
+      "lastebilfører",
+      "vogntogsjåfør",
+      "langtransportsjåfør"
+    ],
+    "sjaafoer": [
+      "varebilsjåfør",
+      "budbilsjåfør",
+      "budbilfører",
+      "pakkebud"
+    ],
+    "taxisjaafoer": [
+      "drosjesjåfør"
+    ],
+    "bussjaafoer": [
+      "bussfører"
+    ],
+    "trikkefoerer": [
+      "T-banefører"
+    ],
+    "lokomotivfoerer": [
+      "togfører"
+    ],
+    "politibetjent": [
+      "politimann",
+      "politikvinne"
+    ],
+    "vekter": [
+      "sikkerhetsvakt",
+      "vakt",
+      "ordensvakt",
+      "dørvakt",
+      "nattevakt"
+    ],
+    "servitoer": [
+      "kelner"
+    ],
+    "kantinemedarbeider": [
+      "kjøkkenassistent",
+      "kjøkkenhjelp",
+      "kjøkkenmedarbeider",
+      "oppvaskhjelp"
+    ],
+    "kabinpersonale-fly": [
+      "flyvert",
+      "flyvertinne",
+      "kabinansatt"
+    ],
+    "pilot": [
+      "flyger",
+      "flykaptein",
+      "flypilot"
+    ],
+    "bonde": [
+      "gårdbruker"
+    ],
+    "fagoperatoer-akvakultur-fiskeoppdretter": [
+      "oppdretter",
+      "røkter på oppdrettsanlegg"
+    ],
+    "eiendomsmegler": [
+      "boligmegler",
+      "eiendomsmeglerfullmektig"
+    ],
+    "kunderaadgiver-i-bank": [
+      "bankrådgiver",
+      "bankfunksjonær",
+      "bankansatt",
+      "finansiell rådgiver"
+    ],
+    "forsikringsraadgiver": [
+      "forsikringsselger"
+    ],
+    "kundeansvarlig-salg": [
+      "key account manager",
+      "KAM",
+      "account manager",
+      "B2B-selger",
+      "salgskonsulent",
+      "salgsrepresentant"
+    ],
+    "salgsmedarbeider": [
+      "selger"
+    ],
+    "salgssjef": [
+      "salgsleder",
+      "salgsdirektør"
+    ],
+    "oekonomisjef": [
+      "CFO",
+      "regnskapssjef",
+      "økonomidirektør",
+      "økonomiansvarlig",
+      "økonomileder"
+    ],
+    "markedssjef": [
+      "markedsdirektør",
+      "CMO",
+      "markedsleder"
+    ],
+    "markedsfoerer": [
+      "markedskonsulent",
+      "markedskoordinator",
+      "digital markedsfører",
+      "SoMe-ansvarlig"
+    ],
+    "kommunikasjonsraadgiver": [
+      "informasjonsrådgiver",
+      "pressekontakt",
+      "PR-rådgiver",
+      "kommunikasjonskonsulent"
+    ],
+    "service-og-administrasjonsmedarbeider": [
+      "kontormedarbeider",
+      "kontorfullmektig",
+      "administrasjonsmedarbeider",
+      "administrasjonskonsulent",
+      "kontorassistent",
+      "kontor"
+    ],
+    "sekretaer": [
+      "direksjonssekretær",
+      "administrativ assistent"
+    ],
+    "helsesekretaer": [
+      "legesekretær"
+    ],
+    "innkjoeper": [
+      "innkjøpssjef",
+      "innkjøpsansvarlig"
+    ],
+    "it-leder": [
+      "CTO",
+      "IT-sjef",
+      "CIO"
+    ],
+    "it-driftstekniker": [
+      "driftstekniker",
+      "systemadministrator",
+      "sysadmin"
+    ],
+    "ikt-servicemedarbeider": [
+      "IT-support",
+      "helpdesk",
+      "servicedesk",
+      "brukerstøtte"
+    ],
+    "sikkerhetsraadgiver-it": [
+      "IT-sikkerhet",
+      "informasjonssikkerhet",
+      "cybersikkerhet",
+      "CISO",
+      "sikkerhetsanalytiker"
+    ],
+    "produktleder": [
+      "product manager",
+      "produkteier",
+      "product owner"
+    ],
+    "ux-designer": [
+      "brukeropplevelse",
+      "produktdesigner"
+    ],
+    "jurist": [
+      "juridisk rådgiver"
+    ],
+    "allmennlege": [
+      "fastlege"
+    ],
+    "toemrer": [
+      "bygningsarbeider",
+      "bygningssnekker"
+    ],
+    "elektriker": [
+      "montør elektro"
+    ],
+    "roerlegger": [
+      "VVS"
+    ],
+    "bilmekaniker-lette-kjoeretoey": [
+      "bilmekaniker",
+      "mekaniker bil"
+    ],
+    "mur-og-flislegger": [
+      "murer"
+    ],
+    "rektor-skoleleder": [
+      "rektor"
+    ],
+    "undervisningsinspektoer": [
+      "assisterende rektor"
+    ],
+    "skolefritidsleder-sfo": [
+      "SFO"
+    ],
+    "aktivitoer": [
+      "aktivitetsleder"
+    ],
+    "revisor": [
+      "revisorassistent"
+    ],
+    "postbud": [
+      "postmann"
+    ],
+    "hotellmedarbeider": [
+      "stuepike",
+      "romrengjører"
+    ],
+    "gr-nder": [
+      "bedriftseier",
+      "selvstendig næringsdrivende"
+    ],
+    "prosjektleder": [
+      "prosjektkoordinator",
+      "prosjektmedarbeider"
+    ],
+    "lege": [
+      "sykehuslege",
+      "overlege",
+      "turnuslege",
+      "assistentlege"
+    ],
+    "arbeidsleder-bygg-og-anlegg": [
+      "byggeleder",
+      "anleggsleder",
+      "bas",
+      "formann"
+    ],
+    "hjelpearbeider-innen-bygg-og-anlegg": [
+      "byggearbeider",
+      "hjelpearbeider"
+    ],
+    "hjelpearbeider-innen-industri-og-produksjon": [
+      "fabrikkarbeider",
+      "produksjonsmedarbeider",
+      "produksjonsarbeider",
+      "pakkemedarbeider"
+    ],
+    "it-prosjektleder": [
+      "scrum master",
+      "prosjektleder IT",
+      "smidig coach"
+    ],
+    "it-arkitekt": [
+      "løsningsarkitekt",
+      "systemarkitekt"
+    ],
+    "devops-ingenioer": [
+      "skyingeniør",
+      "plattformingeniør"
+    ],
+    "personlig-assistent": [
+      "BPA",
+      "brukerstyrt personlig assistent"
+    ],
+    "statsviter": [
+      "samfunnsviter"
+    ],
+    "politiker": [
+      "ordfører",
+      "stortingsrepresentant"
+    ],
+    "grafisk-designer": [
+      "grafiker"
+    ],
+    "innholdsprodusent": [
+      "SoMe-konsulent",
+      "content manager",
+      "YouTuber"
+    ],
+    "frisoer": [
+      "hårfrisør",
+      "barberer"
+    ],
+    "psykolog": [
+      "psykologspesialist"
+    ],
+    "byggdrifter": [
+      "vaktmester",
+      "driftstekniker bygg"
+    ],
+    "veterinaer": [
+      "dyrlege"
+    ],
+    "tannhelsesekretaer": [
+      "tannlegeassistent"
+    ],
+    "butikksjef": [
+      "butikkleder",
+      "varehussjef"
+    ]
+  },
+  "nearest": {
+    "oekonom": [
+      "controller",
+      "business controller",
+      "økonomimedarbeider",
+      "økonomirådgiver"
+    ],
+    "regnskapsfoerer": [
+      "regnskapsmedarbeider",
+      "regnskapskonsulent",
+      "lønnsmedarbeider",
+      "lønningskonsulent",
+      "fakturamedarbeider",
+      "bokholder",
+      "lønningsmedarbeider"
+    ],
+    "service-og-administrasjonsmedarbeider": [
+      "sentralbordmedarbeider",
+      "telefonist",
+      "arkivassistent"
+    ],
+    "supportkonsulent": [
+      "kundebehandler",
+      "kundeservicemedarbeider",
+      "kundeservice",
+      "kundekonsulent",
+      "callsenter"
+    ],
+    "personalraadgiver": [
+      "rekrutterer",
+      "rekrutteringskonsulent",
+      "headhunter"
+    ],
+    "konsulent": [
+      "rådgiver",
+      "managementkonsulent",
+      "bedriftsrådgiver"
+    ],
+    "dataviter-data-scientist": [
+      "dataanalytiker",
+      "data engineer",
+      "BI-konsulent",
+      "analytiker"
+    ],
+    "finansanalytiker": [
+      "aksjeanalytiker",
+      "porteføljeforvalter"
+    ],
+    "barista": [
+      "kafémedarbeider",
+      "gatekjøkkenmedarbeider"
+    ],
+    "ansatt-i-forsvaret": [
+      "soldat",
+      "offiser",
+      "befal"
+    ],
+    "sosionom": [
+      "sosialarbeider",
+      "NAV-veileder",
+      "sosialkonsulent"
+    ],
+    "arkivar": [
+      "arkivmedarbeider"
+    ],
+    "bibliotekar": [
+      "bibliotekmedarbeider"
+    ],
+    "laerer": [
+      "lærervikar",
+      "vikar"
+    ],
+    "barnehageassistent": [
+      "barnepasser",
+      "dagmamma"
+    ],
+    "systemutvikler": [
+      "testleder",
+      "softwaretester",
+      "QA-ingeniør"
+    ],
+    "elektroreparatoer": [
+      "servicetekniker",
+      "servicemontør"
+    ],
+    "logistikkoperatoer": [
+      "varemottaker",
+      "plukker"
+    ],
+    "interaksjonsdesigner": [
+      "tjenestedesigner"
+    ],
+    "kommunikasjonsraadgiver": [
+      "samfunnskontakt"
+    ],
+    "saksbehandler": [
+      "fagkonsulent",
+      "skadebehandler"
+    ],
+    "forsikringsraadgiver": [
+      "forsikringsagent"
+    ],
+    "kjoekkensjef": [
+      "restaurantsjef",
+      "restauranteier",
+      "sous chef"
+    ],
+    "butikkmedarbeider": [
+      "bensinstasjonsmedarbeider",
+      "kioskmedarbeider"
+    ]
+  }
+}

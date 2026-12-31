@@ -42,7 +42,7 @@ KI kan endre arbeidsoppgavene, ikke om jobben forsvinner. Lønn og sysselsetting
 </main>
 <script>
 var params = new URLSearchParams(location.search);
-var data = [], details = {}, bySlug = {};
+var data = [], details = {}, bySlug = {}, aliases = [];
 var inA = document.getElementById('a'), inB = document.getElementById('b'), out = document.getElementById('out');
 function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
 function find(q) {
@@ -50,6 +50,8 @@ function find(q) {
   if (!q) return null;
   var exact = data.find(function (d) { return norm(d.title) === q; });
   if (exact) return exact;
+  var alias = aliases.find(function (a) { return norm(a[0]) === q; });
+  if (alias) return bySlug[alias[1]];
   return data.find(function (d) { return norm(d.title).indexOf(q) === 0; }) ||
          data.find(function (d) { return norm(d.title).indexOf(q) !== -1; }) || null;
 }
@@ -96,8 +98,9 @@ function render() {
   document.title = a.title + ' eller ' + b.title + '? – KI-trusselen';
 }
 Promise.all([fetch('/data.json').then(function (r) { return r.json(); }),
-             fetch('/yrke/details.json').then(function (r) { return r.json(); })]).then(function (res) {
-  data = res[0]; details = res[1];
+             fetch('/yrke/details.json').then(function (r) { return r.json(); }),
+             fetch('/aliases.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })]).then(function (res) {
+  data = res[0]; details = res[1]; aliases = res[2];
   data.forEach(function (d) { bySlug[d.slug] = d; });
   var dl = document.getElementById('titles');
   dl.innerHTML = data.slice().sort(function (x, y) { return x.title.localeCompare(y.title, 'nb'); })
