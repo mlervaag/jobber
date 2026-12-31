@@ -52,6 +52,12 @@ EDUCATION_LEVELS = [
     ("høyere utdanning", "Bachelor"),
 ]
 
+# Occupations where the first matching keyword comes from the text about further
+# education, not from the requirement for the occupation itself.
+EDUCATION_OVERRIDES = {
+    "helsesekretaer": "Videregående",  # 3-year upper secondary + authorisation
+}
+
 
 # Manual category overrides for occupations without STYRK-08 codes.
 # These 46 occupations from utdanning.no lack STYRK codes entirely,
@@ -177,7 +183,7 @@ def main():
         if not category:
             category = CATEGORY_OVERRIDES.get(occ.get("slug", ""), "")
 
-        education = classify_education(occ.get("education", ""))
+        education = EDUCATION_OVERRIDES.get(occ["slug"]) or classify_education(occ.get("education", ""))
 
         occ_matches.append({
             "occ": occ,
