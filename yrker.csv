@@ -3,18 +3,18 @@ AFIS-fullmektig,afis-fullmektig,Kontoryrker,4323,662760,552960,760440,2362,Trans
 Adjunkt,adjunkt,Akademiske yrker,2341,705000,656520,755160,20101,Grunnskolelærere,80404,4,Bachelor,https://utdanning.no/yrker/beskrivelse/adjunkt
 Advokat,advokat,Akademiske yrker,2611,969960,779400,1272720,11520,Jurister og advokater,11520,1,Master,https://utdanning.no/yrker/beskrivelse/advokat
 Advokatassistent,advokatassistent,Høyskoleyrker,3342,659160,583560,757920,751,Advokatsekretær,751,1,,https://utdanning.no/yrker/beskrivelse/advokatassistent
-Agronom,agronom,Akademiske yrker,2132,741960,641160,835920,593,Sivilagronomer mv.,593,1,Bachelor,https://utdanning.no/yrker/beskrivelse/agronom
+Agronom,agronom,Akademiske yrker,2132,741960,641160,835920,593,Sivilagronomer mv.,593,1,Videregående,https://utdanning.no/yrker/beskrivelse/agronom
 Aksjemegler,aksjemegler,Høyskoleyrker,3311,1064160,808440,1489800,5211,Finansmeglere,5211,1,Master,https://utdanning.no/yrker/beskrivelse/aksjemegler
 Aktivitør,aktivitoer,Salgs- og serviceyrker,5321,617160,550320,664560,31415,Helsefagarbeidere,94246,3,,https://utdanning.no/yrker/beskrivelse/aktivitor
 Aktuar,aktuar,Akademiske yrker,2120,796800,689760,956160,586,"Matematikere, statistikere mv.",1759,3,,https://utdanning.no/yrker/beskrivelse/aktuar
 Akupunktør,akupunktoer,Høyskoleyrker,3230,660000,529200,785520,41,Yrker innen alternativ medisin,206,5,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/akupunktor
 Allmennlege,allmennlege,Akademiske yrker,2211,996960,785040,1344240,3734,Allmennpraktiserende leger,7468,2,Master,https://utdanning.no/yrker/beskrivelse/allmennlege
-Aluminiumskonstruktør,aluminiumskonstruktoer,Håndverkere,7214,587400,537000,648600,1873,Platearbeidere,3746,2,Bachelor,https://utdanning.no/yrker/beskrivelse/aluminiumskonstruktor
+Aluminiumskonstruktør,aluminiumskonstruktoer,Håndverkere,7214,587400,537000,648600,1873,Platearbeidere,3746,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/aluminiumskonstruktor
 Ambassadør,ambassadoer,Ledere,1112,1434240,1128360,1847160,984,Toppledere i offentlig administrasjon,984,1,Master,https://utdanning.no/yrker/beskrivelse/ambassador
-Ambulansearbeider,ambulansearbeider,Høyskoleyrker,3258,711120,629160,774120,5604,Ambulansepersonell,5604,1,Bachelor,https://utdanning.no/yrker/beskrivelse/ambulansearbeider
+Ambulansearbeider,ambulansearbeider,Høyskoleyrker,3258,711120,629160,774120,5604,Ambulansepersonell,5604,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/ambulansearbeider
 Anestesilege,anestesilege,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/anestesilege
 Anestesisykepleier,anestesisykepleier,Akademiske yrker,2221,765720,698160,840360,3275,Spesialsykepleiere,29478,9,Master,https://utdanning.no/yrker/beskrivelse/anestesisykepleier
-Animatør,animatoer,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/animator
+Animatør,animatoer,Akademiske yrker,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/animator
 Anleggsgartner,anleggsgartner,"Bønder, fiskere mv.",6113,526320,407280,595560,2536,Gartnere,5073,2,,https://utdanning.no/yrker/beskrivelse/anleggsgartner
 Anleggsmaskinfører,anleggsmaskinfoerer,"Prosess- og maskinoperatører, transportarbeidere mv.",8342,618120,561000,690240,3264,Anleggsmaskinførere,19581,6,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/anleggsmaskinforer
 Anleggsmaskinmekaniker,anleggsmaskinmekaniker,Håndverkere,7233,642480,562200,741600,4339,Anleggsmaskin- og industrimekanikere,21695,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/anleggsmaskinmekaniker
@@ -42,7 +42,7 @@ Audiopedagog,audiopedagog,Akademiske yrker,2352,679320,643440,727560,1462,Spesia
 Automatiker,automatiker,Håndverkere,7412,720960,586320,909960,774,Automatikere,6189,8,,https://utdanning.no/yrker/beskrivelse/automatiker
 Avioniker,avioniker,Håndverkere,7232,789720,668160,990120,193,Mekanikere innen flytekniske fag,1159,6,,https://utdanning.no/yrker/beskrivelse/avioniker
 Avisbud,avisbud,"Renholdere, hjelpearbeidere mv.",9621,471120,364680,539640,3217,Bud mv.,3217,1,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/avisbud
-Avløser,avloeser,"Bønder, fiskere mv.",6121,457920,379920,557760,1594,Melke- og husdyrprodusenter,3187,2,Bachelor,https://utdanning.no/yrker/beskrivelse/avloser
+Avløser,avloeser,"Bønder, fiskere mv.",6121,457920,379920,557760,1594,Melke- og husdyrprodusenter,3187,2,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/avloser
 Badevakt,badevakt,Salgs- og serviceyrker,5419,508080,450240,574680,1580,Andre sikkerhetsarbeidere,3160,2,,https://utdanning.no/yrker/beskrivelse/badevakt
 Baker,baker,Håndverkere,7512,509880,462120,584520,766,"Bakere, konditorer mv.",1531,2,,https://utdanning.no/yrker/beskrivelse/baker
 Banemontør,banemontoer,"Prosess- og maskinoperatører, transportarbeidere mv.",8342,618120,561000,690240,3264,Anleggsmaskinførere,19581,6,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/banemontor
@@ -118,15 +118,15 @@ Dirigent,dirigent,Akademiske yrker,2652,740520,630240,808320,380,"Dirigenter, ko
 Dommer,dommer,Akademiske yrker,2612,1421640,1017120,1492440,857,Dommere,857,1,Master,https://utdanning.no/yrker/beskrivelse/dommer
 Dramaturg,dramaturg,Akademiske yrker,2654,750000,624000,900000,642,Regissører,1284,2,Bachelor,https://utdanning.no/yrker/beskrivelse/dramaturg
 Driftsoperatør i idrettsanlegg,driftsoperatoer-i-idrettsanlegg,Salgs- og serviceyrker,5153,578280,525000,660480,7129,Vaktmestre,21386,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/driftsoperator_i_idrettsanlegg
-Droneoperatør,droneoperatoer,Høyskoleyrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/droneoperator
+Droneoperatør,droneoperatoer,Høyskoleyrker,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/droneoperator
 Duojár,duoj-r,Håndverkere,7318,495720,436320,547560,102,"Vevere, strikkere mv. (innen husflidsproduksjon)",406,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/duojar
-Dykker,dykker,Håndverkere,7541,699000,609840,780960,541,Yrkesdykkere,541,1,Bachelor,https://utdanning.no/yrker/beskrivelse/dykker
+Dykker,dykker,Håndverkere,7541,699000,609840,780960,541,Yrkesdykkere,541,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/dykker
 Dyrefagarbeider,dyrefagarbeider,Salgs- og serviceyrker,5164,440040,379920,506040,354,Dyrepassere og - trenere mv.,1062,3,,https://utdanning.no/yrker/beskrivelse/dyrefagarbeider
 Dyrepasser,dyrepasser,Salgs- og serviceyrker,5164,440040,379920,506040,354,Dyrepassere og - trenere mv.,1062,3,Videregående,https://utdanning.no/yrker/beskrivelse/dyrepasser
 Dyrepleier,dyrepleier,Høyskoleyrker,3240,507480,448560,573960,1106,Dyrepleiere,1106,1,,https://utdanning.no/yrker/beskrivelse/dyrepleier
-E-sportsutøver,e-sportsutoever,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/e-sportsutover
+E-sportsutøver,e-sportsutoever,Akademiske yrker,,,,,,,,,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/e-sportsutover
 Eiendomsmegler,eiendomsmegler,Høyskoleyrker,3334,865080,645360,1227240,6983,Eiendomsmeglere og - forvaltere,6983,1,Bachelor,https://utdanning.no/yrker/beskrivelse/eiendomsmegler
-Eksponeringsdesigner,eksponeringsdesigner,Høyskoleyrker,3432,574800,524040,691320,534,Interiørdesignere og dekoratører,1602,3,Bachelor,https://utdanning.no/yrker/beskrivelse/eksponeringsdesigner
+Eksponeringsdesigner,eksponeringsdesigner,Høyskoleyrker,3432,574800,524040,691320,534,Interiørdesignere og dekoratører,1602,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/eksponeringsdesigner
 Elektriker,elektriker,Håndverkere,7411,659160,580680,738480,10709,Elektrikere,32126,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/elektriker
 Elektrofagarbeider,elektrofagarbeider,Håndverkere,7411,659160,580680,738480,10709,Elektrikere,32126,3,Videregående,https://utdanning.no/yrker/beskrivelse/elektrofagarbeider
 Elektroingeniør,elektroingenioer,Akademiske yrker,2152,999960,824040,1219200,4569,Sivilingeniører (elektronikk),4569,1,,https://utdanning.no/yrker/beskrivelse/elektroingenior
@@ -138,7 +138,7 @@ Ernæringskokk,ernaeringskokk,Salgs- og serviceyrker,5120,499320,448920,571680,1
 Etterforsker,etterforsker,Høyskoleyrker,3355,767040,673680,858600,4046,Politibetjenter mv.,12137,3,Bachelor,https://utdanning.no/yrker/beskrivelse/etterforsker
 Eurytmist,eurytmist,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/eurytmist
 FU-operatør,fu-operatoer,"Prosess- og maskinoperatører, transportarbeidere mv.",8113,962160,841920,1100640,1522,Operatører innen boring mv.,13699,9,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fu-operator
-"Fabrikksjef, fiske",fabrikksjef-fiske,Ledere,1321,999960,800040,1278360,12518,Ledere av industriproduksjon mv.,12518,1,Bachelor,https://utdanning.no/yrker/beskrivelse/fabrikksjef_fiske
+"Fabrikksjef, fiske",fabrikksjef-fiske,Ledere,1321,999960,800040,1278360,12518,Ledere av industriproduksjon mv.,12518,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fabrikksjef_fiske
 Fagarbeider industriell matproduksjon,fagarbeider-industriell-matproduksjon,"Prosess- og maskinoperatører, transportarbeidere mv.",8160,521760,472680,598680,8485,Operatører innen næringsmiddelproduksjon,25455,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fagarbeider_industriell_matproduksjon
 Fagarbeider sjømatproduksjon,fagarbeider-sjoematproduksjon,"Prosess- og maskinoperatører, transportarbeidere mv.",8160,521760,472680,598680,8485,Operatører innen næringsmiddelproduksjon,25455,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fagarbeider_sjomatproduksjon
 Fagoperatør akvakultur (fiskeoppdretter),fagoperatoer-akvakultur-fiskeoppdretter,"Bønder, fiskere mv.",6221,711240,607320,806880,2615,Havbruksarbeidere,7846,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fagoperator_akvakultur_fiskeoppdretter
@@ -165,7 +165,7 @@ Filosof,filosof,Akademiske yrker,2633,700560,654720,797400,52,"Rådgivere/forske
 Finansanalytiker,finansanalytiker,Akademiske yrker,2412,896160,745440,1137960,3251,Finans- og investeringsrådgivere,9752,3,Master,https://utdanning.no/yrker/beskrivelse/finansanalytiker
 Finmekaniker,finmekaniker,Håndverkere,7311,665160,570960,927240,107,Presisjonsinstrumentmakere og -reparatører,534,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/finmekaniker
 Fiskehelsebiolog,fiskehelsebiolog,"Bønder, fiskere mv.",6221,711240,607320,806880,2615,Havbruksarbeidere,7846,3,Master,https://utdanning.no/yrker/beskrivelse/fiskehelsebiolog
-Fisker,fisker,"Bønder, fiskere mv.",6222,582000,420000,726960,143,Fiskere,429,3,Bachelor,https://utdanning.no/yrker/beskrivelse/fisker
+Fisker,fisker,"Bønder, fiskere mv.",6222,582000,420000,726960,143,Fiskere,429,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fisker
 Fjell- og bergverksarbeider,fjell-og-bergverksarbeider,"Prosess- og maskinoperatører, transportarbeidere mv.",8111,666840,600960,808320,649,Bergfagarbeidere,649,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/fjell-_og_bergverksarbeider
 Flygeleder,flygeleder,Høyskoleyrker,3154,1462920,965400,1749360,520,Flygeledere,520,1,Videregående,https://utdanning.no/yrker/beskrivelse/flygeleder
 Flyinstruktør,flyinstruktoer,Høyskoleyrker,3153,1421280,878760,1864200,906,Flygere,1813,2,,https://utdanning.no/yrker/beskrivelse/flyinstruktor
@@ -206,7 +206,7 @@ Gjenvinningsoperatør,gjenvinningsoperatoer,"Renholdere, hjelpearbeidere mv.",96
 Gjørtler,gjoertler,Håndverkere,7211,558840,520440,616320,134,Støpere,268,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/gjortler
 Glassblåser,glassblaaser,Håndverkere,7315,575160,,,68,Glasshåndverkere,68,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/glassblaser
 Glassfagarbeider,glassfagarbeider,Håndverkere,7125,565440,511200,629520,585,Glassarbeidere,1170,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/glassfagarbeider
-Grafisk designer,grafisk-designer,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Master,https://utdanning.no/yrker/beskrivelse/grafisk_designer
+Grafisk designer,grafisk-designer,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/grafisk_designer
 Gravferdskonsulent,gravferdskonsulent,Salgs- og serviceyrker,5163,633480,567840,719760,974,Begravelsesbyrå- og krematoriearbeidere,974,1,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/gravferdskonsulent
 Gravør,gravoer,Håndverkere,7313,576000,500040,649080,71,"Gull- og sølvsmeder, gravører mv.",353,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/gravor
 Grunnskolelærer,grunnskolelaerer,Akademiske yrker,2341,705000,656520,755160,20101,Grunnskolelærere,80404,4,Master,https://utdanning.no/yrker/beskrivelse/grunnskolelaerer
@@ -242,7 +242,7 @@ Hydrolog,hydrolog,Akademiske yrker,2114,1127880,862560,1515000,553,Geologer og g
 Håndbokbinder,haandbokbinder,Håndverkere,7323,517320,467640,552480,207,Innbindere mv.,207,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/handbokbinder
 Håndvever,haandvever,Håndverkere,7318,495720,436320,547560,102,"Vevere, strikkere mv. (innen husflidsproduksjon)",406,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/handvever
 IKT-servicemedarbeider,ikt-servicemedarbeider,Høyskoleyrker,3512,693600,577200,856320,1657,"Brukerstøtte, IKT",4971,3,,https://utdanning.no/yrker/beskrivelse/ikt-servicemedarbeider
-IT-administrator,it-administrator,Akademiske yrker,2522,794880,680280,1006080,790,Systemadministratorer,1580,2,Bachelor,https://utdanning.no/yrker/beskrivelse/it-administrator
+IT-administrator,it-administrator,Akademiske yrker,2522,794880,680280,1006080,790,Systemadministratorer,1580,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/it-administrator
 IT-arkitekt,it-arkitekt,Akademiske yrker,2511,915960,770760,1096680,11081,Systemanalytikere/-arkitekter,33243,3,,https://utdanning.no/yrker/beskrivelse/it-arkitekt
 IT-driftstekniker,it-driftstekniker,Høyskoleyrker,3511,776160,642360,954960,16135,"Driftsteknikere, IKT",16135,1,,https://utdanning.no/yrker/beskrivelse/it-driftstekniker
 IT-konsulent,it-konsulent,Høyskoleyrker,3512,693600,577200,856320,1657,"Brukerstøtte, IKT",4971,3,,https://utdanning.no/yrker/beskrivelse/it-konsulent
@@ -251,7 +251,7 @@ IT-prosjektleder,it-prosjektleder,Akademiske yrker,2522,794880,680280,1006080,79
 IT-utvikler (fagbrev),it-utvikler-fagbrev,Akademiske yrker,2513,750000,609960,937560,378,Nett- og multimediautviklere,755,2,,https://utdanning.no/yrker/beskrivelse/it-utvikler_fagbrev
 Idrettskonsulent,idrettskonsulent,Høyskoleyrker,3359,630480,577560,701880,3172,Andre yrker innen offentlig forvaltning,6345,2,Bachelor,https://utdanning.no/yrker/beskrivelse/idrettskonsulent
 Idrettstrener,idrettstrener,Høyskoleyrker,3422,564000,457200,692640,1407,Trenere og idrettsdommere,7033,5,Bachelor,https://utdanning.no/yrker/beskrivelse/idrettstrener
-Idrettsutøver,idrettsutoever,Høyskoleyrker,3421,504360,399960,792000,1084,Idrettsutøvere,2169,2,Bachelor,https://utdanning.no/yrker/beskrivelse/idrettsutover
+Idrettsutøver,idrettsutoever,Høyskoleyrker,3421,504360,399960,792000,1084,Idrettsutøvere,2169,2,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/idrettsutover
 Illustratør,illustratoer,Akademiske yrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse/illustrator
 Indremedisiner,indremedisiner,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/indremedisiner
 Industridesigner,industridesigner,Akademiske yrker,2163,752040,637440,908520,219,Produkt- og klesdesignere,876,4,,https://utdanning.no/yrker/beskrivelse/industridesigner
@@ -271,7 +271,7 @@ Innkjøper,innkjoeper,Høyskoleyrker,3323,786480,660600,970680,7732,Innkjøpere,
 Inspisient,inspisient,Høyskoleyrker,3439,645000,589800,748320,908,Andre yrker innen estetiske fag,1816,2,,https://utdanning.no/yrker/beskrivelse/inspisient
 Instrumentalpedagog,instrumentalpedagog,Akademiske yrker,2354,680160,621960,744840,775,Andre musikklærere,3100,4,Bachelor,https://utdanning.no/yrker/beskrivelse/instrumentalpedagog
 Intensivsykepleier,intensivsykepleier,Akademiske yrker,2221,765720,698160,840360,3275,Spesialsykepleiere,29478,9,Master,https://utdanning.no/yrker/beskrivelse/intensivsykepleier
-Interaksjonsdesigner,interaksjonsdesigner,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Bachelor,https://utdanning.no/yrker/beskrivelse/interaksjonsdesigner
+Interaksjonsdesigner,interaksjonsdesigner,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/interaksjonsdesigner
 Interiørarkitekt,interioerarkitekt,Akademiske yrker,2161,900120,763800,1050000,3134,Sivilarkitekter,6269,2,Master,https://utdanning.no/yrker/beskrivelse/interiorarkitekt
 Interiørkonsulent,interioerkonsulent,Høyskoleyrker,3432,574800,524040,691320,534,Interiørdesignere og dekoratører,1602,3,Bachelor,https://utdanning.no/yrker/beskrivelse/interiorkonsulent
 Isolatør,isolatoer,Håndverkere,7124,572880,526080,626280,886,Isolatører mv.,886,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/isolator
@@ -285,7 +285,7 @@ Kaptein,kaptein,Høyskoleyrker,3152,960000,810840,1118520,1393,Dekksoffiserer og
 Kardiolog,kardiolog,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/kardiolog
 Karriereveileder,karriereveileder,Akademiske yrker,2423,797760,682680,957720,8006,Personal- og karriererådgivere,16012,2,Bachelor,https://utdanning.no/yrker/beskrivelse/karriereveileder
 Kateket,kateket,Akademiske yrker,2636,774000,676680,883920,1097,Geistlige yrker,2194,2,Master,https://utdanning.no/yrker/beskrivelse/kateket
-Keramiker,keramiker,Håndverkere,7314,575160,,,28,Keramikere mv.,28,1,Bachelor,https://utdanning.no/yrker/beskrivelse/keramiker
+Keramiker,keramiker,Håndverkere,7314,575160,,,28,Keramikere mv.,28,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/keramiker
 Kirketjener,kirketjener,Salgs- og serviceyrker,5153,578280,525000,660480,7129,Vaktmestre,21386,3,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/kirketjener
 Kirkeverge,kirkeverge,Ledere,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/kirkeverge
 Kiropraktor,kiropraktor,Akademiske yrker,2269,790800,672360,913800,374,Kiropraktorer mv.,374,1,Master,https://utdanning.no/yrker/beskrivelse/kiropraktor
@@ -316,11 +316,11 @@ Kriminolog,kriminolog,Akademiske yrker,2632,820320,727080,969000,232,"Rådgivere
 Kulde- og varmepumpetekniker,kulde-og-varmepumpetekniker,Håndverkere,7127,681960,540000,781680,1412,Kuldemontører mv.,1412,1,,https://utdanning.no/yrker/beskrivelse/kulde-_og_varmepumpetekniker
 Kulturhistoriker / kulturviter,kulturhistoriker-kulturviter,Akademiske yrker,2633,700560,654720,797400,52,"Rådgivere/forskere, humanistiske fag",259,5,Doktorgrad,https://utdanning.no/yrker/beskrivelse/kulturhistoriker_kulturviter
 Kulturskolelærer,kulturskolelaerer,Akademiske yrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse/kulturskolelaerer
-Kundeansvarlig (salg),kundeansvarlig-salg,Høyskoleyrker,3322,778680,641880,967680,44090,Selgere (engros),44090,1,Bachelor,https://utdanning.no/yrker/beskrivelse/kundeansvarlig_salg
+Kundeansvarlig (salg),kundeansvarlig-salg,Høyskoleyrker,3322,778680,641880,967680,44090,Selgere (engros),44090,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/kundeansvarlig_salg
 Kunderådgiver i bank,kunderaadgiver-i-bank,Høyskoleyrker,3312,757560,650400,925200,14742,Kundebehandlere lån og kreditt,14742,1,Bachelor,https://utdanning.no/yrker/beskrivelse/kunderadgiver_i_bank
 Kunst- og kulturformidler,kunst-og-kulturformidler,Akademiske yrker,2621,672960,599880,755160,268,Arkivarer og kuratorer,1607,6,,https://utdanning.no/yrker/beskrivelse/kunst-_og_kulturformidler
 Kunsthistoriker,kunsthistoriker,Akademiske yrker,2633,700560,654720,797400,52,"Rådgivere/forskere, humanistiske fag",259,5,,https://utdanning.no/yrker/beskrivelse/kunsthistoriker
-Kunsthåndverker,kunsthaandverker,Håndverkere,7319,549000,519120,586200,164,Andre kunsthåndverkere,164,1,Master,https://utdanning.no/yrker/beskrivelse/kunsthandverker
+Kunsthåndverker,kunsthaandverker,Håndverkere,7319,549000,519120,586200,164,Andre kunsthåndverkere,164,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/kunsthandverker
 Kunstner,kunstner,Akademiske yrker,2651,606120,516000,744000,178,"Skulptører, kunstmalere og andre billedkunstnere",356,2,,https://utdanning.no/yrker/beskrivelse/kunstner
 Kurator,kurator,Akademiske yrker,2621,672960,599880,755160,268,Arkivarer og kuratorer,1607,6,Master,https://utdanning.no/yrker/beskrivelse/kurator
 Kurvmaker,kurvmaker,Håndverkere,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/kurvmaker
@@ -328,7 +328,7 @@ Kystskipper,kystskipper,Høyskoleyrker,3152,960000,810840,1118520,1393,Dekksoffi
 Laborant,laborant,Høyskoleyrker,3212,675240,613560,739920,3595,Bioingeniører,7190,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/laborant
 Landbruksdirektør,landbruksdirektoer,Ledere,1311,815280,702000,982080,163,"Ledere i skogbruk, gartnerier mv.",652,4,Bachelor,https://utdanning.no/yrker/beskrivelse/landbruksdirektor
 Landbruksmaskinmekaniker,landbruksmaskinmekaniker,Håndverkere,7233,642480,562200,741600,4339,Anleggsmaskin- og industrimekanikere,21695,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/landbruksmaskinmekaniker
-Landbruksrådgiver,landbruksraadgiver,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/landbruksradgiver
+Landbruksrådgiver,landbruksraadgiver,Akademiske yrker,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/landbruksradgiver
 Landbrukssjef,landbrukssjef,Ledere,1311,815280,702000,982080,163,"Ledere i skogbruk, gartnerier mv.",652,4,Ingen formelle krav,https://utdanning.no/yrker/beskrivelse/landbrukssjef
 Landmåler,landmaaler,Akademiske yrker,2165,765720,699480,849120,858,"Landmålere, kartografer mv.",858,1,Master,https://utdanning.no/yrker/beskrivelse/landmaler
 Landskapsarkitekt,landskapsarkitekt,Akademiske yrker,2162,870000,742560,1014960,933,Landskapsarkitekter,933,1,,https://utdanning.no/yrker/beskrivelse/landskapsarkitekt
@@ -346,8 +346,8 @@ Los,los,Høyskoleyrker,3152,960000,810840,1118520,1393,Dekksoffiserer og loser,6
 Lufthavnbetjent,lufthavnbetjent,Kontoryrker,4323,662760,552960,760440,2362,Transportfunksjonærer,7087,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/lufthavnbetjent
 Lungespesialist,lungespesialist,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/lungespesialist
 Lydkunstner,lydkunstner,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/lydkunstner
-Lydtekniker,lydtekniker,Høyskoleyrker,3521,695040,592680,806040,722,Teknikere innen radio og tv,1444,2,Bachelor,https://utdanning.no/yrker/beskrivelse/lydtekniker
-Lystekniker,lystekniker,Høyskoleyrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/lystekniker
+Lydtekniker,lydtekniker,Høyskoleyrker,3521,695040,592680,806040,722,Teknikere innen radio og tv,1444,2,,https://utdanning.no/yrker/beskrivelse/lydtekniker
+Lystekniker,lystekniker,Høyskoleyrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse/lystekniker
 Låsesmed,laasesmed,Håndverkere,7222,629520,546360,717000,646,"Verktøymaker, låsesmeder mv.",2583,4,,https://utdanning.no/yrker/beskrivelse/lasesmed
 Lærer,laerer,Akademiske yrker,2341,705000,656520,755160,20101,Grunnskolelærere,80404,4,,https://utdanning.no/yrker/beskrivelse/laerer
 Maler,maler,Håndverkere,7131,550800,507240,604080,6545,Malere og byggtapetserere,6545,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/maler
@@ -355,11 +355,11 @@ Manuellterapeut,manuellterapeut,Akademiske yrker,2264,652200,578280,715680,3054,
 Marin bioteknolog,marin-bioteknolog,Akademiske yrker,2131,823680,717600,953400,227,"Biologer, botanikere, zoologer mv.",1819,8,Bachelor,https://utdanning.no/yrker/beskrivelse/marin_bioteknolog
 Marinbiolog,marinbiolog,Akademiske yrker,2131,823680,717600,953400,227,"Biologer, botanikere, zoologer mv.",1819,8,Doktorgrad,https://utdanning.no/yrker/beskrivelse/marinbiolog
 Maritim elektriker,maritim-elektriker,Håndverkere,7412,720960,586320,909960,774,Automatikere,6189,8,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/maritim_elektriker
-Markedsfører,markedsfoerer,Akademiske yrker,2431,729600,621840,880920,9185,Reklame- og markedsføringsrådgivere,9185,1,Bachelor,https://utdanning.no/yrker/beskrivelse/markedsforer
+Markedsfører,markedsfoerer,Akademiske yrker,2431,729600,621840,880920,9185,Reklame- og markedsføringsrådgivere,9185,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/markedsforer
 Markedssjef,markedssjef,Ledere,1222,997560,780000,1248360,930,PR- og informasjonssjefer,1861,2,,https://utdanning.no/yrker/beskrivelse/markedssjef
 Maskiningeniør,maskiningenioer,Høyskoleyrker,3115,785280,679320,927120,8733,Maskiningeniører,8733,1,Master,https://utdanning.no/yrker/beskrivelse/maskiningenior
 Maskinist,maskinist,Høyskoleyrker,3151,975720,828600,1181760,1552,Skipsmaskinister,3105,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/maskinist
-Maskinsjef,maskinsjef,Høyskoleyrker,3151,975720,828600,1181760,1552,Skipsmaskinister,3105,2,Bachelor,https://utdanning.no/yrker/beskrivelse/maskinsjef
+Maskinsjef,maskinsjef,Høyskoleyrker,3151,975720,828600,1181760,1552,Skipsmaskinister,3105,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/maskinsjef
 Maskør og parykkmaker,maskoer-og-parykkmaker,Håndverkere,7531,591000,450360,632280,78,"Skreddere, buntmakere mv.",547,7,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/maskor_og_parykkmaker
 Massasjeterapeut,massasjeterapeut,Salgs- og serviceyrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse/massasjeterapeut
 Matematiker,matematiker,Akademiske yrker,2120,796800,689760,956160,586,"Matematikere, statistikere mv.",1759,3,Master,https://utdanning.no/yrker/beskrivelse/matematiker
@@ -374,7 +374,7 @@ Mekaniker,mekaniker,Håndverkere,7412,720960,586320,909960,774,Automatikere,6189
 Menighetspedagog,menighetspedagog,Høyskoleyrker,3413,613320,543000,690480,708,Religiøse yrker,2830,4,Bachelor,https://utdanning.no/yrker/beskrivelse/menighetspedagog
 Meteorolog,meteorolog,Akademiske yrker,2112,800280,726840,874920,298,Meteorologer,298,1,Master,https://utdanning.no/yrker/beskrivelse/meteorolog
 Mikrobiolog,mikrobiolog,Akademiske yrker,2131,823680,717600,953400,227,"Biologer, botanikere, zoologer mv.",1819,8,Bachelor,https://utdanning.no/yrker/beskrivelse/mikrobiolog
-Miljøarbeider,miljoearbeider,Høyskoleyrker,3412,632160,583320,691440,8232,Miljøarbeidere innen sosiale fagfelt,16464,2,Bachelor,https://utdanning.no/yrker/beskrivelse/miljoarbeider
+Miljøarbeider,miljoearbeider,Høyskoleyrker,3412,632160,583320,691440,8232,Miljøarbeidere innen sosiale fagfelt,16464,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/miljoarbeider
 Miljørådgiver,miljoeraadgiver,Akademiske yrker,2133,797160,685680,982560,566,Miljøvernrådgivere,1131,2,,https://utdanning.no/yrker/beskrivelse/miljoradgiver
 Miljøterapeut,miljoeterapeut,Salgs- og serviceyrker,5321,617160,550320,664560,31415,Helsefagarbeidere,94246,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/miljoterapeut
 Misjonær,misjonaer,Høyskoleyrker,3413,613320,543000,690480,708,Religiøse yrker,2830,4,Master,https://utdanning.no/yrker/beskrivelse/misjonaer
@@ -397,7 +397,7 @@ Naprapat,naprapat,Høyskoleyrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse
 Naturforvalter,naturforvalter,Akademiske yrker,2133,797160,685680,982560,566,Miljøvernrådgivere,1131,2,,https://utdanning.no/yrker/beskrivelse/naturforvalter
 Nautisk instrumentmaker,nautisk-instrumentmaker,Håndverkere,7311,665160,570960,927240,107,Presisjonsinstrumentmakere og -reparatører,534,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/nautisk_instrumentmaker
 Negledesigner,negledesigner,Salgs- og serviceyrker,5142,471960,390120,584520,485,Kosmetologer mv.,2911,6,,https://utdanning.no/yrker/beskrivelse/negledesigner
-Nettverkstekniker,nettverkstekniker,Høyskoleyrker,3513,857880,690000,1027800,396,"Nettverks- og systemteknikere, IKT",791,2,Bachelor,https://utdanning.no/yrker/beskrivelse/nettverkstekniker
+Nettverkstekniker,nettverkstekniker,Høyskoleyrker,3513,857880,690000,1027800,396,"Nettverks- og systemteknikere, IKT",791,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/nettverkstekniker
 Nevrolog,nevrolog,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/nevrolog
 Nevrosykepleier,nevrosykepleier,Akademiske yrker,2221,765720,698160,840360,3275,Spesialsykepleiere,29478,9,Bachelor,https://utdanning.no/yrker/beskrivelse/nevrosykepleier
 Nukleærmedisiner,nukleaermedisiner,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/nukleaermedisiner
@@ -428,7 +428,7 @@ Personlig assistent,personlig-assistent,Salgs- og serviceyrker,5169,501600,43704
 Personlig trener,personlig-trener,Høyskoleyrker,3423,530040,428640,642960,2208,Sports- og aktivitetsinstruktører,4417,2,Bachelor,https://utdanning.no/yrker/beskrivelse/personlig_trener
 Petroleumsingeniør,petroleumsingenioer,Akademiske yrker,2146,1182000,950400,1431720,5788,"Sivilingeniører (geofag, petro-leumsteknologi, metallurgi mv.)",11576,2,Master,https://utdanning.no/yrker/beskrivelse/petroleumsingenior
 Pianostemmer,pianostemmer,Håndverkere,7312,575160,,,64,Musikkinstrumentmakere og -stemmere,64,1,Bachelor,https://utdanning.no/yrker/beskrivelse/pianostemmer
-Pilot,pilot,Høyskoleyrker,3153,1421280,878760,1864200,906,Flygere,1813,2,Bachelor,https://utdanning.no/yrker/beskrivelse/pilot
+Pilot,pilot,Høyskoleyrker,3153,1421280,878760,1864200,906,Flygere,1813,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/pilot
 Planteinspektør,planteinspektoer,Høyskoleyrker,3257,829800,703800,1080000,1381,Helse- og miljøkontrollører,5524,4,Bachelor,https://utdanning.no/yrker/beskrivelse/planteinspektor
 Planteviter,planteviter,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/planteviter
 Platearbeider,platearbeider,Håndverkere,7214,587400,537000,648600,1873,Platearbeidere,3746,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/platearbeider
@@ -476,7 +476,7 @@ Rørlegger,roerlegger,Håndverkere,7126,645000,566760,710160,4421,Rørleggere og
 Røykdykker,roeykdykker,Salgs- og serviceyrker,5411,726120,667320,791400,1938,Brannkonstabler,3876,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/roykdykker
 Saksbehandler,saksbehandler,Høyskoleyrker,3359,630480,577560,701880,3172,Andre yrker innen offentlig forvaltning,6345,2,,https://utdanning.no/yrker/beskrivelse/saksbehandler
 Salgsmedarbeider,salgsmedarbeider,Salgs- og serviceyrker,5223,504240,410760,542880,40647,Butikkmedarbeidere,162588,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/salgsmedarbeider
-Salgssjef,salgssjef,Ledere,1221,1070040,874320,1346760,15949,Salgs- og markedssjefer,15949,1,Bachelor,https://utdanning.no/yrker/beskrivelse/salgssjef
+Salgssjef,salgssjef,Ledere,1221,1070040,874320,1346760,15949,Salgs- og markedssjefer,15949,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/salgssjef
 Salmaker,salmaker,Håndverkere,7534,558240,502680,605520,74,Møbeltapetserere mv.,297,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/salmaker
 Samfunnsgeograf,samfunnsgeograf,Akademiske yrker,2632,820320,727080,969000,232,"Rådgivere/forskere, samfunnsvitenskap",1161,5,,https://utdanning.no/yrker/beskrivelse/samfunnsgeograf
 Samfunnsmedisiner,samfunnsmedisiner,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/samfunnsmedisiner
@@ -486,7 +486,7 @@ Sanger,sanger,Akademiske yrker,2652,740520,630240,808320,380,"Dirigenter, kompon
 Sangpedagog,sangpedagog,Akademiske yrker,2354,680160,621960,744840,775,Andre musikklærere,3100,4,Bachelor,https://utdanning.no/yrker/beskrivelse/sangpedagog
 Scenograf,scenograf,Høyskoleyrker,3439,645000,589800,748320,908,Andre yrker innen estetiske fag,1816,2,,https://utdanning.no/yrker/beskrivelse/scenograf
 Seilmaker,seilmaker,Håndverkere,7531,591000,450360,632280,78,"Skreddere, buntmakere mv.",547,7,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/seilmaker
-Sekretær,sekretaer,Kontoryrker,4110,593160,533280,691080,26668,Kontormedarbeidere,53335,2,Bachelor,https://utdanning.no/yrker/beskrivelse/sekretaer
+Sekretær,sekretaer,Kontoryrker,4110,593160,533280,691080,26668,Kontormedarbeidere,53335,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/sekretaer
 Serigraf,serigraf,Håndverkere,7322,560760,494280,672240,1024,Trykkere,1024,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/serigraf
 Service- og administrasjonsmedarbeider,service-og-administrasjonsmedarbeider,Kontoryrker,4110,593160,533280,691080,26668,Kontormedarbeidere,53335,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/service-_og_administrasjonsmedarbeider
 Servitør,servitoer,Salgs- og serviceyrker,5131,448200,409200,494280,5704,Servitører,22815,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/servitor
@@ -498,7 +498,7 @@ Siviløkonom,siviloekonom,Høyskoleyrker,3313,738000,639360,871320,9758,Regnskap
 Sjåfør,sjaafoer,"Prosess- og maskinoperatører, transportarbeidere mv.",8322,498840,446160,565320,4998,"Bil-, drosje- og varebilførere",14995,3,,https://utdanning.no/yrker/beskrivelse/sjafor
 Sjømathandler,sjoemathandler,Håndverkere,7511,535800,469800,629160,381,"Slaktere, fiskehandlere mv.",1904,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/sjomathandler
 Skadedyrbekjemper,skadedyrbekjemper,Håndverkere,7544,555600,499320,647280,435,Desinfeksjonsarbeidere og skadedyrbekjempere,435,1,,https://utdanning.no/yrker/beskrivelse/skadedyrbekjemper
-Skipper på fiskefartøy,skipper-paa-fiskefartoey,"Bønder, fiskere mv.",6222,582000,420000,726960,143,Fiskere,429,3,Bachelor,https://utdanning.no/yrker/beskrivelse/skipper_pa_fiskefartoy
+Skipper på fiskefartøy,skipper-paa-fiskefartoey,"Bønder, fiskere mv.",6222,582000,420000,726960,143,Fiskere,429,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/skipper_pa_fiskefartoy
 Skipsmegler,skipsmegler,Høyskoleyrker,3324,1260000,877800,1985400,750,Handels- og skipsmeglere,750,1,,https://utdanning.no/yrker/beskrivelse/skipsmegler
 Skipsmotormekaniker,skipsmotormekaniker,"Prosess- og maskinoperatører, transportarbeidere mv.",8350,707280,563640,801600,2976,Dekks- og maskinmannskap (skip),5951,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/skipsmotormekaniker
 Skofagoperatør,skofagoperatoer,Håndverkere,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/skofagoperator
@@ -509,7 +509,7 @@ Skoleassistent,skoleassistent,Salgs- og serviceyrker,5311,499320,452160,537960,3
 Skolefritidsleder (SFO),skolefritidsleder-sfo,Akademiske yrker,2342,642600,578520,669360,17156,Førskole-/barnehagelærere,34312,2,Bachelor,https://utdanning.no/yrker/beskrivelse/skolefritidsleder_sfo
 Skomaker,skomaker,Håndverkere,7536,572640,,,44,Skomakere,44,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/skomaker
 Skriftgransker,skriftgransker,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/skriftgransker
-Skuespiller,skuespiller,Akademiske yrker,2655,646080,592440,702240,576,Skuespillere,576,1,Bachelor,https://utdanning.no/yrker/beskrivelse/skuespiller
+Skuespiller,skuespiller,Akademiske yrker,2655,646080,592440,702240,576,Skuespillere,576,1,,https://utdanning.no/yrker/beskrivelse/skuespiller
 Slakter,slakter,Håndverkere,7511,535800,469800,629160,381,"Slaktere, fiskehandlere mv.",1904,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/slakter
 Smed,smed,Håndverkere,7221,588120,534600,637320,138,Smeder,275,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/smed
 Sminkør,sminkoer,Salgs- og serviceyrker,5142,471960,390120,584520,485,Kosmetologer mv.,2911,6,Videregående,https://utdanning.no/yrker/beskrivelse/sminkor
@@ -523,7 +523,7 @@ Spesialist i fordøyelsessykdommer,spesialist-i-fordoeyelsessykdommer,Akademiske
 Spesialist i fysikalsk medisin og rehabilitering,spesialist-i-fysikalsk-medisin-og-rehabilitering,Akademiske yrker,2212,1285920,1050720,1547400,727,Legespesialister,17443,24,Master,https://utdanning.no/yrker/beskrivelse/spesialist_i_fysikalsk_medisin_og_rehabilitering
 Spesialpedagog,spesialpedagog,Akademiske yrker,2352,679320,643440,727560,1462,Spesiallærere / spesialpedagoger,2923,2,,https://utdanning.no/yrker/beskrivelse/spesialpedagog
 Spesialsykepleier innen psykisk helse og rus,spesialsykepleier-innen-psykisk-helse-og-rus,Akademiske yrker,2221,765720,698160,840360,3275,Spesialsykepleiere,29478,9,Master,https://utdanning.no/yrker/beskrivelse/spesialsykepleier_innen_psykisk_helse_og_rus
-Spilldesigner,spilldesigner,Akademiske yrker,2513,750000,609960,937560,378,Nett- og multimediautviklere,755,2,Bachelor,https://utdanning.no/yrker/beskrivelse/spilldesigner
+Spilldesigner,spilldesigner,Akademiske yrker,2513,750000,609960,937560,378,Nett- og multimediautviklere,755,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/spilldesigner
 Spillprogrammerer,spillprogrammerer,Akademiske yrker,2512,929040,759960,1125840,8156,Programvareutviklere,8156,1,,https://utdanning.no/yrker/beskrivelse/spillprogrammerer
 Sportsdommer,sportsdommer,Høyskoleyrker,3422,564000,457200,692640,1407,Trenere og idrettsdommere,7033,5,,https://utdanning.no/yrker/beskrivelse/sportsdommer
 Statistiker,statistiker,Akademiske yrker,2120,796800,689760,956160,586,"Matematikere, statistikere mv.",1759,3,,https://utdanning.no/yrker/beskrivelse/statistiker
@@ -537,13 +537,13 @@ Studiekonsulent,studiekonsulent,Kontoryrker,,,,,,,,,Bachelor,https://utdanning.n
 Styrmann,styrmann,Høyskoleyrker,3152,960000,810840,1118520,1393,Dekksoffiserer og loser,6965,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/styrmann
 Støper,stoeper,Håndverkere,7211,558840,520440,616320,134,Støpere,268,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/stoper
 Støttekontakt,stoettekontakt,Salgs- og serviceyrker,,,,,,,,,,https://utdanning.no/yrker/beskrivelse/stottekontakt
-Supportkonsulent,supportkonsulent,Høyskoleyrker,3512,693600,577200,856320,1657,"Brukerstøtte, IKT",4971,3,Bachelor,https://utdanning.no/yrker/beskrivelse/supportkonsulent
+Supportkonsulent,supportkonsulent,Høyskoleyrker,3512,693600,577200,856320,1657,"Brukerstøtte, IKT",4971,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/supportkonsulent
 Sveiser,sveiser,Håndverkere,7212,606000,549480,680040,2622,Sveisere,5243,2,,https://utdanning.no/yrker/beskrivelse/sveiser
 Sykepleier,sykepleier,Akademiske yrker,2223,693960,624360,756480,60208,Sykepleiere,60208,1,Bachelor,https://utdanning.no/yrker/beskrivelse/sykepleier
 Sykkelmekaniker,sykkelmekaniker,Håndverkere,7234,427680,370320,507720,361,Sykkelreparatører mv.,361,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/sykkelmekaniker
 Systemutvikler,systemutvikler,Akademiske yrker,2511,915960,770760,1096680,11081,Systemanalytikere/-arkitekter,33243,3,,https://utdanning.no/yrker/beskrivelse/systemutvikler
 Sølvsmed,soelvsmed,Håndverkere,7313,576000,500040,649080,71,"Gull- og sølvsmeder, gravører mv.",353,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/solvsmed
-TV-fotograf,tv-fotograf,Høyskoleyrker,3431,662640,540000,804000,304,Fotografer og filmfotografer,1215,4,Bachelor,https://utdanning.no/yrker/beskrivelse/tv-fotograf
+TV-fotograf,tv-fotograf,Høyskoleyrker,3431,662640,540000,804000,304,Fotografer og filmfotografer,1215,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/tv-fotograf
 Tak- og membrantekker,tak-og-membrantekker,Håndverkere,7121,594720,545640,649800,1343,Taktekkere,1343,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/tak-_og_membrantekker
 Taksidermist,taksidermist,Håndverkere,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/taksidermist
 Takstingeniør (takstmann),takstingenioer-takstmann,Høyskoleyrker,3315,711960,614640,870960,2238,Takstmenn,2238,1,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/takstingenior_takstmann
@@ -592,7 +592,7 @@ Veterinær,veterinaer,Akademiske yrker,2250,795240,648000,940200,1821,Veterinær
 Videokunstner,videokunstner,Akademiske yrker,,,,,,,,,Bachelor,https://utdanning.no/yrker/beskrivelse/videokunstner
 Vikler,vikler,Håndverkere,7412,720960,586320,909960,774,Automatikere,6189,8,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/vikler
 Vinkelner,vinkelner,Salgs- og serviceyrker,5131,448200,409200,494280,5704,Servitører,22815,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/vinkelner
-Webdesigner,webdesigner,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Bachelor,https://utdanning.no/yrker/beskrivelse/webdesigner
+Webdesigner,webdesigner,Akademiske yrker,2166,726240,609960,874320,951,Grafiske- og multimediadesignere,4754,5,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/webdesigner
 Yrkesfaglærer,yrkesfaglaerer,Akademiske yrker,2320,675600,621960,737400,882,Yrkesfaglærere,882,1,Bachelor,https://utdanning.no/yrker/beskrivelse/yrkesfaglaerer
 Økonom,oekonom,Akademiske yrker,2412,896160,745440,1137960,3251,Finans- og investeringsrådgivere,9752,3,Bachelor,https://utdanning.no/yrker/beskrivelse/okonom
 Økonomikonsulent,oekonomikonsulent,Akademiske yrker,2422,739560,646440,849960,22579,Høyere saksbehandlere i offentlig og privat virksomhet,90317,4,,https://utdanning.no/yrker/beskrivelse/okonomikonsulent
