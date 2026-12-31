@@ -420,6 +420,9 @@ def code_label(d):
 
 def code_note(d, noun, peers):
     """Say what the employment number covers; SSB has no count per occupation."""
+    if d.get("group_jobs"):
+        return (f'<p class="note">SSB har ingen egen yrkeskode for {esc(noun)}. Lønn og antall gjelder hele hovedgruppen '
+                f'«{esc(d["group_name"])}», på tvers av bransjer og nivåer. Lønnen varierer mye innenfor gruppen.</p>')
     if not d.get("code_jobs"):
         return ""
     text = f"SSB teller sysselsatte per yrkeskode, ikke per yrke. Tallet gjelder hele koden «{esc(d['code_name'])}»."
@@ -674,7 +677,9 @@ def occupation_page(d, info, ctx):
     facts_html = f'<div class="facts">{"".join(f"<span>{x}</span>" for x in facts)}</div>' if facts else ""
 
     pay_label = fmt_pay(d["pay"]) if d["pay"] else "—"
-    jobs_label = fmt_int(d["code_jobs"]) if d.get("code_jobs") else "—"
+    group = d.get("group_jobs")
+    jobs_label = fmt_int(group or d["code_jobs"]) if group or d.get("code_jobs") else "—"
+    jobs_unit = "Sysselsatte i hovedgruppen" if group else "Sysselsatte i yrkeskoden"
     jobs_note = code_note(d, noun, ctx["code_peers"].get(slug, []))
 
     return head(page_title, description, url, image=f"/og/{slug}.png") + f"""<body>
@@ -696,7 +701,7 @@ def occupation_page(d, info, ctx):
 
 <div class="stats">
   <div class="stat"><b>{pay_label}</b><span>Median årslønn</span></div>
-  <div class="stat"><b>{jobs_label}</b><span>Sysselsatte i yrkeskoden</span></div>
+  <div class="stat"><b>{jobs_label}</b><span>{jobs_unit}</span></div>
   <div class="stat"><b>{esc(d["education"] or "—")}</b><span>Utdanning</span></div>
   <div class="stat"><b style="color:{css_rgb(agent_rgb(agent))}">{agent}/10</b><span>Agentrisiko</span></div>
 </div>
@@ -883,6 +888,7 @@ function find(q) {
 function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
 function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
 function codeJobs(d) {
+  if (d.group_jobs) return num(d.group_jobs) + '<br><small>hele hovedgruppen «' + esc(d.group_name) + '»</small>';
   if (!d.code_jobs) return '—';
   return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
     (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
@@ -1179,7 +1185,8 @@ def data_csv(occupations, ctx):
         v2 = ctx["v2"].get(o["slug"], {})
         w.writerow([o["title"], o["slug"], ctx["styrk"].get(o["slug"], ""), o["category"], o["exposure"],
                     o["agent_autonomy"], v2.get("horizon", ""), ctx["details"].get(o["slug"], {}).get("aug", ""), ctx["details"].get(o["slug"], {}).get("aut", ""),
-                    o["pay"] or "", o.get("pay_p25", ""), o.get("pay_p75", ""), o.get("code_name", ""), o.get("code_jobs", ""),
+                    o["pay"] or "", o.get("pay_p25", ""), o.get("pay_p75", ""), o.get("code_name") or (f'{o["group_name"]} (hele hovedgruppen)' if o.get("group_name") else ""),
+                    o.get("code_jobs") or o.get("group_jobs", ""),
                     o.get("code_occupations", ""), o["jobs"] or "", o["education"] or "", o.get("women_share", ""),
                     o.get("growth_10y", ""), o["exposure_rationale"], f"{SITE_URL}/yrke/{o['slug']}/"])
     return buf.getvalue()
