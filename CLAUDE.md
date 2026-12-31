@@ -84,6 +84,10 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 
 Replaces score.py + score_agents.py + qa_agents.py for new runs (those stay for reference; note that `llm.py` sends `temperature`, which Claude Opus 5.5 rejects). One structured call per occupation (JSON schema via `output_config.format`, Opus 5.5, adaptive thinking, `effort` flag, cached system prompt) returns tasks with time shares, exposure, agent autonomy, augment/automate shares, horizon, protective skills and confidence. Flow: `pilot` (calibration set, repeated runs, spread and anchor check) → `submit`/`collect` (Message Batches) → `qa` (review per main group, rescore flagged) → `export` (writes scores.json/agent_scores.json and a snapshot in `scoring/history/`). Needs `uv sync --group scoring` and ANTHROPIC_API_KEY. The 2026-12-v2 results (`scores_v2.json`, `method: blind-session`) were produced without the API: Claude sessions that saw only the system prompt, schema and occupation text (not `PILOT_SET`), validated against the same rules as `validate()`; the blind pilot is in `scoring/pilot_report.json` and the QA rescoring in `scoring/qa_v2.json`.
 
+### Own occupations and code choice (`occupations.py`)
+
+Every script loads occupations through `load_occupations()`, never `yrker.json` directly. It adds `yrker_ekstra.json` and applies `PRIMARY_STYRK`, which picks a better STYRK code than the first one utdanning.no lists. An occupation gets wages and employment from one code only, so codes that are nobody's primary code drop out of the totals. New own occupations need a text, a blind v2 score (`scores_v2.json`, `scores.json`, `agent_scores.json`, the newest snapshot in `scoring/history/`) and a share image. `scoring/extra_v2.json` logs the 2026-12-31 round and its control occupations.
+
 ### Industry scoring v2 (`score_industries.py`)
 
 Scores 16 NACE industries on disruption risk with a rubric whose anchors are narrow sub-industries (not the industries being scored), structured output (most/least exposed parts of the value chain, horizon, confidence) and three independent runs per industry (median kept, `runs`/`spread` stored). Inputs come from `site/industries.json`, whose `exposure_weighted` `build_site_data.py` now recomputes from the current occupation scores (SSB occupational mix × national exposure per STYRK main group). `prompts` writes the rubric and inputs to `scoring/industries/` for blind session scoring; `merge` combines run files. The 2026-12 results were made that way (`scoring/industries/runs/`); v1 is kept in `scoring/history/industries_2025-v1.json`.
@@ -103,6 +107,7 @@ Single file, inline JS/CSS, canvas treemap (tile size = employment, color = scor
 ### Key Data Files
 
 - `yrker.json` — occupations from utdanning.no (descriptions, education, STYRK codes)
+- `yrker_ekstra.json` — our own occupations for large STYRK codes utdanning.no does not cover (written by us, no url)
 - `styrk_categories.json` — STYRK-08 hierarchy
 - `ssb_data.json` — SSB wages (median, lower and upper quartile) and employment keyed by STYRK code
 - `ssb_business_data.json` — SSB industry × occupation, enterprises, revenue

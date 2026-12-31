@@ -6,7 +6,7 @@
 <title>Om analysen – KI-trusselen</title>
 <meta name="description" content="Fullstendig analyse av KI-eksponering i norsk arbeidsliv. Datagrunnlag, metode, fordeling, lønnsmasse og tolkninger.">
 <meta property="og:title" content="Om analysen – KI-trusselen">
-<meta property="og:description" content="Datagrunnlag, metode og tolkninger bak KI-eksponeringen for 599 norske yrker.">
+<meta property="og:description" content="Datagrunnlag, metode og tolkninger bak KI-eksponeringen for 613 norske yrker.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://kitrusselen.vercel.app/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -155,7 +155,7 @@ a:hover { text-decoration: underline; }
 
 <h2>Datagrunnlaget</h2>
 <p>
-  Datasettet dekker <strong id="aNumOcc">599</strong> yrker, hvorav <strong id="aNumWithData">553</strong> har
+  Datasettet dekker <strong id="aNumOcc">613</strong> yrker, hvorav <strong id="aNumWithData">567</strong> har
   b&aring;de sysselsettings- og l&oslash;nnsdata. Til sammen representerer de
   <strong id="aNumJobs">2,2&nbsp;mill.</strong> jobber.
 </p>
@@ -337,6 +337,9 @@ a:hover { text-decoration: underline; }
     Hvert yrke er scoret p&aring; en skala fra 0 (minimal eksponering) til 10 (maksimal)
     av en <span id="aModel">KI-modell (Anthropic Claude Opus 5.5)</span>, basert p&aring; yrkesbeskrivelser fra
     <a href="https://utdanning.no">utdanning.no</a>.
+    14 store yrker som mangler der, blant andre lagermedarbeider og regnskapsmedarbeider, har vi beskrevet selv med hjelp av KI,
+    ut fra hva SSB og ILO legger i yrkeskoden. De ble vurdert 31. desember 2026 av Claude Opus 5.6 p&aring; samme m&aring;te.
+    &Aring;tte yrker som allerede hadde en score, ble vurdert p&aring; nytt samtidig, og ingen av dem flyttet seg mer enn ett poeng.
     Scoringen vurderer hvor stor andel av arbeidet som kan ber&oslash;res av
     spr&aring;kmodeller og KI-verkt&oslash;y. I tillegg er hvert yrke scoret p&aring;
     <strong>agentrisiko</strong> (0&ndash;10): kan en KI-agent gj&oslash;re jobben alene,

@@ -11,6 +11,8 @@ import csv
 import json
 import os
 
+from occupations import load_occupations
+
 
 def fmt_pay(pay):
     if pay is None:
@@ -30,8 +32,7 @@ def fmt_jobs(jobs):
 
 def main():
     # Load all data sources
-    with open("yrker.json", encoding="utf-8") as f:
-        occupations = json.load(f)
+    occupations = load_occupations()
 
     with open("yrker.csv", encoding="utf-8") as f:
         csv_rows = {row["slug"]: row for row in csv.DictReader(f)}
@@ -75,7 +76,7 @@ def main():
     # ── Header ──
     lines.append("# KI-eksponering i det norske arbeidsmarkedet")
     lines.append("")
-    lines.append("Dette dokumentet inneholder strukturerte data om norske yrker fra utdanning.no og SSB, scoret for KI-eksponering på en 0-10 skala av en KI-modell. Bruk dette til å analysere og diskutere hvordan KI vil omforme det norske arbeidsmarkedet.")
+    lines.append("Dette dokumentet inneholder strukturerte data om norske yrker, de fleste beskrevet av utdanning.no, med tall fra SSB, scoret for KI-eksponering på en 0-10 skala av en KI-modell. Bruk dette til å analysere og diskutere hvordan KI vil omforme det norske arbeidsmarkedet.")
     lines.append("")
 
     # ── Scoring methodology ──

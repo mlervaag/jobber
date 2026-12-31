@@ -68,6 +68,144 @@
     "scored_at": "2026-12-19"
   },
   {
+    "slug": "administrativ-leder",
+    "title": "Administrativ leder",
+    "tasks": [
+      {
+        "task": "Lede og følge opp ansatte",
+        "time_share": 22,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Planlegge og fordele arbeid og ressurser",
+        "time_share": 15,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Budsjett og økonomioppfølging",
+        "time_share": 15,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Leverandøravtaler og innkjøp",
+        "time_share": 15,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ansvar for lokaler, drift og vedlikehold",
+        "time_share": 13,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Lage rutiner og forbedre arbeidsprosesser",
+        "time_share": 10,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Rapporter og beslutningsgrunnlag til ledelsen",
+        "time_share": 10,
+        "exposure": 8,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 5,
+    "exposure_rationale": "Budsjettoppfølging, innkjøp, rutiner og rapporter kan gjøres klart raskere med KI. Personalledelse, oppfølging av lokaler og avgjørelser mellom ulike behov er mindre påvirket, selv om støttetjenestene som ledes, kan trenge færre folk.",
+    "agent_autonomy": 4,
+    "agent_rationale": "En KI-agent kan følge budsjettet, sammenligne tilbud og lage rapporter og rutiner. En leder må fortsatt ta ansvar for ansatte, inngå avtaler og løse problemer i lokaler og drift.",
+    "augment_share": 55,
+    "automate_share": 13,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Lede og motivere ansatte gjennom endring",
+      "Forhandle med leverandører",
+      "Praktisk kunnskap om lokaler og drift",
+      "Innføre nye arbeidsmåter og digitale verktøy"
+    ],
+    "confidence": "middels",
+    "task_weighted_exposure": 5.0,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
+    "slug": "administrerende-direktoer",
+    "title": "Administrerende direktør",
+    "tasks": [
+      {
+        "task": "Legge strategi, mål og planer",
+        "time_share": 17,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ta beslutninger om økonomi, investeringer og organisering",
+        "time_share": 18,
+        "exposure": 4,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ansette, lede og følge opp ledere",
+        "time_share": 20,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Representere virksomheten utad",
+        "time_share": 15,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Forhandle avtaler",
+        "time_share": 10,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Følge opp budsjett og resultater",
+        "time_share": 10,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Forberede styresaker og følge opp lovkrav",
+        "time_share": 10,
+        "exposure": 7,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 4,
+    "exposure_rationale": "KI gir raskere styresaker, budsjettoppfølging, markedsanalyser og utkast til strategi. Å lede folk, forhandle, representere virksomheten og ta avgjørelser under usikkerhet er kjernen i jobben og endres mindre.",
+    "agent_autonomy": 2,
+    "agent_rationale": "En KI-agent kan samle beslutningsgrunnlag, følge resultater og skrive utkast til styret. Direktøren svarer personlig for virksomheten, og eiere, ansatte og kunder forventer et menneske som tar ansvar.",
+    "augment_share": 45,
+    "automate_share": 5,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Ta beslutninger under usikkerhet",
+      "Bygge tillit hos styre, ansatte og kunder",
+      "Forhandle og håndtere kriser",
+      "Utvikle og lede andre ledere"
+    ],
+    "confidence": "middels",
+    "task_weighted_exposure": 4.0,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
     "slug": "advokat",
     "title": "Advokat",
     "tasks": [
@@ -6943,6 +7081,144 @@
     "scored_at": "2026-12-19"
   },
   {
+    "slug": "direksjonssekretaer",
+    "title": "Direksjonssekretær",
+    "tasks": [
+      {
+        "task": "Styre kalender og prioritere møteforespørsler",
+        "time_share": 20,
+        "exposure": 7,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Planlegge møter, reiser og arrangementer",
+        "time_share": 18,
+        "exposure": 7,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Forberede sakspapirer og presentasjoner",
+        "time_share": 18,
+        "exposure": 8,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Skrive referater og brev",
+        "time_share": 14,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Følge opp frister og vedtak og samordne avdelinger",
+        "time_share": 15,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ta imot henvendelser og gjester",
+        "time_share": 10,
+        "exposure": 4,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Budsjett, bestillinger og avtaler",
+        "time_share": 5,
+        "exposure": 7,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 7,
+    "exposure_rationale": "Referater, brev, sakspapirer, kalender og reiser er digitalt arbeid som KI allerede gjør godt. Fortrolige saker, skjønn om hva lederen bør prioritere og kontakt med gjester og avdelinger holder likevel igjen.",
+    "agent_autonomy": 6,
+    "agent_rationale": "En KI-agent kan finne møtetider, bestille reiser, skrive referater og purre på frister med kontroll fra et menneske. Vanskelige prioriteringer, fortrolige forhold og samordning mellom ledere må fortsatt håndteres av sekretæren.",
+    "augment_share": 45,
+    "automate_share": 40,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Diskresjon og tillit hos toppledere",
+      "Skjønn om hva som haster og hva som kan vente",
+      "Samordne personer med ulike interesser",
+      "Kvalitetssikre saker før de går til styret"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 7.0,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
+    "slug": "direktoer-i-helsetjenesten",
+    "title": "Direktør i helsetjenesten",
+    "tasks": [
+      {
+        "task": "Lede og følge opp ledere og fagpersonell",
+        "time_share": 25,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Styre budsjett, bemanning og bruk av senger",
+        "time_share": 20,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Sette mål og ta overordnede beslutninger om driften",
+        "time_share": 15,
+        "exposure": 4,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Utvikle rutiner, kvalitet og pasientsikkerhet",
+        "time_share": 15,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Samarbeide med sykehus, kommuner og myndigheter",
+        "time_share": 13,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Representere virksomheten overfor politikere og medier",
+        "time_share": 7,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Rekruttere og utvikle ansatte",
+        "time_share": 5,
+        "exposure": 4,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 4,
+    "exposure_rationale": "KI kan gi raskere analyser av budsjett, bemanning og sengebruk og hjelpe til med rutiner og kvalitetsrapporter. Ledelse av fagfolk, vanskelige prioriteringer og kontakt med myndigheter og politikere bygger på tillit og ansvar og endres mindre.",
+    "agent_autonomy": 2,
+    "agent_rationale": "En KI-agent kan lage beslutningsgrunnlag, følge med på nøkkeltall og skrive utkast til rapporter. Ansvaret for forsvarlig pasientbehandling, personalet og økonomien må ligge hos et menneske.",
+    "augment_share": 45,
+    "automate_share": 5,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Prioritere under press og stå for beslutningen",
+      "Skape tillit hos leger, sykepleiere og andre fagfolk",
+      "Kjennskap til klinisk drift og pasientsikkerhet",
+      "Forhandle med myndigheter og samarbeidspartnere"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 4.2,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
     "slug": "dirigent",
     "title": "Dirigent",
     "tasks": [
@@ -11790,6 +12066,69 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "gatekjoekken-og-kafemedarbeider",
+    "title": "Gatekjøkken- og kafémedarbeider",
+    "tasks": [
+      {
+        "task": "Tilberede enkle retter og drikke",
+        "time_share": 30,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Ta imot bestillinger og hjelpe kunder",
+        "time_share": 18,
+        "exposure": 5,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Pakke og anrette mat",
+        "time_share": 15,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Vaske utstyr, bord og kjøkken",
+        "time_share": 17,
+        "exposure": 0,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Ta betalt og gjøre opp kassen",
+        "time_share": 10,
+        "exposure": 6,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Fylle på varer og følge hygieneregler",
+        "time_share": 10,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 2,
+    "exposure_rationale": "Matlaging, pakking, påfylling og vask er praktisk arbeid som KI endrer lite. Bestilling og betaling flyttes til skjerm og app, slik at det trengs mindre tid bak kassen.",
+    "agent_autonomy": 1,
+    "agent_rationale": "En KI-agent kan ta imot bestillinger, svare på enkle spørsmål og foreslå hvor mye som må bestilles inn. Den kan ikke steke, pakke, vaske eller hjelpe kunder fysisk i disken.",
+    "augment_share": 7,
+    "automate_share": 18,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Lage mat raskt og trygt når det er kø",
+      "Hygiene og mattrygghet",
+      "Kundekontakt og ro i travle perioder",
+      "Kunne bytte mellom kjøkken, disk og renhold"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 2.1,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "geofysiker",
@@ -18593,6 +18932,75 @@
     "scored_at": "2026-12-19"
   },
   {
+    "slug": "kontorresepsjonist",
+    "title": "Kontorresepsjonist",
+    "tasks": [
+      {
+        "task": "Ta imot og veilede besøkende",
+        "time_share": 25,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Svare på telefon og e-post og sette videre",
+        "time_share": 25,
+        "exposure": 8,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Sette opp og endre timer og avtaler",
+        "time_share": 17,
+        "exposure": 8,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Registrere besøkende og dele ut adgangskort",
+        "time_share": 8,
+        "exposure": 6,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Ta imot post, pakker og bud",
+        "time_share": 7,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Klargjøre møterom og bestille mat",
+        "time_share": 8,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Enkle kontoroppgaver og informasjon",
+        "time_share": 10,
+        "exposure": 7,
+        "mode": "automatisere"
+      }
+    ],
+    "exposure": 6,
+    "exposure_rationale": "Telefon, e-post, timebestilling og registrering av besøkende kan i stor grad tas over av KI og selvbetjening. Mottak av folk, pakker og møterom krever fortsatt noen på stedet, særlig der besøkende er syke eller usikre.",
+    "agent_autonomy": 5,
+    "agent_rationale": "En KI-agent kan svare på vanlige henvendelser, sette samtaler videre og endre timer. Den kan ikke ta imot pakker, gjøre klart møterom eller se når en besøkende trenger ekstra hjelp.",
+    "augment_share": 15,
+    "automate_share": 52,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Møte urolige eller syke besøkende med ro",
+      "Vurdere hva som haster",
+      "Praktisk ansvar for lokaler og adgang",
+      "Taushetsplikt og god behandling av personopplysninger"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 5.6,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
     "slug": "koreograf",
     "title": "Koreograf",
     "tasks": [
@@ -19779,6 +20187,75 @@
     "scored_at": "2026-12-19"
   },
   {
+    "slug": "lagermedarbeider",
+    "title": "Lagermedarbeider",
+    "tasks": [
+      {
+        "task": "Plukke, pakke og merke ordrer",
+        "time_share": 33,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Laste og losse biler og containere",
+        "time_share": 18,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Sette varer på plass og flytte dem",
+        "time_share": 18,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Motta og kontrollere varer",
+        "time_share": 12,
+        "exposure": 4,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Registrere varer inn og ut",
+        "time_share": 8,
+        "exposure": 8,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Telle varer, rette avvik og melde behov",
+        "time_share": 7,
+        "exposure": 6,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Rydde og holde lageret sikkert",
+        "time_share": 4,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 3,
+    "exposure_rationale": "Plukking, flytting og lasting er fysisk arbeid, men roboter og automatiske anlegg tar en del av dette på store lagre. Registrering, varetelling og bestillinger kan i stor grad gå automatisk, mens små lagre endres langsommere.",
+    "agent_autonomy": 2,
+    "agent_rationale": "En KI-agent kan oppdatere beholdningen, melde fra om bestillinger og fordele plukkoppdrag. Selve varene må håndteres av folk eller egne roboter, og skader og feil må ofte løses på stedet.",
+    "augment_share": 12,
+    "automate_share": 20,
+    "horizon": "5-10 år",
+    "protective_skills": [
+      "Truckførerbevis og sikker kjøring",
+      "Drifte og rette feil på automatiske anlegg",
+      "Håndtere uvanlige, tunge eller skadde varer",
+      "Fagbrev i logistikk"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 3.3,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
     "slug": "landbruksdirektoer",
     "title": "Landbruksdirektør",
     "tasks": [
@@ -20255,6 +20732,144 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "leder-i-bygg-og-anlegg",
+    "title": "Leder i bygg og anlegg",
+    "tasks": [
+      {
+        "task": "Planlegge prosjekter og samordne ressurser",
+        "time_share": 20,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Forhandle med byggherrer, underentreprenører og leverandører",
+        "time_share": 15,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Utarbeide tilbud og kontrakter",
+        "time_share": 17,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Følge opp budsjett, framdrift og kvalitet",
+        "time_share": 18,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ansvar for sikkerhet og regelverk",
+        "time_share": 10,
+        "exposure": 4,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Byggemøter og befaringer",
+        "time_share": 10,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Ansette og følge opp medarbeidere",
+        "time_share": 10,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 5,
+    "exposure_rationale": "Tilbud, kontrakter, kalkyler og oppfølging av budsjett og framdrift kan gjøres raskere og bedre med KI. Forhandlinger, byggemøter, personalansvar og konflikter med underentreprenører krever fortsatt en erfaren leder.",
+    "agent_autonomy": 3,
+    "agent_rationale": "En KI-agent kan lage tilbudsutkast, gå gjennom kontrakter og varsle når kostnader eller framdrift glipper. Lederen må forhandle, prioritere mellom prosjekter og ta ansvar for sikkerhet og økonomi.",
+    "augment_share": 55,
+    "automate_share": 8,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Forhandle og løse konflikter",
+      "Vurdere risiko i kontrakter og prosjekter",
+      "Lede folk under tidspress",
+      "Praktisk erfaring fra byggeplass"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 4.5,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
+    "slug": "leder-i-olje-og-gassutvinning",
+    "title": "Leder i olje- og gassutvinning",
+    "tasks": [
+      {
+        "task": "Lede og utvikle medarbeidere",
+        "time_share": 22,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Ansvar for sikkerhet og beredskap",
+        "time_share": 20,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Planlegge produksjon og vurdere effektivitet",
+        "time_share": 18,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Lede vedlikehold og styre kostnader",
+        "time_share": 15,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Følge opp lover og myndighetskrav",
+        "time_share": 10,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Rapportere produksjon, hendelser og økonomi",
+        "time_share": 10,
+        "exposure": 8,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Godkjenne innkjøp",
+        "time_share": 5,
+        "exposure": 5,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 4,
+    "exposure_rationale": "KI kan forbedre produksjonsplaner, vedlikehold og rapporter ved å analysere store mengder driftsdata. Ledelse av mannskapet, beredskap og avgjørelser i kritiske situasjoner endres lite og veier tungt i jobben.",
+    "agent_autonomy": 2,
+    "agent_rationale": "En KI-agent kan overvåke tall, varsle om avvik og skrive rapportutkast. Ansvaret for liv, miljø og drift krever en leder som kan ta avgjørelser og svare for dem overfor myndighetene.",
+    "augment_share": 45,
+    "automate_share": 7,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Lede i kritiske situasjoner",
+      "Sikkerhets- og beredskapskompetanse",
+      "Teknisk forståelse av anlegg og produksjon",
+      "Bygge sikkerhetskultur i mannskapet"
+    ],
+    "confidence": "middels",
+    "task_weighted_exposure": 4.5,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "lege",
@@ -22373,6 +22988,75 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "menig-soldat",
+    "title": "Menig soldat",
+    "tasks": [
+      {
+        "task": "Trene på strid, våpenbruk og førstehjelp",
+        "time_share": 28,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Stå vakt og patruljere",
+        "time_share": 20,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Delta på øvelser og operasjoner",
+        "time_share": 20,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Vedlikeholde våpen, kjøretøy og utstyr",
+        "time_share": 14,
+        "exposure": 1,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Betjene kjøretøy, våpen og samband",
+        "time_share": 10,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Rapportere observasjoner",
+        "time_share": 3,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Fysisk trening",
+        "time_share": 5,
+        "exposure": 0,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 2,
+    "exposure_rationale": "Stridstrening, patruljering og vedlikehold er fysisk arbeid i krevende omgivelser og endres lite av KI. Droner, sensorer og automatisk bildeanalyse påvirker vakthold, samband og rapportering, og gir noe større endring enn oppgavene ellers tilsier.",
+    "agent_autonomy": 1,
+    "agent_rationale": "KI kan følge med på kameraer og sensorer og lage utkast til rapporter. Den kan ikke erstatte soldatens nærvær i felt, og bruk av våpen krever menneskelig kontroll og ansvar.",
+    "augment_share": 12,
+    "automate_share": 3,
+    "horizon": "5-10 år",
+    "protective_skills": [
+      "Samarbeid i laget under press",
+      "Betjene droner, sensorer og samband",
+      "Førstehjelp og ferdigheter i felt",
+      "Fysisk og mental utholdenhet"
+    ],
+    "confidence": "middels",
+    "task_weighted_exposure": 1.7,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "menighetspedagog",
@@ -24731,6 +25415,75 @@
     }
   },
   {
+    "slug": "organisasjonsraadgiver",
+    "title": "Organisasjonsrådgiver",
+    "tasks": [
+      {
+        "task": "Kartlegge organisering og arbeidsprosesser",
+        "time_share": 15,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Intervjue og observere ledere og ansatte",
+        "time_share": 15,
+        "exposure": 4,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Analysere tall, rapporter og dokumenter",
+        "time_share": 18,
+        "exposure": 8,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Utvikle forslag til endringer",
+        "time_share": 12,
+        "exposure": 6,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Skrive rapporter og presentasjoner",
+        "time_share": 18,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Lede møter og arbeidsgrupper",
+        "time_share": 10,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Støtte innføring og følge opp tiltak",
+        "time_share": 12,
+        "exposure": 4,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 6,
+    "exposure_rationale": "Analyse av tall og dokumenter, rapporter og presentasjoner tar mye av tiden, og her er KI sterk. Intervjuer, møteledelse og støtte til ansatte i endring krever tillit og forståelse av det som ikke står i dokumentene.",
+    "agent_autonomy": 5,
+    "agent_rationale": "En KI-agent kan samle og analysere materiale, oppsummere intervjuer og lage utkast til rapport. Rådgiveren må forstå de uformelle forholdene, vinne tillit og få ledelsen til å gjennomføre endringene.",
+    "augment_share": 58,
+    "automate_share": 24,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Skape tillit hos både ledere og ansatte",
+      "Lede krevende møter og endringsprosesser",
+      "Stille de riktige spørsmålene og forstå uformelle forhold",
+      "Dyp kunnskap om en bransje"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 6.1,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
+  },
+  {
     "slug": "organist-kantor",
     "title": "Organist/Kantor",
     "tasks": [
@@ -25956,6 +26709,75 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "petroleumstekniker",
+    "title": "Petroleumstekniker",
+    "tasks": [
+      {
+        "task": "Planlegge og følge opp bore-, brønn- eller gruveoperasjoner",
+        "time_share": 22,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Samle inn og tolke måledata",
+        "time_share": 20,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Ta prøver og utføre laboratorietester",
+        "time_share": 13,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Kontrollere anlegg, utstyr og sikkerhet",
+        "time_share": 13,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Feilsøke og forbedre utstyr og prosesser",
+        "time_share": 12,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Skrive rapporter og anslå mengder og kostnader",
+        "time_share": 13,
+        "exposure": 8,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Samordne operatører, geologer og leverandører",
+        "time_share": 7,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 5,
+    "exposure_rationale": "Tolkning av måledata, mengdeberegninger og rapporter er digitalt arbeid der KI kan spare mye tid. Prøvetaking, kontroll av utstyr og oppfølging av operasjoner krever nærvær, erfaring og strenge sikkerhetsvurderinger.",
+    "agent_autonomy": 3,
+    "agent_rationale": "En KI-agent kan overvåke måledata, varsle om avvik og lage rapportutkast. Feil i bore- og brønnarbeid kan bli farlige og dyre, så fagfolk må avgjøre tiltak og kontrollere utstyret.",
+    "augment_share": 55,
+    "automate_share": 13,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Tolke uvanlige måledata med faglig skjønn",
+      "Praktisk erfaring med bore- og brønnutstyr",
+      "Sikkerhetsvurderinger under drift",
+      "Feilsøking på stedet"
+    ],
+    "confidence": "middels",
+    "task_weighted_exposure": 5.1,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "pianostemmer",
@@ -27841,6 +28663,75 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "regnskapsmedarbeider",
+    "title": "Regnskapsmedarbeider",
+    "tasks": [
+      {
+        "task": "Registrere og kontrollere bilag",
+        "time_share": 22,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Behandle inngående fakturaer",
+        "time_share": 18,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Fakturere kunder og følge opp ubetalte krav",
+        "time_share": 14,
+        "exposure": 8,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Avstemme bank, kunder og leverandører",
+        "time_share": 16,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Bokføre betalinger, reiseregninger og utlegg",
+        "time_share": 10,
+        "exposure": 9,
+        "mode": "automatisere"
+      },
+      {
+        "task": "Finne feil og bidra til månedsavslutning",
+        "time_share": 12,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Svare kunder, leverandører og kolleger",
+        "time_share": 8,
+        "exposure": 6,
+        "mode": "forsterke"
+      }
+    ],
+    "exposure": 9,
+    "exposure_rationale": "Bilag, fakturaer, avstemming og reiseregninger er regelstyrt digitalt arbeid som KI og regnskapssystemer allerede kan gjøre det meste av. Det som blir igjen, er særlig feilsøking, uklare poster og kontakt med kunder og leverandører.",
+    "agent_autonomy": 8,
+    "agent_rationale": "En KI-agent kan lese, kontere og avstemme transaksjoner og sende fakturaer og purringer. Et menneske må fortsatt godkjenne betalinger, kontrollere avvik og rydde opp når grunnlaget mangler eller er feil.",
+    "augment_share": 18,
+    "automate_share": 75,
+    "horizon": "0-2 år",
+    "protective_skills": [
+      "Finne årsaken til avvik og uvanlige feil",
+      "Sette opp og kontrollere automatiske regnskapsløp",
+      "Kunnskap om merverdiavgift og bokføringsregler",
+      "Løse uenighet med kunder og leverandører"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 8.4,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "reindriftsutoever",
@@ -30008,6 +30899,81 @@
     "effort": "session",
     "method": "blind-session",
     "scored_at": "2026-12-19"
+  },
+  {
+    "slug": "sivilingenioer-i-bygg-og-anlegg",
+    "title": "Sivilingeniør i bygg og anlegg",
+    "tasks": [
+      {
+        "task": "Beregne bæreevne, laster og stabilitet",
+        "time_share": 20,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Prosjektere i digitale bygningsmodeller",
+        "time_share": 23,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Vurdere grunnforhold, materialer og miljø",
+        "time_share": 10,
+        "exposure": 5,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Skrive beskrivelser, rapporter og anbudsgrunnlag",
+        "time_share": 15,
+        "exposure": 8,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Anslå kostnader og framdrift",
+        "time_share": 7,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Kontrollere mot lover, forskrifter og standarder",
+        "time_share": 10,
+        "exposure": 7,
+        "mode": "forsterke"
+      },
+      {
+        "task": "Samordne med arkitekter, entreprenører og byggherrer",
+        "time_share": 10,
+        "exposure": 3,
+        "mode": "lite_paavirket"
+      },
+      {
+        "task": "Følge opp utførelsen på byggeplassen",
+        "time_share": 5,
+        "exposure": 2,
+        "mode": "lite_paavirket"
+      }
+    ],
+    "exposure": 6,
+    "exposure_rationale": "Beregninger, digitale modeller, tekniske beskrivelser og kontroll mot standarder er digitalt arbeid som KI kan gjøre klart raskere. Krav til ansvarlig prosjektering, vurdering av grunnforhold og samordning med andre fag gjør at ingeniøren fortsatt eier løsningene.",
+    "agent_autonomy": 4,
+    "agent_rationale": "En KI-agent kan kjøre beregninger, foreslå utforming og skrive utkast til anbudsgrunnlag. Feil kan få alvorlige følger, så en kvalifisert ingeniør må velge forutsetninger, kontrollere og ta ansvar.",
+    "augment_share": 65,
+    "automate_share": 17,
+    "horizon": "2-5 år",
+    "protective_skills": [
+      "Vurdere forutsetninger og oppdage feil i beregninger",
+      "Ansvarlig prosjektering og kunnskap om regelverk",
+      "Samordne løsninger mellom fag",
+      "Spesialisering, for eksempel i geoteknikk eller bruer"
+    ],
+    "confidence": "høy",
+    "task_weighted_exposure": 6.3,
+    "needs_review": false,
+    "model": "claude-opus-5-6",
+    "prompt_version": "2026-12-v2",
+    "effort": "session",
+    "method": "blind-session",
+    "scored_at": "2026-12-31"
   },
   {
     "slug": "siviloekonom",

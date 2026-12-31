@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "model": "claude-opus-5-6",
+  "method": "blind-session: one Claude session that saw only the system prompt, the schema and the occupation texts, with 8 already scored occupations mixed in unmarked to check for drift from the Opus 5.5 run",
+  "scored": [
+    "lagermedarbeider",
+    "administrerende-direktoer",
+    "sivilingenioer-i-bygg-og-anlegg",
+    "administrativ-leder",
+    "leder-i-bygg-og-anlegg",
+    "gatekjoekken-og-kafemedarbeider",
+    "menig-soldat",
+    "regnskapsmedarbeider",
+    "organisasjonsraadgiver",
+    "petroleumstekniker",
+    "direktoer-i-helsetjenesten",
+    "direksjonssekretaer",
+    "kontorresepsjonist",
+    "leder-i-olje-og-gassutvinning"
+  ],
+  "controls": [
+    {
+      "slug": "arbeidsleder-bygg-og-anlegg",
+      "before": {
+        "exposure": 5,
+        "agent_autonomy": 3
+      },
+      "now": {
+        "exposure": 4,
+        "agent_autonomy": 2
+      }
+    },
+    {
+      "slug": "bygg-og-anleggsingenioer",
+      "before": {
+        "exposure": 6,
+        "agent_autonomy": 4
+      },
+      "now": {
+        "exposure": 6,
+        "agent_autonomy": 4
+      }
+    },
+    {
+      "slug": "logistikkoperatoer",
+      "before": {
+        "exposure": 4,
+        "agent_autonomy": 3
+      },
+      "now": {
+        "exposure": 4,
+        "agent_autonomy": 3
+      }
+    },
+    {
+      "slug": "personalsjef",
+      "before": {
+        "exposure": 5,
+        "agent_autonomy": 3
+      },
+      "now": {
+        "exposure": 5,
+        "agent_autonomy": 3
+      }
+    },
+    {
+      "slug": "regnskapsfoerer",
+      "before": {
+        "exposure": 8,
+        "agent_autonomy": 6
+      },
+      "now": {
+        "exposure": 8,
+        "agent_autonomy": 6
+      }
+    },
+    {
+      "slug": "resepsjonist",
+      "before": {
+        "exposure": 6,
+        "agent_autonomy": 5
+      },
+      "now": {
+        "exposure": 5,
+        "agent_autonomy": 5
+      }
+    },
+    {
+      "slug": "sekretaer",
+      "before": {
+        "exposure": 8,
+        "agent_autonomy": 7
+      },
+      "now": {
+        "exposure": 7,
+        "agent_autonomy": 7
+      }
+    },
+    {
+      "slug": "servitoer",
+      "before": {
+        "exposure": 2,
+        "agent_autonomy": 1
+      },
+      "now": {
+        "exposure": 2,
+        "agent_autonomy": 1
+      }
+    }
+  ]
+}

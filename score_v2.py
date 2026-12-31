@@ -44,6 +44,8 @@ import time
 
 from dotenv import load_dotenv
 
+from occupations import load_occupations
+
 load_dotenv(".env")
 load_dotenv(".env.local", override=True)
 
@@ -212,11 +214,6 @@ def client():
     except ImportError:
         sys.exit("Install the scoring dependencies first: uv sync --group scoring")
     return anthropic.Anthropic()
-
-
-def load_occupations():
-    with open("yrker.json", encoding="utf-8") as f:
-        return json.load(f)
 
 
 def build_prompt(occ, note=None):

@@ -6,7 +6,7 @@
 <title>KI-trusselen – Hvor utsatt er jobben din for KI?</title>
 <meta name="description" content="Se hvordan kunstig intelligens påvirker det norske arbeidsmarkedet. Utforsk KI-eksponering for over 500 yrker med interaktiv visualisering.">
 <meta property="og:title" content="KI-trusselen – Hvor utsatt er jobben din for KI?">
-<meta property="og:description" content="Interaktiv treemap som viser KI-eksponering for 599 norske yrker. Basert på data fra utdanning.no og SSB.">
+<meta property="og:description" content="Interaktiv treemap som viser KI-eksponering for 613 norske yrker. Basert på data fra utdanning.no og SSB.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kitrusselen.vercel.app">
 <meta property="og:image" content="https://kitrusselen.vercel.app/og.png">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="nb_NO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="KI-trusselen – Hvor utsatt er jobben din for KI?">
-<meta name="twitter:description" content="Interaktiv treemap: KI-eksponering for 599 norske yrker">
+<meta name="twitter:description" content="Interaktiv treemap: KI-eksponering for 613 norske yrker">
 <meta name="twitter:image" content="https://kitrusselen.vercel.app/og.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 <style>
@@ -1444,7 +1444,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
   <div class="logo-wrap">
     <button class="sidebar-close" onclick="closeSidebar()" aria-label="Lukk meny">&#x2715;</button>
     <div class="logo"><span class="ki">KI</span><span class="trusselen">Trusselen</span></div>
-    <div class="tagline">Hvor mye kan KI endre jobben din? 599 norske yrker, vurdert oppgave for oppgave.</div>
+    <div class="tagline">Hvor mye kan KI endre jobben din? 613 norske yrker, vurdert oppgave for oppgave.</div>
   </div>
 
   <div class="view-toggle">
@@ -1634,7 +1634,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <button class="about-close" onclick="hideStart()" aria-label="Lukk">&#x2715;</button>
     <div class="start-eyebrow"><span class="ki">KI</span>-trusselen</div>
     <h1 id="startTitle">Hvor utsatt er jobben din for KI?</h1>
-    <p class="start-lead">Vi har g&aring;tt gjennom <span id="startCount">599</span> norske yrker oppgave for oppgave og gitt dem en score fra 0 (trygg) til 10 (sv&aelig;rt eksponert). Se hva KI kan gj&oslash;re i jobben din, og hva som gj&oslash;r deg vanskeligere &aring; erstatte.</p>
+    <p class="start-lead">Vi har g&aring;tt gjennom <span id="startCount">613</span> norske yrker oppgave for oppgave og gitt dem en score fra 0 (trygg) til 10 (sv&aelig;rt eksponert). Se hva KI kan gj&oslash;re i jobben din, og hva som gj&oslash;r deg vanskeligere &aring; erstatte.</p>
     <div class="start-search">
       <input type="search" id="startSearch" placeholder="Skriv yrket ditt, for eksempel sykepleier" autocomplete="off" aria-label="S&oslash;k etter yrke" aria-controls="startResults">
       <ul id="startResults" role="listbox"></ul>
@@ -1653,7 +1653,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       <a href="/kommune/">Der du bor</a>
       <a href="/sammenlign/">Sammenlign yrker</a>
     </div>
-    <p class="start-note">Scorene er anslag laget av en KI-modell ut fra yrkesbeskrivelsen p&aring; utdanning.no. De sier noe om hvor mye arbeidet kan endres, ikke om jobben forsvinner. <a href="about.html">Les om metoden</a>.</p>
+    <p class="start-note">Scorene er anslag laget av en KI-modell ut fra en yrkesbeskrivelse, som oftest fra utdanning.no. De sier noe om hvor mye arbeidet kan endres, ikke om jobben forsvinner. <a href="about.html">Les om metoden</a>.</p>
   </div>
 </div>
 
@@ -1714,9 +1714,9 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       <div class="about-method">
         <strong>Metode og datakilder:</strong>
         <ul style="margin:6px 0 0 16px;font-size:11px;color:var(--fg2);line-height:1.6">
-          <li><strong>Yrkesdata:</strong> 599 yrker fra <a href="https://utdanning.no" style="color:var(--accent2)">utdanning.no</a> med beskrivelser, utdanningskrav og STYRK-08 koder</li>
+          <li><strong>Yrkesdata:</strong> 613 yrker. 599 er beskrevet av <a href="https://utdanning.no" style="color:var(--accent2)">utdanning.no</a>, og 14 store yrker som mangler der, har vi beskrevet selv</li>
           <li><strong>L&oslash;nn og sysselsetting:</strong> SSB StatBank tabell 11418 (l&oslash;nn) og 12542 (sysselsatte) via STYRK-08. SSB teller per yrkeskode, og n&aring;r flere yrker har samme kode, deles tallet likt mellom dem i summer og feltst&oslash;rrelser</li>
-          <li><strong>KI-scoring av yrker:</strong> Hvert yrke er scoret 0&ndash;10 av en KI-modell (Claude Opus 5.5) basert p&aring; yrkesbeskrivelsen, ut fra hvilke oppgaver yrket best&aring;r av</li>
+          <li><strong>KI-scoring av yrker:</strong> Hvert yrke er scoret 0&ndash;10 av en KI-modell (Claude Opus) basert p&aring; yrkesbeskrivelsen, ut fra hvilke oppgaver yrket best&aring;r av</li>
           <li><strong>Bedriftsdata:</strong> SSB tabell 09789 (sysselsatte etter n&aelig;ring &times; yrke), 12817 (foretak og omsetning), 07091 (bedriftsst&oslash;rrelse)</li>
           <li><strong>Agentrisiko:</strong> Hvert yrke er i tillegg scoret 0&ndash;10 p&aring; om en KI-agent kan <em>erstatte</em> rollen end-to-end, ikke bare assistere. Kvalitetskontrollert per hovedgruppe</li>
           <li><strong>Bransjerisiko:</strong> Hver n&aelig;ring er scoret 0&ndash;10 av en KI-modell, med yrkessammensetning, bedriftsstruktur og vektet yrkeseksponering (SSB tabell 09789) som grunnlag</li>

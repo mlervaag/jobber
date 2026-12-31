@@ -13,6 +13,8 @@ import csv
 import json
 import re
 
+from occupations import load_occupations
+
 
 # Map common education keywords from utdanning.no to standardized levels.
 # Order matters: the first keyword found wins, so higher levels come first.
@@ -158,8 +160,7 @@ def classify_education(edu_text):
 
 def main():
     # Load all data sources
-    with open("yrker.json", encoding="utf-8") as f:
-        occupations = json.load(f)
+    occupations = load_occupations()
 
     with open("ssb_data.json", encoding="utf-8") as f:
         ssb_data = json.load(f)
@@ -167,7 +168,7 @@ def main():
     with open("styrk_categories.json", encoding="utf-8") as f:
         styrk_cats = json.load(f)
 
-    print(f"Occupations from utdanning.no: {len(occupations)}")
+    print(f"Occupations: {len(occupations)}")
     print(f"SSB data entries: {len(ssb_data)}")
     print(f"STYRK categories: {len(styrk_cats)}")
 
@@ -214,7 +215,7 @@ def main():
         if not category:
             category = CATEGORY_OVERRIDES.get(occ.get("slug", ""), "")
 
-        education = EDUCATION_OVERRIDES.get(occ["slug"]) or classify_education(occ.get("education", ""))
+        education = occ.get("education_level") or EDUCATION_OVERRIDES.get(occ["slug"]) or classify_education(occ.get("education", ""))
 
         occ_matches.append({
             "occ": occ,
