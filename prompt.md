@@ -49,9 +49,9 @@ I tillegg er hvert yrke scoret på **agentrisiko** (0-10): kan en autonom KI-age
 
 | Utdanning | Gj.snitt eksponering | Sysselsatte |
 |-----------|---------------------|-------------|
-| Grunnskole/VGS | 2.4 | 59 000 |
+| Grunnskole/VGS | 2.8 | 68 000 |
 | Fagbrev/fagskole | 2.7 | 888 000 |
-| Bachelor | 5.0 | 427 000 |
+| Bachelor | 5.0 | 418 000 |
 | Master | 5.3 | 276 000 |
 | Doktorgrad | 5.8 | 26 000 |
 
@@ -219,7 +219,7 @@ SSB teller sysselsatte per yrkeskode, ikke per yrke. Kolonnen «Sysselsatte i ko
 | 8 | Leder | 664 680 kr | 34 000 | 2 | ? | 3/10 | Rapportering, budsjettarbeid, analyser og skriving går klart raskere med KI, og noe mellomledelse kan bli overflødig. Personalansvar, beslutninger med ansvar og relasjoner utad er kjernen og påvirkes lite. |
 | 9 | Salgssjef | 1 070 040 kr | 16 000 | 1 | Bachelor | 3/10 | Salgsanalyser, prognoser, presentasjoner og kampanjemateriell kan lages mye raskere med KI, og deler av dataanalysen kan gå nesten av seg selv. Ledelse av selgerne og relasjonen til de største kundene krever fortsatt personlig kontakt og tillit, så samlet blir påvirkningen moderat. |
 | 10 | Arbeidsleder bygg og anlegg | 798 600 kr | 12 000 | 1 | Fagbrev/fagskole | 3/10 | Rapportering, fremdriftsplaner, bestillinger og kvalitets- og HMS-dokumentasjon blir klart raskere med KI og digitale byggverktøy. Daglig ledelse av folk på byggeplassen og vurderinger på stedet krever fortsatt nærvær. |
-| 11 | Helsesekretær | 548 520 kr | 9 000 | 1 | Bachelor | 4/10 | Telefon, timebestilling, innkalling og journalskriving kan i stor grad tas over av digitale assistenter og talegjenkjenning. Blodprøver, EKG, sårstell og møtet med pasienter som kommer inn døra krever fortsatt helsesekretæren. |
+| 11 | Helsesekretær | 548 520 kr | 9 000 | 1 | Videregående | 4/10 | Telefon, timebestilling, innkalling og journalskriving kan i stor grad tas over av digitale assistenter og talegjenkjenning. Blodprøver, EKG, sårstell og møtet med pasienter som kommer inn døra krever fortsatt helsesekretæren. |
 | 12 | Havnesjef | 950 640 kr | 9 000 | 1 | ? | 3/10 | Budsjett, analyser, utviklingsplaner, rapporter og oppfølging av regelverk kan gjøres mye raskere med KI. Ledelse, forhandlinger og kontakt med kunder, politikere og eiere bygger på personlige relasjoner og endres lite. |
 | 13 | Maskiningeniør | 785 280 kr | 9 000 | 1 | Master | 3/10 | Konstruksjon, beregninger, simulering og dokumentasjon blir klart raskere med KI-verktøy for design og kode. Arbeid i produksjonen, med drift og vedlikehold og i team på stedet påvirkes mindre. |
 | 14 | Produktutvikler fiskefôr | 521 760 kr | 25 000 | 3 | ? | 3/10 | Reseptoptimalisering, analyse av vekst- og helsedata og litteraturstudier kan gjøres mye raskere med KI. Fôrforsøk med levende fisk og kundeoppfølging ute i anlegg er praktisk arbeid som KI lite påvirker. |

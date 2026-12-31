@@ -479,17 +479,25 @@ def robot_label(x):
     return "Høy"
 
 
+def time_shares(v2):
+    """Percent of working time per mode, from the model's overall estimate.
+
+    Not the sum of task times: a task marked «KI kan overta» usually also has
+    parts that stay with a person."""
+    aut, aug = v2["automate_share"], v2["augment_share"]
+    return {"automatisere": aut, "forsterke": aug, "lite_paavirket": max(0, 100 - aut - aug)}
+
+
 def tasks_section(v2, noun):
     """What in the job is affected: tasks with time share, exposure and mode."""
     if not v2 or not v2.get("tasks"):
         return ""
     tasks = sorted(v2["tasks"], key=lambda t: -t["time_share"])
-    total = sum(t["time_share"] for t in tasks) or 1
-    shares = {m: sum(t["time_share"] for t in tasks if t["mode"] == m) * 100 / total for m in MODE_LABELS}
-    bar = "".join(f'<i style="width:{shares[m]:.1f}%;background:{MODE_COLORS[m]}" title="{MODE_LABELS[m]}"></i>'
+    shares = time_shares(v2)
+    bar = "".join(f'<i style="width:{shares[m]}%;background:{MODE_COLORS[m]}" title="{MODE_LABELS[m]}"></i>'
                   for m in ("automatisere", "forsterke", "lite_paavirket") if shares[m])
-    legend = "".join(f'<span style="--c:{MODE_COLORS[m]}">{MODE_LABELS[m]}: {round(shares[m])}{NBSP}% av tiden</span>'
-                     for m in ("automatisere", "forsterke", "lite_paavirket") if round(shares[m]))
+    legend = "".join(f'<span style="--c:{MODE_COLORS[m]}">{MODE_LABELS[m]}: {shares[m]}{NBSP}% av tiden</span>'
+                     for m in ("automatisere", "forsterke", "lite_paavirket") if shares[m])
     rows = "".join(
         f'<li><span class="tn">{esc(t["task"])}</span>'
         f'<span class="tm"><span class="tb"><i style="width:{min(100, t["time_share"] * 2.5):.0f}%"></i></span>'
@@ -503,8 +511,10 @@ def tasks_section(v2, noun):
             f'<div class="split" role="img" aria-label="Fordeling av arbeidstiden">{bar}</div>'
             f'<div class="legend">{legend}</div>'
             f'<ul class="tasks" style="margin-top:16px">{rows}</ul>'
+            f'<p class="note">Fordelingen øverst er et samlet anslag for hele jobben. Den er ikke summen av oppgavene, fordi '
+            f'deler av en oppgave kan bli påvirket på en annen måte enn resten. Merket på hver oppgave viser hva som gjelder mest.</p>'
             f'<p class="note">«KI hjelper» betyr at en person fortsatt gjør jobben, men raskere. «KI kan overta» betyr '
-            f'at oppgaven kan gjøres uten et menneske. Tallet til høyre er eksponeringen for oppgaven alene.</p>')
+            f'at arbeidet kan gjøres uten et menneske. Tallet til høyre er eksponeringen for oppgaven alene.</p>')
 
 
 def skills_section(v2, noun):
@@ -948,10 +958,8 @@ def details_json(occupations, v2):
         r = v2.get(d["slug"])
         if not r:
             continue
-        total = sum(t["time_share"] for t in r["tasks"]) or 1
-        share = lambda mode: round(100 * sum(t["time_share"] for t in r["tasks"] if t["mode"] == mode) / total)
         out[d["slug"]] = {
-            "h": r["horizon"], "aug": share("forsterke"), "aut": share("automatisere"),
+            "h": r["horizon"], "aug": r["augment_share"], "aut": r["automate_share"],
             "sk": r["protective_skills"],
             "t": [[t["task"], t["time_share"], t["exposure"]] for t in sorted(r["tasks"], key=lambda t: -t["time_share"])],
         }
