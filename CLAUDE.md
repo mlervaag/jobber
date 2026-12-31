@@ -78,7 +78,7 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 - **Incremental processing**: score scripts save after each entry (resume-safe).
 - **Search aliases** (`search_aliases.json`): everyday titles that utdanning.no lacks ("renholder", "HR"). `same` = other names, `nearest` = closest occupation we have, labelled as such in the UI. `build_pages.py` validates them and writes `site/aliases.json`, used by the start card, map search, `/yrke/` and `/sammenlign/`.
 - **QA notes**: `qa_agents.py` appends `[QA-justert fra N av MODEL: reason]` to rationales; `build_site_data.py` splits that into `agent_rationale` (the QA reason) and `agent_qa_from`.
-- **Education levels**: keyword matching in `build_data.py` (`EDUCATION_LEVELS`, first match wins, so order matters). ~30 % of occupations stay unclassified.
+- **Education levels**: keyword matching in `build_data.py` (`EDUCATION_LEVELS`, first match wins, so order matters). "Bachelor" gives way to a lower level when the text also describes a vocational route (`VOCATIONAL_ROUTE`); the field means the lowest route that is enough, not the highest one named. Exceptions go in `EDUCATION_OVERRIDES`. ~30 % of occupations stay unclassified.
 
 ### Scoring v2 (`score_v2.py`)
 

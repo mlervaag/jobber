@@ -52,9 +52,32 @@ EDUCATION_LEVELS = [
     ("høyere utdanning", "Bachelor"),
 ]
 
-# Occupations where the first matching keyword comes from the text about further
-# education, not from the requirement for the occupation itself.
+# Words that show a route through upper secondary, trade certificate or vocational
+# college. When a text names such a route next to "høgskole" or "bachelor", higher
+# education is one option and not a requirement, so the lower level applies.
+VOCATIONAL_ROUTE = (
+    "fagbrev",
+    "svennebrev",
+    "mesterbrev",
+    "yrkesfaglig",
+    "lærling",
+    "fagskole",
+    "opplæring i bedrift",
+    "videregående nivå",
+    "gjennom videregående opplæring",
+)
+HIGHER_LEVELS = {"Doktorgrad", "Master", "Bachelor"}
+
+# Occupations where the keywords give the wrong level: they come from the text about
+# further education or admission, not from the requirement for the occupation itself.
 EDUCATION_OVERRIDES = {
+    "adjunkt": "Bachelor",  # trade certificate only counts together with teacher training
+    "yrkesfaglaerer": "Bachelor",  # same: teacher training on top of a trade certificate
+    "grafisk-designer": "Fagbrev/fagskole",  # upper secondary, vocational college or degree
+    "kunsthaandverker": "Fagbrev/fagskole",  # art college or four-year trade training
+    "avloeser": "Ingen formelle krav",
+    "e-sportsutoever": "Ingen formelle krav",
+    "idrettsutoever": "Ingen formelle krav",
     "helsesekretaer": "Videregående",  # 3-year upper secondary + authorisation
 }
 
@@ -115,14 +138,22 @@ CATEGORY_OVERRIDES = {
 
 
 def classify_education(edu_text):
-    """Map free-text education description to a standardized level."""
+    """Map free-text education description to the level needed for the occupation.
+
+    The highest level named wins, except that "Bachelor" gives way to a lower level
+    when the text also describes a vocational route (see VOCATIONAL_ROUTE).
+    """
     if not edu_text:
         return ""
-    lower = edu_text.lower()
-    for keyword, level in EDUCATION_LEVELS:
-        if keyword in lower:
-            return level
-    return ""
+    # A folk high school is not higher education, but the word contains "høgskole"
+    lower = re.sub(r"folkeh[øo][gy]e?skole", "", edu_text.lower())
+    level = next((lvl for kw, lvl in EDUCATION_LEVELS if kw in lower), "")
+    if level == "Bachelor" and any(word in lower for word in VOCATIONAL_ROUTE):
+        return next(
+            (lvl for kw, lvl in EDUCATION_LEVELS if kw in lower and lvl not in HIGHER_LEVELS),
+            level,
+        )
+    return level
 
 
 def main():
