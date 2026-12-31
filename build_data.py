@@ -175,7 +175,8 @@ def main():
     # First pass: find best STYRK code for each occupation
     occ_matches = []
     for occ in occupations:
-        styrk_codes = occ.get("styrk08", [])
+        group = occ.get("styrk_group")
+        styrk_codes = [group] if group else occ.get("styrk08", [])
 
         best_wage = None
         best_employed = None
@@ -242,7 +243,10 @@ def main():
         # Split employment evenly among occupations sharing the same STYRK code.
         # num_employed is a weight for sums and averages, not a count of people in
         # the occupation; code_employed is the number SSB publishes, for display.
-        if best_employed is not None and best_code:
+        # A whole main group gets no weight: its codes are counted through the others.
+        if m["occ"].get("styrk_group"):
+            best_employed = None
+        elif best_employed is not None and best_code:
             share_count = styrk_usage[best_code]
             best_employed = round(best_employed / share_count)
 

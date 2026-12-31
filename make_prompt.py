@@ -201,7 +201,7 @@ def main():
             edu = r["education"] if r["education"] else "?"
             rationale = r["rationale"].replace("|", "/").replace("\n", " ")
             agent = f"{r['agent']}/10" if r["agent"] is not None else "?"
-            lines.append(f"| {i} | {r['title']} | {fmt_pay(r['pay'])} | {fmt_jobs(r['code_jobs'])} | {r['code_occupations'] or '?'} | {edu} | {agent} | {rationale} |")
+            lines.append(f"| {i} | {r['title']} | {fmt_pay(r['pay'])} | {fmt_jobs(r['code_jobs'])} | {r['code_occupations'] or ('hele hovedgruppen' if r['code_jobs'] else '?')} | {edu} | {agent} | {rationale} |")
         lines.append("")
 
     # Write

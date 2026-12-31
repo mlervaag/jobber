@@ -262,6 +262,11 @@ def main():
             entry["code_jobs"] = int(row["code_employed"])
             entry["code_occupations"] = int(row["code_occupations"])
 
+        elif row["code_employed"]:
+            # A whole STYRK main group (GROUP_STYRK in occupations.py), without weight
+            entry["group_name"] = row["code_name"]
+            entry["group_jobs"] = int(row["code_employed"])
+
         # Half of the employees in the code earn between these two (SSB quartiles)
         if row["p25_pay_annual"] and row["p75_pay_annual"]:
             entry["pay_p25"] = int(row["p25_pay_annual"])

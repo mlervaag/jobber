@@ -97,7 +97,7 @@ Bunadtilvirker,bunadtilvirker,Håndverkere,7318,495720,436320,547560,102,"Vevere
 Buntmaker,buntmaker,Håndverkere,7531,591000,450360,632280,78,"Skreddere, buntmakere mv.",547,7,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/buntmaker
 Bussjåfør,bussjaafoer,"Prosess- og maskinoperatører, transportarbeidere mv.",8331,567240,537720,596880,8276,Bussjåfører og trikkeførere,16553,2,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/bussjafor
 Butikkmedarbeider,butikkmedarbeider,Salgs- og serviceyrker,5223,504240,410760,542880,40647,Butikkmedarbeidere,162588,4,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/butikkmedarbeider
-Butikksjef,butikksjef,Ledere,1420,664680,557520,866400,16980,Varehandelssjefer,33959,2,,https://utdanning.no/yrker/beskrivelse/butikksjef
+Butikksjef,butikksjef,Ledere,1420,664680,557520,866400,33959,Varehandelssjefer,33959,1,,https://utdanning.no/yrker/beskrivelse/butikksjef
 Bygg- og anleggsingeniør,bygg-og-anleggsingenioer,Høyskoleyrker,3112,800640,685920,959280,8546,Bygningsingeniører,17092,2,,https://utdanning.no/yrker/beskrivelse/bygg-_og_anleggsingenior
 Byggdrifter,byggdrifter,Salgs- og serviceyrker,5153,578280,525000,660480,7129,Vaktmestre,21386,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/byggdrifter
 Byggmontør,byggmontoer,Håndverkere,,,,,,,,,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/byggmontor
@@ -340,7 +340,7 @@ Landbrukssjef,landbrukssjef,Ledere,1311,815280,702000,982080,163,"Ledere i skogb
 Landmåler,landmaaler,Akademiske yrker,2165,765720,699480,849120,858,"Landmålere, kartografer mv.",858,1,Master,https://utdanning.no/yrker/beskrivelse/landmaler
 Landskapsarkitekt,landskapsarkitekt,Akademiske yrker,2162,870000,742560,1014960,933,Landskapsarkitekter,933,1,,https://utdanning.no/yrker/beskrivelse/landskapsarkitekt
 Lastebilsjåfør,lastebilsjaafoer,"Prosess- og maskinoperatører, transportarbeidere mv.",8322,498840,446160,565320,4998,"Bil-, drosje- og varebilførere",14995,3,Fagbrev/fagskole,https://utdanning.no/yrker/beskrivelse/lastebilsjafor
-Leder,leder,Ledere,1420,664680,557520,866400,16980,Varehandelssjefer,33959,2,,https://utdanning.no/yrker/beskrivelse/leder
+Leder,leder,Ledere,1,936240,,,,Ledere,240483,1,,https://utdanning.no/yrker/beskrivelse/leder
 Leder i bygg og anlegg,leder-i-bygg-og-anlegg,Ledere,1323,877680,720000,1121040,15779,Ledere av bygge- og anleggsvirksomhet,15779,1,Fagbrev/fagskole,
 Leder i olje- og gassutvinning,leder-i-olje-og-gassutvinning,Ledere,1322,1448040,1140600,1852800,7857,Ledere av olje- og gassutvinning mv.,7857,1,Bachelor,
 Lege,lege,Akademiske yrker,2211,996960,785040,1344240,3734,Allmennpraktiserende leger,7468,2,Master,https://utdanning.no/yrker/beskrivelse/lege

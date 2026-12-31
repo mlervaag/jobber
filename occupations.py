@@ -20,6 +20,13 @@ PRIMARY_STYRK = {
     "sivilingenioer": "2149",  # was 2146, geology and petroleum; 2149 is «Andre sivilingeniører»
 }
 
+# Occupations that are a whole STYRK main group rather than one code. They show SSB's
+# wage and employment for the group, but carry no weight in sums, since the codes in
+# the group are already counted through other occupations.
+GROUP_STYRK = {
+    "leder": "1",  # 26 codes, from chief executives to shop managers; the first was shop managers
+}
+
 
 def load_occupations():
     occupations = []
@@ -32,4 +39,6 @@ def load_occupations():
     for slug, code in PRIMARY_STYRK.items():
         occ = by_slug[slug]
         occ["styrk08"] = [code] + [c for c in occ["styrk08"] if c != code]
+    for slug, group in GROUP_STYRK.items():
+        by_slug[slug]["styrk_group"] = group
     return sorted(occupations, key=lambda o: o["title"])

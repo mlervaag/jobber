@@ -2194,8 +2194,9 @@ function showTooltip(d, mx, my) {
     tt.querySelector(".tt-stats").innerHTML = `
       <span class="label">Median \u00e5rsl\u00f8nn</span><span class="value">${formatPay(d.pay)}</span>
       ${d.pay_p25 ? `<span class="label">Halvparten tjener</span><span class="value">${d.pay_p25.toLocaleString("nb-NO")}\u2013${formatPay(d.pay_p75)}</span>` : ""}
-      <span class="label">Sysselsatte i yrkeskoden</span><span class="value">${formatNumber(d.code_jobs)}</span>
+      <span class="label">Sysselsatte i ${d.group_jobs ? "hovedgruppen" : "yrkeskoden"}</span><span class="value">${formatNumber(d.group_jobs || d.code_jobs)}</span>
       <span class="label">Utdanning</span><span class="value">${d.education || '\u2014'}</span>
+      ${d.group_jobs ? `<span class="tt-code">L\u00f8nn og antall gjelder hele SSBs hovedgruppe \u00ab${d.group_name}\u00bb</span>` : ""}
       ${d.code_jobs ? `<span class="tt-code">SSBs yrkeskode \u00ab${d.code_name}\u00bb${d.code_occupations > 1 ? `, felles for ${d.code_occupations} yrker her` : ""}</span>` : ""}
     `;
   }

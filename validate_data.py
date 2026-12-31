@@ -81,6 +81,8 @@ def check_occupations(path="site/data.json"):
                 err(f"{path} {d.get('slug')}: jobs without code_name/code_jobs/code_occupations")
             else:
                 by_code.setdefault(d["code_name"], []).append(d)
+        if d.get("group_jobs") and (d.get("jobs") or d.get("code_jobs") or not d.get("group_name")):
+            err(f"{path} {d.get('slug')}: a main group must have a name and no weight or code total")
     for name, group in by_code.items():
         n, total = group[0]["code_occupations"], group[0]["code_jobs"]
         if len(group) != n or any(d["code_jobs"] != total for d in group):

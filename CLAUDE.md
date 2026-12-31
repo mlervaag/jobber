@@ -86,7 +86,7 @@ Replaces score.py + score_agents.py + qa_agents.py for new runs (those stay for 
 
 ### Own occupations and code choice (`occupations.py`)
 
-Every script loads occupations through `load_occupations()`, never `yrker.json` directly. It adds `yrker_ekstra.json` and applies `PRIMARY_STYRK`, which picks a better STYRK code than the first one utdanning.no lists. An occupation gets wages and employment from one code only, so codes that are nobody's primary code drop out of the totals. New own occupations need a text, a blind v2 score (`scores_v2.json`, `scores.json`, `agent_scores.json`, the newest snapshot in `scoring/history/`) and a share image. `scoring/extra_v2.json` logs the 2026-12-31 round and its control occupations.
+Every script loads occupations through `load_occupations()`, never `yrker.json` directly. It adds `yrker_ekstra.json` and applies `PRIMARY_STYRK`, which picks a better STYRK code than the first one utdanning.no lists. `GROUP_STYRK` marks occupations that are a whole main group («Leder»): they show SSB's totals for the group (`group_jobs`, `group_name`) and have no weight (`jobs` is null). An occupation gets wages and employment from one code only, so codes that are nobody's primary code drop out of the totals. New own occupations need a text, a blind v2 score (`scores_v2.json`, `scores.json`, `agent_scores.json`, the newest snapshot in `scoring/history/`) and a share image. `scoring/extra_v2.json` logs the 2026-12-31 round and its control occupations.
 
 ### Industry scoring v2 (`score_industries.py`)
 

@@ -58,6 +58,7 @@ function find(q) {
 function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
 function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
 function codeJobs(d) {
+  if (d.group_jobs) return num(d.group_jobs) + '<br><small>hele hovedgruppen «' + esc(d.group_name) + '»</small>';
   if (!d.code_jobs) return '—';
   return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
     (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
