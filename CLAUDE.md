@@ -104,7 +104,7 @@ Single file, inline JS/CSS, canvas treemap (tile size = employment, color = scor
 
 - `yrker.json` — occupations from utdanning.no (descriptions, education, STYRK codes)
 - `styrk_categories.json` — STYRK-08 hierarchy
-- `ssb_data.json` — SSB wages and employment keyed by STYRK code
+- `ssb_data.json` — SSB wages (median, lower and upper quartile) and employment keyed by STYRK code
 - `ssb_business_data.json` — SSB industry × occupation, enterprises, revenue
 - `yrker.csv` — combined dataset
 - `scores.json`, `agent_scores.json`, `industry_scores.json` — LLM scores with Norwegian rationales

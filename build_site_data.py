@@ -265,6 +265,11 @@ def main():
             entry["code_jobs"] = int(row["code_employed"])
             entry["code_occupations"] = int(row["code_occupations"])
 
+        # Half of the employees in the code earn between these two (SSB quartiles)
+        if row["p25_pay_annual"] and row["p75_pay_annual"]:
+            entry["pay_p25"] = int(row["p25_pay_annual"])
+            entry["pay_p75"] = int(row["p75_pay_annual"])
+
         if agent_qa_from is not None:
             entry["agent_qa_from"] = agent_qa_from
 

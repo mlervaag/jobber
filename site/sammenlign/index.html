@@ -62,6 +62,7 @@ function codeJobs(d) {
   return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
     (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
 }
+function paySpread(d) { return d.pay_p25 ? num(d.pay_p25) + '–' + num(d.pay_p75) + '\u00a0kr' : '—'; }
 function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\u00a0%'; }
 function color(v) {
   var t = Math.max(0, Math.min(10, v)) / 10, s;
@@ -87,6 +88,7 @@ function render() {
     ['Tid der KI hjelper', da.aug != null ? da.aug + '\u00a0%' : '—', db.aug != null ? db.aug + '\u00a0%' : '—'],
     ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
     ['Median årslønn', a.pay ? num(a.pay) + '\u00a0kr' : '—', b.pay ? num(b.pay) + '\u00a0kr' : '—'],
+    ['Halvparten tjener mellom', paySpread(a), paySpread(b)],
     ['Sysselsatte i yrkeskoden', codeJobs(a), codeJobs(b)],
     ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
     ['Kvinner', pct(a.women_share), pct(b.women_share)],

@@ -220,12 +220,16 @@ def main():
             matched_employment += 1
 
         occ = m["occ"]
+        # Quartiles only from the same code as the median
+        spread = ssb_data.get(best_code, {}) if m["best_wage"] else {}
         rows.append({
             "title": occ["title"],
             "slug": occ["slug"],
             "category": m["category"],
             "styrk_code": best_code,
             "median_pay_annual": m["best_wage"] if m["best_wage"] else "",
+            "p25_pay_annual": spread.get("p25_annual", ""),
+            "p75_pay_annual": spread.get("p75_annual", ""),
             "num_employed": best_employed if best_employed else "",
             "code_name": styrk_cats.get(best_code, {}).get("name", ""),
             "code_employed": m["best_employed"] if best_code and m["best_employed"] else "",
@@ -237,7 +241,7 @@ def main():
     # Write CSV
     fieldnames = [
         "title", "slug", "category", "styrk_code",
-        "median_pay_annual", "num_employed", "code_name", "code_employed",
+        "median_pay_annual", "p25_pay_annual", "p75_pay_annual", "num_employed", "code_name", "code_employed",
         "code_occupations", "education", "url",
     ]
 

@@ -430,6 +430,15 @@ def code_note(d, noun, peers):
     return f'<p class="note">{text}</p>'
 
 
+def pay_note(d):
+    """Half of the employees earn between the quartiles SSB publishes for the code."""
+    if not d.get("pay_p25"):
+        return ""
+    whole_code = " Lønnstallene gjelder hele yrkeskoden." if d.get("code_occupations", 1) > 1 else ""
+    return (f'<p class="rank">Halvparten tjener mellom <strong>{fmt_int(d["pay_p25"])}</strong> og '
+            f'<strong>{fmt_pay(d["pay_p75"])}</strong> i året. En firedel tjener mindre og en firedel tjener mer.{whole_code}</p>')
+
+
 def people_section(d, noun):
     """Who works in the occupation, from SSB (fetch_ssb_profile.py)."""
     cells, notes = [], []
@@ -685,6 +694,7 @@ def occupation_page(d, info, ctx):
   <div class="stat"><b>{esc(d["education"] or "—")}</b><span>Utdanning</span></div>
   <div class="stat"><b style="color:{css_rgb(agent_rgb(agent))}">{agent}/10</b><span>Agentrisiko</span></div>
 </div>
+{pay_note(d)}
 {jobs_note}
 {facts_html}
 <p class="rank">{rank}</p>
@@ -871,6 +881,7 @@ function codeJobs(d) {
   return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
     (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
 }
+function paySpread(d) { return d.pay_p25 ? num(d.pay_p25) + '–' + num(d.pay_p75) + '\\u00a0kr' : '—'; }
 function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\\u00a0%'; }
 function color(v) {
   var t = Math.max(0, Math.min(10, v)) / 10, s;
@@ -896,6 +907,7 @@ function render() {
     ['Tid der KI hjelper', da.aug != null ? da.aug + '\\u00a0%' : '—', db.aug != null ? db.aug + '\\u00a0%' : '—'],
     ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
     ['Median årslønn', a.pay ? num(a.pay) + '\\u00a0kr' : '—', b.pay ? num(b.pay) + '\\u00a0kr' : '—'],
+    ['Halvparten tjener mellom', paySpread(a), paySpread(b)],
     ['Sysselsatte i yrkeskoden', codeJobs(a), codeJobs(b)],
     ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
     ['Kvinner', pct(a.women_share), pct(b.women_share)],
@@ -1150,14 +1162,14 @@ def data_csv(occupations, ctx):
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["yrke", "slug", "styrk08", "kategori", "ki_eksponering", "agentrisiko", "tidshorisont",
-                "andel_tid_ki_hjelper", "andel_tid_ki_overtar", "median_aarslonn", "yrkeskode_navn",
+                "andel_tid_ki_hjelper", "andel_tid_ki_overtar", "median_aarslonn", "nedre_kvartil_aarslonn", "ovre_kvartil_aarslonn", "yrkeskode_navn",
                 "sysselsatte_i_yrkeskoden", "yrker_i_yrkeskoden", "beregningsvekt", "utdanning",
                 "andel_kvinner", "vekst_10_aar", "begrunnelse", "url"])
     for o in sorted(occupations, key=lambda o: o["title"].lower()):
         v2 = ctx["v2"].get(o["slug"], {})
         w.writerow([o["title"], o["slug"], ctx["styrk"].get(o["slug"], ""), o["category"], o["exposure"],
                     o["agent_autonomy"], v2.get("horizon", ""), ctx["details"].get(o["slug"], {}).get("aug", ""), ctx["details"].get(o["slug"], {}).get("aut", ""),
-                    o["pay"] or "", o.get("code_name", ""), o.get("code_jobs", ""),
+                    o["pay"] or "", o.get("pay_p25", ""), o.get("pay_p75", ""), o.get("code_name", ""), o.get("code_jobs", ""),
                     o.get("code_occupations", ""), o["jobs"] or "", o["education"] or "", o.get("women_share", ""),
                     o.get("growth_10y", ""), o["exposure_rationale"], f"{SITE_URL}/yrke/{o['slug']}/"])
     return buf.getvalue()

@@ -33,7 +33,7 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
 | Kilde | Data |
 |-------|------|
 | [utdanning.no API](https://utdanning.no) | Yrkesbeskrivelser, utdanningskrav, STYRK-08-koder |
-| [SSB Tabell 11418](https://www.ssb.no/statbank/table/11418/) | Median månedslønn per yrke |
+| [SSB Tabell 11418](https://www.ssb.no/statbank/table/11418/) | Månedslønn per yrke: median og kvartiler |
 | [SSB Tabell 12542](https://www.ssb.no/statbank/table/12542/) | Antall sysselsatte per yrke |
 | [SSB Klass API](https://data.ssb.no/api/klass/v1/) | STYRK-08 yrkesklassifisering |
 | [SSB StatBank](https://www.ssb.no/statbank/) | Studentopptakstrender (2001–2024) |

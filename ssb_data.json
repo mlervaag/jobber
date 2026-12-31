@@ -21,6 +21,8 @@
     "code": "0000",
     "median_monthly": 42820,
     "median_annual": 513840,
+    "p25_annual": 388800,
+    "p75_annual": 629040,
     "employed": 158695
   },
   "01": {
@@ -39,6 +41,8 @@
     "code": "0110",
     "median_monthly": 88010,
     "median_annual": 1056120,
+    "p25_annual": 869880,
+    "p75_annual": 1307280,
     "employed": 4953
   },
   "02": {
@@ -57,6 +61,8 @@
     "code": "0210",
     "median_monthly": 80760,
     "median_annual": 969120,
+    "p25_annual": 782880,
+    "p75_annual": 1202280,
     "employed": 5021
   },
   "03": {
@@ -75,6 +81,8 @@
     "code": "0310",
     "median_monthly": 55680,
     "median_annual": 668160,
+    "p25_annual": 543480,
+    "p75_annual": 902400,
     "employed": 15466
   },
   "0b": {
@@ -103,18 +111,24 @@
     "code": "1111",
     "median_monthly": 88680,
     "median_annual": 1064160,
+    "p25_annual": 877800,
+    "p75_annual": 1215000,
     "employed": 1197
   },
   "1112": {
     "code": "1112",
     "median_monthly": 119520,
     "median_annual": 1434240,
+    "p25_annual": 1128360,
+    "p75_annual": 1847160,
     "employed": 984
   },
   "1114": {
     "code": "1114",
     "median_monthly": 75250,
     "median_annual": 903000,
+    "p25_annual": 729000,
+    "p75_annual": 1124400,
     "employed": 2317
   },
   "112": {
@@ -127,6 +141,8 @@
     "code": "1120",
     "median_monthly": 84000,
     "median_annual": 1008000,
+    "p25_annual": 748080,
+    "p75_annual": 1500000,
     "employed": 36812
   },
   "12": {
@@ -145,24 +161,32 @@
     "code": "1211",
     "median_monthly": 101670,
     "median_annual": 1220040,
+    "p25_annual": 990000,
+    "p75_annual": 1601160,
     "employed": 8708
   },
   "1212": {
     "code": "1212",
     "median_monthly": 96670,
     "median_annual": 1160040,
+    "p25_annual": 956280,
+    "p75_annual": 1453200,
     "employed": 2328
   },
   "1213": {
     "code": "1213",
     "median_monthly": 85560,
     "median_annual": 1026720,
+    "p25_annual": 919560,
+    "p75_annual": 1139880,
     "employed": 4885
   },
   "1219": {
     "code": "1219",
     "median_monthly": 79170,
     "median_annual": 950040,
+    "p25_annual": 801960,
+    "p75_annual": 1202160,
     "employed": 25547
   },
   "122": {
@@ -175,18 +199,24 @@
     "code": "1221",
     "median_monthly": 89170,
     "median_annual": 1070040,
+    "p25_annual": 874320,
+    "p75_annual": 1346760,
     "employed": 15949
   },
   "1222": {
     "code": "1222",
     "median_monthly": 83130,
     "median_annual": 997560,
+    "p25_annual": 780000,
+    "p75_annual": 1248360,
     "employed": 1861
   },
   "1223": {
     "code": "1223",
     "median_monthly": 96010,
     "median_annual": 1152120,
+    "p25_annual": 950040,
+    "p75_annual": 1426200,
     "employed": 3085
   },
   "13": {
@@ -205,12 +235,16 @@
     "code": "1311",
     "median_monthly": 67940,
     "median_annual": 815280,
+    "p25_annual": 702000,
+    "p75_annual": 982080,
     "employed": 652
   },
   "1312": {
     "code": "1312",
     "median_monthly": 88000,
     "median_annual": 1056000,
+    "p25_annual": 884520,
+    "p75_annual": 1269240,
     "employed": 388
   },
   "132": {
@@ -223,24 +257,32 @@
     "code": "1321",
     "median_monthly": 83330,
     "median_annual": 999960,
+    "p25_annual": 800040,
+    "p75_annual": 1278360,
     "employed": 12518
   },
   "1322": {
     "code": "1322",
     "median_monthly": 120670,
     "median_annual": 1448040,
+    "p25_annual": 1140600,
+    "p75_annual": 1852800,
     "employed": 7857
   },
   "1323": {
     "code": "1323",
     "median_monthly": 73140,
     "median_annual": 877680,
+    "p25_annual": 720000,
+    "p75_annual": 1121040,
     "employed": 15779
   },
   "1324": {
     "code": "1324",
     "median_monthly": 79220,
     "median_annual": 950640,
+    "p25_annual": 744720,
+    "p75_annual": 1209240,
     "employed": 8822
   },
   "133": {
@@ -253,6 +295,8 @@
     "code": "1330",
     "median_monthly": 98510,
     "median_annual": 1182120,
+    "p25_annual": 930240,
+    "p75_annual": 1471080,
     "employed": 6046
   },
   "134": {
@@ -265,42 +309,56 @@
     "code": "1341",
     "median_monthly": 68600,
     "median_annual": 823200,
+    "p25_annual": 769560,
+    "p75_annual": 873720,
     "employed": 4004
   },
   "1342": {
     "code": "1342",
     "median_monthly": 71330,
     "median_annual": 855960,
+    "p25_annual": 781920,
+    "p75_annual": 1010400,
     "employed": 12411
   },
   "1343": {
     "code": "1343",
     "median_monthly": 74530,
     "median_annual": 894360,
+    "p25_annual": 803160,
+    "p75_annual": 990480,
     "employed": 2113
   },
   "1344": {
     "code": "1344",
     "median_monthly": 67070,
     "median_annual": 804840,
+    "p25_annual": 725520,
+    "p75_annual": 937440,
     "employed": 1700
   },
   "1345": {
     "code": "1345",
     "median_monthly": 75610,
     "median_annual": 907320,
+    "p25_annual": 830040,
+    "p75_annual": 992040,
     "employed": 11303
   },
   "1346": {
     "code": "1346",
     "median_monthly": 108190,
     "median_annual": 1298280,
+    "p25_annual": 1033680,
+    "p75_annual": 1704840,
     "employed": 5012
   },
   "1349": {
     "code": "1349",
     "median_monthly": 85320,
     "median_annual": 1023840,
+    "p25_annual": 849960,
+    "p75_annual": 1293120,
     "employed": 5727
   },
   "14": {
@@ -319,12 +377,16 @@
     "code": "1411",
     "median_monthly": 52610,
     "median_annual": 631320,
+    "p25_annual": 553560,
+    "p75_annual": 797160,
     "employed": 748
   },
   "1412": {
     "code": "1412",
     "median_monthly": 50770,
     "median_annual": 609240,
+    "p25_annual": 534240,
+    "p75_annual": 727560,
     "employed": 3739
   },
   "142": {
@@ -337,6 +399,8 @@
     "code": "1420",
     "median_monthly": 55390,
     "median_annual": 664680,
+    "p25_annual": 557520,
+    "p75_annual": 866400,
     "employed": 33959
   },
   "143": {
@@ -349,12 +413,16 @@
     "code": "1431",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 637200,
+    "p75_annual": 889560,
     "employed": 2868
   },
   "1439": {
     "code": "1439",
     "median_monthly": 55000,
     "median_annual": 660000,
+    "p25_annual": 545400,
+    "p75_annual": 840000,
     "employed": 1164
   },
   "2": {
@@ -379,24 +447,32 @@
     "code": "2111",
     "median_monthly": 75790,
     "median_annual": 909480,
+    "p25_annual": 777480,
+    "p75_annual": 1101960,
     "employed": 523
   },
   "2112": {
     "code": "2112",
     "median_monthly": 66690,
     "median_annual": 800280,
+    "p25_annual": 726840,
+    "p75_annual": 874920,
     "employed": 298
   },
   "2113": {
     "code": "2113",
     "median_monthly": 78390,
     "median_annual": 940680,
+    "p25_annual": 795000,
+    "p75_annual": 1131840,
     "employed": 923
   },
   "2114": {
     "code": "2114",
     "median_monthly": 93990,
     "median_annual": 1127880,
+    "p25_annual": 862560,
+    "p75_annual": 1515000,
     "employed": 2765
   },
   "212": {
@@ -409,6 +485,8 @@
     "code": "2120",
     "median_monthly": 66400,
     "median_annual": 796800,
+    "p25_annual": 689760,
+    "p75_annual": 956160,
     "employed": 1759
   },
   "213": {
@@ -421,18 +499,24 @@
     "code": "2131",
     "median_monthly": 68640,
     "median_annual": 823680,
+    "p25_annual": 717600,
+    "p75_annual": 953400,
     "employed": 1819
   },
   "2132": {
     "code": "2132",
     "median_monthly": 61830,
     "median_annual": 741960,
+    "p25_annual": 641160,
+    "p75_annual": 835920,
     "employed": 593
   },
   "2133": {
     "code": "2133",
     "median_monthly": 66430,
     "median_annual": 797160,
+    "p25_annual": 685680,
+    "p75_annual": 982560,
     "employed": 1131
   },
   "214": {
@@ -445,42 +529,56 @@
     "code": "2141",
     "median_monthly": 68690,
     "median_annual": 824280,
+    "p25_annual": 743640,
+    "p75_annual": 976080,
     "employed": 1137
   },
   "2142": {
     "code": "2142",
     "median_monthly": 75990,
     "median_annual": 911880,
+    "p25_annual": 771840,
+    "p75_annual": 1112280,
     "employed": 26601
   },
   "2143": {
     "code": "2143",
     "median_monthly": 78690,
     "median_annual": 944280,
+    "p25_annual": 771000,
+    "p75_annual": 1165320,
     "employed": 541
   },
   "2144": {
     "code": "2144",
     "median_monthly": 87200,
     "median_annual": 1046400,
+    "p25_annual": 862440,
+    "p75_annual": 1269840,
     "employed": 4903
   },
   "2145": {
     "code": "2145",
     "median_monthly": 72440,
     "median_annual": 869280,
+    "p25_annual": 731880,
+    "p75_annual": 1140840,
     "employed": 842
   },
   "2146": {
     "code": "2146",
     "median_monthly": 98500,
     "median_annual": 1182000,
+    "p25_annual": 950400,
+    "p75_annual": 1431720,
     "employed": 11576
   },
   "2149": {
     "code": "2149",
     "median_monthly": 77770,
     "median_annual": 933240,
+    "p25_annual": 789360,
+    "p75_annual": 1123680,
     "employed": 7570
   },
   "215": {
@@ -493,18 +591,24 @@
     "code": "2151",
     "median_monthly": 84580,
     "median_annual": 1014960,
+    "p25_annual": 859560,
+    "p75_annual": 1212840,
     "employed": 4573
   },
   "2152": {
     "code": "2152",
     "median_monthly": 83330,
     "median_annual": 999960,
+    "p25_annual": 824040,
+    "p75_annual": 1219200,
     "employed": 4569
   },
   "2153": {
     "code": "2153",
     "median_monthly": 81100,
     "median_annual": 973200,
+    "p25_annual": 812520,
+    "p75_annual": 1216200,
     "employed": 684
   },
   "216": {
@@ -517,36 +621,48 @@
     "code": "2161",
     "median_monthly": 75010,
     "median_annual": 900120,
+    "p25_annual": 763800,
+    "p75_annual": 1050000,
     "employed": 6269
   },
   "2162": {
     "code": "2162",
     "median_monthly": 72500,
     "median_annual": 870000,
+    "p25_annual": 742560,
+    "p75_annual": 1014960,
     "employed": 933
   },
   "2163": {
     "code": "2163",
     "median_monthly": 62670,
     "median_annual": 752040,
+    "p25_annual": 637440,
+    "p75_annual": 908520,
     "employed": 876
   },
   "2164": {
     "code": "2164",
     "median_monthly": 68140,
     "median_annual": 817680,
+    "p25_annual": 712680,
+    "p75_annual": 950040,
     "employed": 1442
   },
   "2165": {
     "code": "2165",
     "median_monthly": 63810,
     "median_annual": 765720,
+    "p25_annual": 699480,
+    "p75_annual": 849120,
     "employed": 858
   },
   "2166": {
     "code": "2166",
     "median_monthly": 60520,
     "median_annual": 726240,
+    "p25_annual": 609960,
+    "p75_annual": 874320,
     "employed": 4754
   },
   "22": {
@@ -565,12 +681,16 @@
     "code": "2211",
     "median_monthly": 83080,
     "median_annual": 996960,
+    "p25_annual": 785040,
+    "p75_annual": 1344240,
     "employed": 7468
   },
   "2212": {
     "code": "2212",
     "median_monthly": 107160,
     "median_annual": 1285920,
+    "p25_annual": 1050720,
+    "p75_annual": 1547400,
     "employed": 17443
   },
   "222": {
@@ -583,24 +703,32 @@
     "code": "2221",
     "median_monthly": 63810,
     "median_annual": 765720,
+    "p25_annual": 698160,
+    "p75_annual": 840360,
     "employed": 29478
   },
   "2222": {
     "code": "2222",
     "median_monthly": 69660,
     "median_annual": 835920,
+    "p25_annual": 754800,
+    "p75_annual": 927600,
     "employed": 2813
   },
   "2223": {
     "code": "2223",
     "median_monthly": 57830,
     "median_annual": 693960,
+    "p25_annual": 624360,
+    "p75_annual": 756480,
     "employed": 60208
   },
   "2224": {
     "code": "2224",
     "median_monthly": 57190,
     "median_annual": 686280,
+    "p25_annual": 621960,
+    "p75_annual": 743400,
     "employed": 22457
   },
   "225": {
@@ -613,6 +741,8 @@
     "code": "2250",
     "median_monthly": 66270,
     "median_annual": 795240,
+    "p25_annual": 648000,
+    "p75_annual": 940200,
     "employed": 1821
   },
   "226": {
@@ -625,48 +755,64 @@
     "code": "2261",
     "median_monthly": 75000,
     "median_annual": 900000,
+    "p25_annual": 749640,
+    "p75_annual": 1070880,
     "employed": 3024
   },
   "2262": {
     "code": "2262",
     "median_monthly": 62840,
     "median_annual": 754080,
+    "p25_annual": 683640,
+    "p75_annual": 857040,
     "employed": 1865
   },
   "2263": {
     "code": "2263",
     "median_monthly": 66740,
     "median_annual": 800880,
+    "p25_annual": 699960,
+    "p75_annual": 969960,
     "employed": 130
   },
   "2264": {
     "code": "2264",
     "median_monthly": 54350,
     "median_annual": 652200,
+    "p25_annual": 578280,
+    "p75_annual": 715680,
     "employed": 6109
   },
   "2265": {
     "code": "2265",
     "median_monthly": 59380,
     "median_annual": 712560,
+    "p25_annual": 649440,
+    "p75_annual": 810360,
     "employed": 991
   },
   "2266": {
     "code": "2266",
     "median_monthly": 54410,
     "median_annual": 652920,
+    "p25_annual": 608040,
+    "p75_annual": 741600,
     "employed": 732
   },
   "2267": {
     "code": "2267",
     "median_monthly": 52780,
     "median_annual": 633360,
+    "p25_annual": 572160,
+    "p75_annual": 692400,
     "employed": 3117
   },
   "2269": {
     "code": "2269",
     "median_monthly": 65900,
     "median_annual": 790800,
+    "p25_annual": 672360,
+    "p75_annual": 913800,
     "employed": 374
   },
   "23": {
@@ -685,6 +831,8 @@
     "code": "2310",
     "median_monthly": 62740,
     "median_annual": 752880,
+    "p25_annual": 601800,
+    "p75_annual": 898560,
     "employed": 30479
   },
   "232": {
@@ -697,6 +845,8 @@
     "code": "2320",
     "median_monthly": 56300,
     "median_annual": 675600,
+    "p25_annual": 621960,
+    "p75_annual": 737400,
     "employed": 882
   },
   "233": {
@@ -709,6 +859,8 @@
     "code": "2330",
     "median_monthly": 61930,
     "median_annual": 743160,
+    "p25_annual": 686640,
+    "p75_annual": 816000,
     "employed": 26944
   },
   "234": {
@@ -721,12 +873,16 @@
     "code": "2341",
     "median_monthly": 58750,
     "median_annual": 705000,
+    "p25_annual": 656520,
+    "p75_annual": 755160,
     "employed": 80404
   },
   "2342": {
     "code": "2342",
     "median_monthly": 53550,
     "median_annual": 642600,
+    "p25_annual": 578520,
+    "p75_annual": 669360,
     "employed": 34312
   },
   "235": {
@@ -739,30 +895,40 @@
     "code": "2351",
     "median_monthly": 65980,
     "median_annual": 791760,
+    "p25_annual": 662520,
+    "p75_annual": 849960,
     "employed": 2034
   },
   "2352": {
     "code": "2352",
     "median_monthly": 56610,
     "median_annual": 679320,
+    "p25_annual": 643440,
+    "p75_annual": 727560,
     "employed": 2923
   },
   "2353": {
     "code": "2353",
     "median_monthly": 46670,
     "median_annual": 560040,
+    "p25_annual": 519960,
+    "p75_annual": 642960,
     "employed": 260
   },
   "2354": {
     "code": "2354",
     "median_monthly": 56680,
     "median_annual": 680160,
+    "p25_annual": 621960,
+    "p75_annual": 744840,
     "employed": 3100
   },
   "2355": {
     "code": "2355",
     "median_monthly": 50970,
     "median_annual": 611640,
+    "p25_annual": 516000,
+    "p75_annual": 716160,
     "employed": 324
   },
   "2356": {
@@ -773,6 +939,8 @@
     "code": "2359",
     "median_monthly": 57220,
     "median_annual": 686640,
+    "p25_annual": 600000,
+    "p75_annual": 804960,
     "employed": 2824
   },
   "24": {
@@ -791,18 +959,24 @@
     "code": "2411",
     "median_monthly": 72300,
     "median_annual": 867600,
+    "p25_annual": 712680,
+    "p75_annual": 1062840,
     "employed": 14913
   },
   "2412": {
     "code": "2412",
     "median_monthly": 74680,
     "median_annual": 896160,
+    "p25_annual": 745440,
+    "p75_annual": 1137960,
     "employed": 9752
   },
   "2413": {
     "code": "2413",
     "median_monthly": 75360,
     "median_annual": 904320,
+    "p25_annual": 744120,
+    "p75_annual": 1143600,
     "employed": 17077
   },
   "242": {
@@ -815,24 +989,32 @@
     "code": "2421",
     "median_monthly": 70310,
     "median_annual": 843720,
+    "p25_annual": 690960,
+    "p75_annual": 1083000,
     "employed": 14366
   },
   "2422": {
     "code": "2422",
     "median_monthly": 61630,
     "median_annual": 739560,
+    "p25_annual": 646440,
+    "p75_annual": 849960,
     "employed": 90317
   },
   "2423": {
     "code": "2423",
     "median_monthly": 66480,
     "median_annual": 797760,
+    "p25_annual": 682680,
+    "p75_annual": 957720,
     "employed": 16012
   },
   "2424": {
     "code": "2424",
     "median_monthly": 65280,
     "median_annual": 783360,
+    "p25_annual": 687960,
+    "p75_annual": 916920,
     "employed": 1110
   },
   "243": {
@@ -845,24 +1027,32 @@
     "code": "2431",
     "median_monthly": 60800,
     "median_annual": 729600,
+    "p25_annual": 621840,
+    "p75_annual": 880920,
     "employed": 9185
   },
   "2432": {
     "code": "2432",
     "median_monthly": 64330,
     "median_annual": 771960,
+    "p25_annual": 671040,
+    "p75_annual": 912840,
     "employed": 4509
   },
   "2433": {
     "code": "2433",
     "median_monthly": 76120,
     "median_annual": 913440,
+    "p25_annual": 780000,
+    "p75_annual": 1060920,
     "employed": 2997
   },
   "2434": {
     "code": "2434",
     "median_monthly": 73790,
     "median_annual": 885480,
+    "p25_annual": 725040,
+    "p75_annual": 1139640,
     "employed": 689
   },
   "25": {
@@ -881,30 +1071,40 @@
     "code": "2511",
     "median_monthly": 76330,
     "median_annual": 915960,
+    "p25_annual": 770760,
+    "p75_annual": 1096680,
     "employed": 33243
   },
   "2512": {
     "code": "2512",
     "median_monthly": 77420,
     "median_annual": 929040,
+    "p25_annual": 759960,
+    "p75_annual": 1125840,
     "employed": 8156
   },
   "2513": {
     "code": "2513",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 609960,
+    "p75_annual": 937560,
     "employed": 755
   },
   "2514": {
     "code": "2514",
     "median_monthly": 70700,
     "median_annual": 848400,
+    "p25_annual": 734040,
+    "p75_annual": 1007040,
     "employed": 343
   },
   "2519": {
     "code": "2519",
     "median_monthly": 74170,
     "median_annual": 890040,
+    "p25_annual": 720000,
+    "p75_annual": 1100040,
     "employed": 21927
   },
   "252": {
@@ -917,12 +1117,16 @@
     "code": "2521",
     "median_monthly": 75150,
     "median_annual": 901800,
+    "p25_annual": 737880,
+    "p75_annual": 1089000,
     "employed": 517
   },
   "2522": {
     "code": "2522",
     "median_monthly": 66240,
     "median_annual": 794880,
+    "p25_annual": 680280,
+    "p75_annual": 1006080,
     "employed": 1580
   },
   "2523": {
@@ -933,6 +1137,8 @@
     "code": "2529",
     "median_monthly": 78010,
     "median_annual": 936120,
+    "p25_annual": 787800,
+    "p75_annual": 1112040,
     "employed": 1762
   },
   "26": {
@@ -951,18 +1157,24 @@
     "code": "2611",
     "median_monthly": 80830,
     "median_annual": 969960,
+    "p25_annual": 779400,
+    "p75_annual": 1272720,
     "employed": 11520
   },
   "2612": {
     "code": "2612",
     "median_monthly": 118470,
     "median_annual": 1421640,
+    "p25_annual": 1017120,
+    "p75_annual": 1492440,
     "employed": 857
   },
   "2619": {
     "code": "2619",
     "median_monthly": 72920,
     "median_annual": 875040,
+    "p25_annual": 702960,
+    "p75_annual": 1193040,
     "employed": 1192
   },
   "262": {
@@ -975,12 +1187,16 @@
     "code": "2621",
     "median_monthly": 56080,
     "median_annual": 672960,
+    "p25_annual": 599880,
+    "p75_annual": 755160,
     "employed": 1607
   },
   "2622": {
     "code": "2622",
     "median_monthly": 53360,
     "median_annual": 640320,
+    "p25_annual": 601560,
+    "p75_annual": 690720,
     "employed": 2470
   },
   "263": {
@@ -993,36 +1209,48 @@
     "code": "2631",
     "median_monthly": 71120,
     "median_annual": 853440,
+    "p25_annual": 745560,
+    "p75_annual": 1063320,
     "employed": 1168
   },
   "2632": {
     "code": "2632",
     "median_monthly": 68360,
     "median_annual": 820320,
+    "p25_annual": 727080,
+    "p75_annual": 969000,
     "employed": 1161
   },
   "2633": {
     "code": "2633",
     "median_monthly": 58380,
     "median_annual": 700560,
+    "p25_annual": 654720,
+    "p75_annual": 797400,
     "employed": 259
   },
   "2634": {
     "code": "2634",
     "median_monthly": 66270,
     "median_annual": 795240,
+    "p25_annual": 707280,
+    "p75_annual": 978480,
     "employed": 9490
   },
   "2635": {
     "code": "2635",
     "median_monthly": 56000,
     "median_annual": 672000,
+    "p25_annual": 618000,
+    "p75_annual": 726360,
     "employed": 15329
   },
   "2636": {
     "code": "2636",
     "median_monthly": 64500,
     "median_annual": 774000,
+    "p25_annual": 676680,
+    "p75_annual": 883920,
     "employed": 2194
   },
   "264": {
@@ -1035,18 +1263,24 @@
     "code": "2641",
     "median_monthly": 66300,
     "median_annual": 795600,
+    "p25_annual": 694320,
+    "p75_annual": 945000,
     "employed": 1165
   },
   "2642": {
     "code": "2642",
     "median_monthly": 64630,
     "median_annual": 775560,
+    "p25_annual": 695160,
+    "p75_annual": 889320,
     "employed": 7503
   },
   "2643": {
     "code": "2643",
     "median_monthly": 53990,
     "median_annual": 647880,
+    "p25_annual": 542040,
+    "p75_annual": 778680,
     "employed": 2154
   },
   "265": {
@@ -1059,42 +1293,56 @@
     "code": "2651",
     "median_monthly": 50510,
     "median_annual": 606120,
+    "p25_annual": 516000,
+    "p75_annual": 744000,
     "employed": 356
   },
   "2652": {
     "code": "2652",
     "median_monthly": 61710,
     "median_annual": 740520,
+    "p25_annual": 630240,
+    "p75_annual": 808320,
     "employed": 2283
   },
   "2653": {
     "code": "2653",
     "median_monthly": 54670,
     "median_annual": 656040,
+    "p25_annual": 576000,
+    "p75_annual": 716400,
     "employed": 273
   },
   "2654": {
     "code": "2654",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 624000,
+    "p75_annual": 900000,
     "employed": 1284
   },
   "2655": {
     "code": "2655",
     "median_monthly": 53840,
     "median_annual": 646080,
+    "p25_annual": 592440,
+    "p75_annual": 702240,
     "employed": 576
   },
   "2656": {
     "code": "2656",
     "median_monthly": 72900,
     "median_annual": 874800,
+    "p25_annual": 701280,
+    "p75_annual": 999960,
     "employed": 294
   },
   "2659": {
     "code": "2659",
     "median_monthly": 57730,
     "median_annual": 692760,
+    "p25_annual": 480000,
+    "p75_annual": 870000,
     "employed": 249
   },
   "31": {
@@ -1113,48 +1361,64 @@
     "code": "3112",
     "median_monthly": 66720,
     "median_annual": 800640,
+    "p25_annual": 685920,
+    "p75_annual": 959280,
     "employed": 17092
   },
   "3113": {
     "code": "3113",
     "median_monthly": 72390,
     "median_annual": 868680,
+    "p25_annual": 764400,
+    "p75_annual": 1003560,
     "employed": 5852
   },
   "3114": {
     "code": "3114",
     "median_monthly": 70830,
     "median_annual": 849960,
+    "p25_annual": 720000,
+    "p75_annual": 1014120,
     "employed": 15127
   },
   "3115": {
     "code": "3115",
     "median_monthly": 65440,
     "median_annual": 785280,
+    "p25_annual": 679320,
+    "p75_annual": 927120,
     "employed": 8733
   },
   "3116": {
     "code": "3116",
     "median_monthly": 66310,
     "median_annual": 795720,
+    "p25_annual": 667800,
+    "p75_annual": 975360,
     "employed": 2772
   },
   "3117": {
     "code": "3117",
     "median_monthly": 85470,
     "median_annual": 1025640,
+    "p25_annual": 825720,
+    "p75_annual": 1324080,
     "employed": 14171
   },
   "3118": {
     "code": "3118",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 668760,
+    "p75_annual": 842880,
     "employed": 2132
   },
   "3119": {
     "code": "3119",
     "median_monthly": 68780,
     "median_annual": 825360,
+    "p25_annual": 697560,
+    "p75_annual": 986520,
     "employed": 29295
   },
   "312": {
@@ -1167,18 +1431,24 @@
     "code": "3121",
     "median_monthly": 72610,
     "median_annual": 871320,
+    "p25_annual": 791040,
+    "p75_annual": 1034880,
     "employed": 161
   },
   "3122": {
     "code": "3122",
     "median_monthly": 60350,
     "median_annual": 724200,
+    "p25_annual": 654720,
+    "p75_annual": 833880,
     "employed": 4173
   },
   "3123": {
     "code": "3123",
     "median_monthly": 66550,
     "median_annual": 798600,
+    "p25_annual": 696960,
+    "p75_annual": 933840,
     "employed": 11898
   },
   "313": {
@@ -1191,6 +1461,8 @@
     "code": "3131",
     "median_monthly": 72360,
     "median_annual": 868320,
+    "p25_annual": 757080,
+    "p75_annual": 1113000,
     "employed": 1657
   },
   "3132": {
@@ -1201,18 +1473,24 @@
     "code": "3133",
     "median_monthly": 67060,
     "median_annual": 804720,
+    "p25_annual": 669480,
+    "p75_annual": 955440,
     "employed": 304
   },
   "3134": {
     "code": "3134",
     "median_monthly": 78930,
     "median_annual": 947160,
+    "p25_annual": 807720,
+    "p75_annual": 1080000,
     "employed": 1722
   },
   "3135": {
     "code": "3135",
     "median_monthly": 58420,
     "median_annual": 701040,
+    "p25_annual": 626640,
+    "p75_annual": 780000,
     "employed": 184
   },
   "3139": {
@@ -1229,18 +1507,24 @@
     "code": "3141",
     "median_monthly": 51790,
     "median_annual": 621480,
+    "p25_annual": 543960,
+    "p75_annual": 697560,
     "employed": 1373
   },
   "3142": {
     "code": "3142",
     "median_monthly": 58690,
     "median_annual": 704280,
+    "p25_annual": 599280,
+    "p75_annual": 825000,
     "employed": 591
   },
   "3143": {
     "code": "3143",
     "median_monthly": 60230,
     "median_annual": 722760,
+    "p25_annual": 660480,
+    "p75_annual": 798960,
     "employed": 647
   },
   "315": {
@@ -1253,30 +1537,40 @@
     "code": "3151",
     "median_monthly": 81310,
     "median_annual": 975720,
+    "p25_annual": 828600,
+    "p75_annual": 1181760,
     "employed": 3105
   },
   "3152": {
     "code": "3152",
     "median_monthly": 80000,
     "median_annual": 960000,
+    "p25_annual": 810840,
+    "p75_annual": 1118520,
     "employed": 6965
   },
   "3153": {
     "code": "3153",
     "median_monthly": 118440,
     "median_annual": 1421280,
+    "p25_annual": 878760,
+    "p75_annual": 1864200,
     "employed": 1813
   },
   "3154": {
     "code": "3154",
     "median_monthly": 121910,
     "median_annual": 1462920,
+    "p25_annual": 965400,
+    "p75_annual": 1749360,
     "employed": 520
   },
   "3155": {
     "code": "3155",
     "median_monthly": 87240,
     "median_annual": 1046880,
+    "p25_annual": 926880,
+    "p75_annual": 1127880,
     "employed": 586
   },
   "32": {
@@ -1295,24 +1589,32 @@
     "code": "3211",
     "median_monthly": 58080,
     "median_annual": 696960,
+    "p25_annual": 621000,
+    "p75_annual": 743400,
     "employed": 3149
   },
   "3212": {
     "code": "3212",
     "median_monthly": 56270,
     "median_annual": 675240,
+    "p25_annual": 613560,
+    "p75_annual": 739920,
     "employed": 7190
   },
   "3213": {
     "code": "3213",
     "median_monthly": 53260,
     "median_annual": 639120,
+    "p25_annual": 579960,
+    "p75_annual": 703080,
     "employed": 2197
   },
   "3214": {
     "code": "3214",
     "median_monthly": 57630,
     "median_annual": 691560,
+    "p25_annual": 589200,
+    "p75_annual": 819960,
     "employed": 1023
   },
   "323": {
@@ -1325,6 +1627,8 @@
     "code": "3230",
     "median_monthly": 55000,
     "median_annual": 660000,
+    "p25_annual": 529200,
+    "p75_annual": 785520,
     "employed": 206
   },
   "324": {
@@ -1337,6 +1641,8 @@
     "code": "3240",
     "median_monthly": 42290,
     "median_annual": 507480,
+    "p25_annual": 448560,
+    "p75_annual": 573960,
     "employed": 1106
   },
   "325": {
@@ -1349,36 +1655,48 @@
     "code": "3251",
     "median_monthly": 51460,
     "median_annual": 617520,
+    "p25_annual": 545760,
+    "p75_annual": 669120,
     "employed": 1065
   },
   "3254": {
     "code": "3254",
     "median_monthly": 55940,
     "median_annual": 671280,
+    "p25_annual": 600000,
+    "p75_annual": 765240,
     "employed": 1428
   },
   "3256": {
     "code": "3256",
     "median_monthly": 45710,
     "median_annual": 548520,
+    "p25_annual": 521880,
+    "p75_annual": 570960,
     "employed": 9231
   },
   "3257": {
     "code": "3257",
     "median_monthly": 69150,
     "median_annual": 829800,
+    "p25_annual": 703800,
+    "p75_annual": 1080000,
     "employed": 5524
   },
   "3258": {
     "code": "3258",
     "median_monthly": 59260,
     "median_annual": 711120,
+    "p25_annual": 629160,
+    "p75_annual": 774120,
     "employed": 5604
   },
   "3259": {
     "code": "3259",
     "median_monthly": 51850,
     "median_annual": 622200,
+    "p25_annual": 575040,
+    "p75_annual": 722880,
     "employed": 1698
   },
   "33": {
@@ -1397,24 +1715,32 @@
     "code": "3311",
     "median_monthly": 88680,
     "median_annual": 1064160,
+    "p25_annual": 808440,
+    "p75_annual": 1489800,
     "employed": 5211
   },
   "3312": {
     "code": "3312",
     "median_monthly": 63130,
     "median_annual": 757560,
+    "p25_annual": 650400,
+    "p75_annual": 925200,
     "employed": 14742
   },
   "3313": {
     "code": "3313",
     "median_monthly": 61500,
     "median_annual": 738000,
+    "p25_annual": 639360,
+    "p75_annual": 871320,
     "employed": 19515
   },
   "3315": {
     "code": "3315",
     "median_monthly": 59330,
     "median_annual": 711960,
+    "p25_annual": 614640,
+    "p75_annual": 870960,
     "employed": 2238
   },
   "332": {
@@ -1427,24 +1753,32 @@
     "code": "3321",
     "median_monthly": 66100,
     "median_annual": 793200,
+    "p25_annual": 651360,
+    "p75_annual": 1044840,
     "employed": 9788
   },
   "3322": {
     "code": "3322",
     "median_monthly": 64890,
     "median_annual": 778680,
+    "p25_annual": 641880,
+    "p75_annual": 967680,
     "employed": 44090
   },
   "3323": {
     "code": "3323",
     "median_monthly": 65540,
     "median_annual": 786480,
+    "p25_annual": 660600,
+    "p75_annual": 970680,
     "employed": 7732
   },
   "3324": {
     "code": "3324",
     "median_monthly": 105000,
     "median_annual": 1260000,
+    "p25_annual": 877800,
+    "p75_annual": 1985400,
     "employed": 750
   },
   "333": {
@@ -1457,30 +1791,40 @@
     "code": "3331",
     "median_monthly": 56320,
     "median_annual": 675840,
+    "p25_annual": 594720,
+    "p75_annual": 800040,
     "employed": 4639
   },
   "3332": {
     "code": "3332",
     "median_monthly": 55940,
     "median_annual": 671280,
+    "p25_annual": 575040,
+    "p75_annual": 819960,
     "employed": 1223
   },
   "3333": {
     "code": "3333",
     "median_monthly": 51440,
     "median_annual": 617280,
+    "p25_annual": 561600,
+    "p75_annual": 750000,
     "employed": 2303
   },
   "3334": {
     "code": "3334",
     "median_monthly": 72090,
     "median_annual": 865080,
+    "p25_annual": 645360,
+    "p75_annual": 1227240,
     "employed": 6983
   },
   "3339": {
     "code": "3339",
     "median_monthly": 68940,
     "median_annual": 827280,
+    "p25_annual": 650760,
+    "p75_annual": 1050840,
     "employed": 169
   },
   "334": {
@@ -1493,18 +1837,24 @@
     "code": "3341",
     "median_monthly": 68330,
     "median_annual": 819960,
+    "p25_annual": 697920,
+    "p75_annual": 999960,
     "employed": 7072
   },
   "3342": {
     "code": "3342",
     "median_monthly": 54930,
     "median_annual": 659160,
+    "p25_annual": 583560,
+    "p75_annual": 757920,
     "employed": 751
   },
   "3343": {
     "code": "3343",
     "median_monthly": 56200,
     "median_annual": 674400,
+    "p25_annual": 595200,
+    "p75_annual": 809760,
     "employed": 10738
   },
   "335": {
@@ -1517,18 +1867,24 @@
     "code": "3351",
     "median_monthly": 53680,
     "median_annual": 644160,
+    "p25_annual": 591480,
+    "p75_annual": 701880,
     "employed": 1131
   },
   "3352": {
     "code": "3352",
     "median_monthly": 51640,
     "median_annual": 619680,
+    "p25_annual": 585840,
+    "p75_annual": 669960,
     "employed": 2599
   },
   "3353": {
     "code": "3353",
     "median_monthly": 50060,
     "median_annual": 600720,
+    "p25_annual": 579240,
+    "p75_annual": 621600,
     "employed": 4486
   },
   "3354": {
@@ -1539,12 +1895,16 @@
     "code": "3355",
     "median_monthly": 63920,
     "median_annual": 767040,
+    "p25_annual": 673680,
+    "p75_annual": 858600,
     "employed": 12137
   },
   "3359": {
     "code": "3359",
     "median_monthly": 52540,
     "median_annual": 630480,
+    "p25_annual": 577560,
+    "p75_annual": 701880,
     "employed": 6345
   },
   "34": {
@@ -1567,12 +1927,16 @@
     "code": "3412",
     "median_monthly": 52680,
     "median_annual": 632160,
+    "p25_annual": 583320,
+    "p75_annual": 691440,
     "employed": 16464
   },
   "3413": {
     "code": "3413",
     "median_monthly": 51110,
     "median_annual": 613320,
+    "p25_annual": 543000,
+    "p75_annual": 690480,
     "employed": 2830
   },
   "342": {
@@ -1585,18 +1949,24 @@
     "code": "3421",
     "median_monthly": 42030,
     "median_annual": 504360,
+    "p25_annual": 399960,
+    "p75_annual": 792000,
     "employed": 2169
   },
   "3422": {
     "code": "3422",
     "median_monthly": 47000,
     "median_annual": 564000,
+    "p25_annual": 457200,
+    "p75_annual": 692640,
     "employed": 7033
   },
   "3423": {
     "code": "3423",
     "median_monthly": 44170,
     "median_annual": 530040,
+    "p25_annual": 428640,
+    "p75_annual": 642960,
     "employed": 4417
   },
   "343": {
@@ -1609,30 +1979,40 @@
     "code": "3431",
     "median_monthly": 55220,
     "median_annual": 662640,
+    "p25_annual": 540000,
+    "p75_annual": 804000,
     "employed": 1215
   },
   "3432": {
     "code": "3432",
     "median_monthly": 47900,
     "median_annual": 574800,
+    "p25_annual": 524040,
+    "p75_annual": 691320,
     "employed": 1602
   },
   "3433": {
     "code": "3433",
     "median_monthly": 53800,
     "median_annual": 645600,
+    "p25_annual": 582600,
+    "p75_annual": 710640,
     "employed": 212
   },
   "3434": {
     "code": "3434",
     "median_monthly": 47850,
     "median_annual": 574200,
+    "p25_annual": 509160,
+    "p75_annual": 656880,
     "employed": 3133
   },
   "3439": {
     "code": "3439",
     "median_monthly": 53750,
     "median_annual": 645000,
+    "p25_annual": 589800,
+    "p75_annual": 748320,
     "employed": 1816
   },
   "35": {
@@ -1651,24 +2031,32 @@
     "code": "3511",
     "median_monthly": 64680,
     "median_annual": 776160,
+    "p25_annual": 642360,
+    "p75_annual": 954960,
     "employed": 16135
   },
   "3512": {
     "code": "3512",
     "median_monthly": 57800,
     "median_annual": 693600,
+    "p25_annual": 577200,
+    "p75_annual": 856320,
     "employed": 4971
   },
   "3513": {
     "code": "3513",
     "median_monthly": 71490,
     "median_annual": 857880,
+    "p25_annual": 690000,
+    "p75_annual": 1027800,
     "employed": 791
   },
   "3514": {
     "code": "3514",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 630000,
+    "p75_annual": 901920,
     "employed": 220
   },
   "352": {
@@ -1681,12 +2069,16 @@
     "code": "3521",
     "median_monthly": 57920,
     "median_annual": 695040,
+    "p25_annual": 592680,
+    "p75_annual": 806040,
     "employed": 1444
   },
   "3522": {
     "code": "3522",
     "median_monthly": 47170,
     "median_annual": 566040,
+    "p25_annual": 488280,
+    "p75_annual": 733680,
     "employed": 1278
   },
   "3_01-03": {
@@ -1717,6 +2109,8 @@
     "code": "4110",
     "median_monthly": 49430,
     "median_annual": 593160,
+    "p25_annual": 533280,
+    "p75_annual": 691080,
     "employed": 53335
   },
   "413": {
@@ -1733,6 +2127,8 @@
     "code": "4132",
     "median_monthly": 59280,
     "median_annual": 711360,
+    "p25_annual": 600000,
+    "p75_annual": 849960,
     "employed": 607
   },
   "42": {
@@ -1751,18 +2147,24 @@
     "code": "4211",
     "median_monthly": 47300,
     "median_annual": 567600,
+    "p25_annual": 545640,
+    "p75_annual": 591960,
     "employed": 775
   },
   "4212": {
     "code": "4212",
     "median_monthly": 37020,
     "median_annual": 444240,
+    "p25_annual": 403680,
+    "p75_annual": 530640,
     "employed": 469
   },
   "4214": {
     "code": "4214",
     "median_monthly": 48630,
     "median_annual": 583560,
+    "p25_annual": 523800,
+    "p75_annual": 659520,
     "employed": 1354
   },
   "422": {
@@ -1775,48 +2177,64 @@
     "code": "4221",
     "median_monthly": 47120,
     "median_annual": 565440,
+    "p25_annual": 501360,
+    "p75_annual": 653400,
     "employed": 4400
   },
   "4222": {
     "code": "4222",
     "median_monthly": 47130,
     "median_annual": 565560,
+    "p25_annual": 504960,
+    "p75_annual": 660120,
     "employed": 5391
   },
   "4223": {
     "code": "4223",
     "median_monthly": 46600,
     "median_annual": 559200,
+    "p25_annual": 507240,
+    "p75_annual": 620400,
     "employed": 710
   },
   "4224": {
     "code": "4224",
     "median_monthly": 39630,
     "median_annual": 475560,
+    "p25_annual": 432960,
+    "p75_annual": 527520,
     "employed": 8300
   },
   "4225": {
     "code": "4225",
     "median_monthly": 50340,
     "median_annual": 604080,
+    "p25_annual": 528600,
+    "p75_annual": 679440,
     "employed": 446
   },
   "4226": {
     "code": "4226",
     "median_monthly": 47500,
     "median_annual": 570000,
+    "p25_annual": 487080,
+    "p75_annual": 652320,
     "employed": 7942
   },
   "4227": {
     "code": "4227",
     "median_monthly": 32540,
     "median_annual": 390480,
+    "p25_annual": 352440,
+    "p75_annual": 469800,
     "employed": 622
   },
   "4229": {
     "code": "4229",
     "median_monthly": 44570,
     "median_annual": 534840,
+    "p25_annual": 469080,
+    "p75_annual": 672000,
     "employed": 847
   },
   "43": {
@@ -1835,18 +2253,24 @@
     "code": "4311",
     "median_monthly": 55290,
     "median_annual": 663480,
+    "p25_annual": 590040,
+    "p75_annual": 765480,
     "employed": 15385
   },
   "4312": {
     "code": "4312",
     "median_monthly": 58560,
     "median_annual": 702720,
+    "p25_annual": 625440,
+    "p75_annual": 784440,
     "employed": 341
   },
   "4313": {
     "code": "4313",
     "median_monthly": 56920,
     "median_annual": 683040,
+    "p25_annual": 619200,
+    "p75_annual": 767400,
     "employed": 2129
   },
   "432": {
@@ -1859,18 +2283,24 @@
     "code": "4321",
     "median_monthly": 48310,
     "median_annual": 579720,
+    "p25_annual": 525120,
+    "p75_annual": 664320,
     "employed": 36825
   },
   "4322": {
     "code": "4322",
     "median_monthly": 56200,
     "median_annual": 674400,
+    "p25_annual": 565320,
+    "p75_annual": 823320,
     "employed": 11190
   },
   "4323": {
     "code": "4323",
     "median_monthly": 55230,
     "median_annual": 662760,
+    "p25_annual": 552960,
+    "p75_annual": 760440,
     "employed": 7087
   },
   "44": {
@@ -1889,12 +2319,16 @@
     "code": "4411",
     "median_monthly": 45670,
     "median_annual": 548040,
+    "p25_annual": 455760,
+    "p75_annual": 648360,
     "employed": 314
   },
   "4412": {
     "code": "4412",
     "median_monthly": 45060,
     "median_annual": 540720,
+    "p25_annual": 519960,
+    "p75_annual": 545040,
     "employed": 3198
   },
   "4413": {
@@ -1905,12 +2339,16 @@
     "code": "4415",
     "median_monthly": 51800,
     "median_annual": 621600,
+    "p25_annual": 565080,
+    "p75_annual": 711360,
     "employed": 954
   },
   "4416": {
     "code": "4416",
     "median_monthly": 58730,
     "median_annual": 704760,
+    "p25_annual": 608880,
+    "p75_annual": 818520,
     "employed": 843
   },
   "5": {
@@ -1935,18 +2373,24 @@
     "code": "5111",
     "median_monthly": 41510,
     "median_annual": 498120,
+    "p25_annual": 420480,
+    "p75_annual": 612120,
     "employed": 2394
   },
   "5112": {
     "code": "5112",
     "median_monthly": 66330,
     "median_annual": 795960,
+    "p25_annual": 738960,
+    "p75_annual": 839280,
     "employed": 1381
   },
   "5113": {
     "code": "5113",
     "median_monthly": 42220,
     "median_annual": 506640,
+    "p25_annual": 425640,
+    "p75_annual": 593520,
     "employed": 1657
   },
   "512": {
@@ -1959,6 +2403,8 @@
     "code": "5120",
     "median_monthly": 41610,
     "median_annual": 499320,
+    "p25_annual": 448920,
+    "p75_annual": 571680,
     "employed": 22003
   },
   "513": {
@@ -1971,12 +2417,16 @@
     "code": "5131",
     "median_monthly": 37350,
     "median_annual": 448200,
+    "p25_annual": 409200,
+    "p75_annual": 494280,
     "employed": 22815
   },
   "5132": {
     "code": "5132",
     "median_monthly": 37480,
     "median_annual": 449760,
+    "p25_annual": 410640,
+    "p75_annual": 496800,
     "employed": 6629
   },
   "514": {
@@ -1989,12 +2439,16 @@
     "code": "5141",
     "median_monthly": 39670,
     "median_annual": 476040,
+    "p25_annual": 398520,
+    "p75_annual": 585480,
     "employed": 8767
   },
   "5142": {
     "code": "5142",
     "median_monthly": 39330,
     "median_annual": 471960,
+    "p25_annual": 390120,
+    "p75_annual": 584520,
     "employed": 2911
   },
   "515": {
@@ -2007,18 +2461,24 @@
     "code": "5151",
     "median_monthly": 47600,
     "median_annual": 571200,
+    "p25_annual": 524400,
+    "p75_annual": 644520,
     "employed": 2297
   },
   "5152": {
     "code": "5152",
     "median_monthly": 52120,
     "median_annual": 625440,
+    "p25_annual": 533280,
+    "p75_annual": 678840,
     "employed": 212
   },
   "5153": {
     "code": "5153",
     "median_monthly": 48190,
     "median_annual": 578280,
+    "p25_annual": 525000,
+    "p75_annual": 660480,
     "employed": 21386
   },
   "516": {
@@ -2031,24 +2491,32 @@
     "code": "5163",
     "median_monthly": 52790,
     "median_annual": 633480,
+    "p25_annual": 567840,
+    "p75_annual": 719760,
     "employed": 974
   },
   "5164": {
     "code": "5164",
     "median_monthly": 36670,
     "median_annual": 440040,
+    "p25_annual": 379920,
+    "p75_annual": 506040,
     "employed": 1062
   },
   "5165": {
     "code": "5165",
     "median_monthly": 58310,
     "median_annual": 699720,
+    "p25_annual": 619080,
+    "p75_annual": 840000,
     "employed": 2005
   },
   "5169": {
     "code": "5169",
     "median_monthly": 41800,
     "median_annual": 501600,
+    "p25_annual": 437040,
+    "p75_annual": 589320,
     "employed": 384
   },
   "52": {
@@ -2067,6 +2535,8 @@
     "code": "5211",
     "median_monthly": 62500,
     "median_annual": 750000,
+    "p25_annual": 577200,
+    "p75_annual": 900000,
     "employed": 336
   },
   "5212": {
@@ -2083,18 +2553,24 @@
     "code": "5221",
     "median_monthly": 50000,
     "median_annual": 600000,
+    "p25_annual": 489120,
+    "p75_annual": 720000,
     "employed": 139
   },
   "5222": {
     "code": "5222",
     "median_monthly": 47680,
     "median_annual": 572160,
+    "p25_annual": 534120,
+    "p75_annual": 653880,
     "employed": 5444
   },
   "5223": {
     "code": "5223",
     "median_monthly": 42020,
     "median_annual": 504240,
+    "p25_annual": 410760,
+    "p75_annual": 542880,
     "employed": 162588
   },
   "523": {
@@ -2107,6 +2583,8 @@
     "code": "5230",
     "median_monthly": 43230,
     "median_annual": 518760,
+    "p25_annual": 420960,
+    "p75_annual": 605760,
     "employed": 390
   },
   "524": {
@@ -2119,6 +2597,8 @@
     "code": "5241",
     "median_monthly": 35600,
     "median_annual": 427200,
+    "p25_annual": 370200,
+    "p75_annual": 537000,
     "employed": 42
   },
   "5242": {
@@ -2129,30 +2609,40 @@
     "code": "5243",
     "median_monthly": 48230,
     "median_annual": 578760,
+    "p25_annual": 409200,
+    "p75_annual": 720600,
     "employed": 306
   },
   "5244": {
     "code": "5244",
     "median_monthly": 47440,
     "median_annual": 569280,
+    "p25_annual": 410640,
+    "p75_annual": 721920,
     "employed": 3812
   },
   "5245": {
     "code": "5245",
     "median_monthly": 39670,
     "median_annual": 476040,
+    "p25_annual": 404640,
+    "p75_annual": 540000,
     "employed": 623
   },
   "5246": {
     "code": "5246",
     "median_monthly": 36360,
     "median_annual": 436320,
+    "p25_annual": 399480,
+    "p75_annual": 487080,
     "employed": 15719
   },
   "5249": {
     "code": "5249",
     "median_monthly": 44970,
     "median_annual": 539640,
+    "p25_annual": 451680,
+    "p75_annual": 633000,
     "employed": 3542
   },
   "53": {
@@ -2171,12 +2661,16 @@
     "code": "5311",
     "median_monthly": 41610,
     "median_annual": 499320,
+    "p25_annual": 452160,
+    "p75_annual": 537960,
     "employed": 92810
   },
   "5312": {
     "code": "5312",
     "median_monthly": 39510,
     "median_annual": 474120,
+    "p25_annual": 409800,
+    "p75_annual": 511440,
     "employed": 12938
   },
   "532": {
@@ -2189,18 +2683,24 @@
     "code": "5321",
     "median_monthly": 51430,
     "median_annual": 617160,
+    "p25_annual": 550320,
+    "p75_annual": 664560,
     "employed": 94246
   },
   "5322": {
     "code": "5322",
     "median_monthly": 42370,
     "median_annual": 508440,
+    "p25_annual": 467640,
+    "p75_annual": 570840,
     "employed": 14321
   },
   "5329": {
     "code": "5329",
     "median_monthly": 45070,
     "median_annual": 540840,
+    "p25_annual": 477960,
+    "p75_annual": 607080,
     "employed": 69871
   },
   "54": {
@@ -2219,24 +2719,32 @@
     "code": "5411",
     "median_monthly": 60510,
     "median_annual": 726120,
+    "p25_annual": 667320,
+    "p75_annual": 791400,
     "employed": 3876
   },
   "5413": {
     "code": "5413",
     "median_monthly": 55900,
     "median_annual": 670800,
+    "p25_annual": 554520,
+    "p75_annual": 749880,
     "employed": 3666
   },
   "5414": {
     "code": "5414",
     "median_monthly": 43450,
     "median_annual": 521400,
+    "p25_annual": 485880,
+    "p75_annual": 564840,
     "employed": 10286
   },
   "5419": {
     "code": "5419",
     "median_monthly": 42340,
     "median_annual": 508080,
+    "p25_annual": 450240,
+    "p75_annual": 574680,
     "employed": 3160
   },
   "6": {
@@ -2261,6 +2769,8 @@
     "code": "6111",
     "median_monthly": 40270,
     "median_annual": 483240,
+    "p25_annual": 409200,
+    "p75_annual": 568200,
     "employed": 116
   },
   "6112": {
@@ -2271,24 +2781,32 @@
     "code": "6113",
     "median_monthly": 43860,
     "median_annual": 526320,
+    "p25_annual": 407280,
+    "p75_annual": 595560,
     "employed": 5073
   },
   "612": {
     "code": "612",
     "median_monthly": 38580,
     "median_annual": 462960,
+    "p25_annual": 387360,
+    "p75_annual": 567360,
     "employed": 3542
   },
   "6121": {
     "code": "6121",
     "median_monthly": 38160,
     "median_annual": 457920,
+    "p25_annual": 379920,
+    "p75_annual": 557760,
     "employed": 3187
   },
   "6122": {
     "code": "6122",
     "median_monthly": 43520,
     "median_annual": 522240,
+    "p25_annual": 428640,
+    "p75_annual": 615600,
     "employed": 340
   },
   "6123": {
@@ -2305,6 +2823,8 @@
     "code": "6130",
     "median_monthly": 38100,
     "median_annual": 457200,
+    "p25_annual": 389760,
+    "p75_annual": 518520,
     "employed": 5253
   },
   "62": {
@@ -2323,6 +2843,8 @@
     "code": "6210",
     "median_monthly": 43090,
     "median_annual": 517080,
+    "p25_annual": 448200,
+    "p75_annual": 600000,
     "employed": 833
   },
   "622": {
@@ -2335,12 +2857,16 @@
     "code": "6221",
     "median_monthly": 59270,
     "median_annual": 711240,
+    "p25_annual": 607320,
+    "p75_annual": 806880,
     "employed": 7846
   },
   "6222": {
     "code": "6222",
     "median_monthly": 48500,
     "median_annual": 582000,
+    "p25_annual": 420000,
+    "p75_annual": 726960,
     "employed": 429
   },
   "6224": {
@@ -2369,30 +2895,40 @@
     "code": "7112",
     "median_monthly": 48710,
     "median_annual": 584520,
+    "p25_annual": 533040,
+    "p75_annual": 649440,
     "employed": 3770
   },
   "7113": {
     "code": "7113",
     "median_monthly": 50000,
     "median_annual": 600000,
+    "p25_annual": 555360,
+    "p75_annual": 700680,
     "employed": 676
   },
   "7114": {
     "code": "7114",
     "median_monthly": 53420,
     "median_annual": 641040,
+    "p25_annual": 569520,
+    "p75_annual": 723360,
     "employed": 8486
   },
   "7115": {
     "code": "7115",
     "median_monthly": 47900,
     "median_annual": 574800,
+    "p25_annual": 524160,
+    "p75_annual": 633720,
     "employed": 40269
   },
   "7119": {
     "code": "7119",
     "median_monthly": 46470,
     "median_annual": 557640,
+    "p25_annual": 512400,
+    "p75_annual": 627720,
     "employed": 3646
   },
   "712": {
@@ -2405,12 +2941,16 @@
     "code": "7121",
     "median_monthly": 49560,
     "median_annual": 594720,
+    "p25_annual": 545640,
+    "p75_annual": 649800,
     "employed": 1343
   },
   "7122": {
     "code": "7122",
     "median_monthly": 48710,
     "median_annual": 584520,
+    "p25_annual": 535800,
+    "p75_annual": 648840,
     "employed": 1949
   },
   "7123": {
@@ -2421,24 +2961,32 @@
     "code": "7124",
     "median_monthly": 47740,
     "median_annual": 572880,
+    "p25_annual": 526080,
+    "p75_annual": 626280,
     "employed": 886
   },
   "7125": {
     "code": "7125",
     "median_monthly": 47120,
     "median_annual": 565440,
+    "p25_annual": 511200,
+    "p75_annual": 629520,
     "employed": 1170
   },
   "7126": {
     "code": "7126",
     "median_monthly": 53750,
     "median_annual": 645000,
+    "p25_annual": 566760,
+    "p75_annual": 710160,
     "employed": 17683
   },
   "7127": {
     "code": "7127",
     "median_monthly": 56830,
     "median_annual": 681960,
+    "p25_annual": 540000,
+    "p75_annual": 781680,
     "employed": 1412
   },
   "713": {
@@ -2451,18 +2999,24 @@
     "code": "7131",
     "median_monthly": 45900,
     "median_annual": 550800,
+    "p25_annual": 507240,
+    "p75_annual": 604080,
     "employed": 6545
   },
   "7132": {
     "code": "7132",
     "median_monthly": 48690,
     "median_annual": 584280,
+    "p25_annual": 526080,
+    "p75_annual": 647400,
     "employed": 2858
   },
   "7133": {
     "code": "7133",
     "median_monthly": 47800,
     "median_annual": 573600,
+    "p25_annual": 531600,
+    "p75_annual": 633360,
     "employed": 790
   },
   "72": {
@@ -2481,30 +3035,40 @@
     "code": "7211",
     "median_monthly": 46570,
     "median_annual": 558840,
+    "p25_annual": 520440,
+    "p75_annual": 616320,
     "employed": 268
   },
   "7212": {
     "code": "7212",
     "median_monthly": 50500,
     "median_annual": 606000,
+    "p25_annual": 549480,
+    "p75_annual": 680040,
     "employed": 5243
   },
   "7213": {
     "code": "7213",
     "median_monthly": 50330,
     "median_annual": 603960,
+    "p25_annual": 537960,
+    "p75_annual": 678480,
     "employed": 4556
   },
   "7214": {
     "code": "7214",
     "median_monthly": 48950,
     "median_annual": 587400,
+    "p25_annual": 537000,
+    "p75_annual": 648600,
     "employed": 3746
   },
   "7215": {
     "code": "7215",
     "median_monthly": 56450,
     "median_annual": 677400,
+    "p25_annual": 569400,
+    "p75_annual": 816000,
     "employed": 1534
   },
   "722": {
@@ -2517,18 +3081,24 @@
     "code": "7221",
     "median_monthly": 49010,
     "median_annual": 588120,
+    "p25_annual": 534600,
+    "p75_annual": 637320,
     "employed": 275
   },
   "7222": {
     "code": "7222",
     "median_monthly": 52460,
     "median_annual": 629520,
+    "p25_annual": 546360,
+    "p75_annual": 717000,
     "employed": 2583
   },
   "7223": {
     "code": "7223",
     "median_monthly": 50140,
     "median_annual": 601680,
+    "p25_annual": 532080,
+    "p75_annual": 687840,
     "employed": 2403
   },
   "7224": {
@@ -2545,24 +3115,32 @@
     "code": "7231",
     "median_monthly": 48500,
     "median_annual": 582000,
+    "p25_annual": 489720,
+    "p75_annual": 662160,
     "employed": 21708
   },
   "7232": {
     "code": "7232",
     "median_monthly": 65810,
     "median_annual": 789720,
+    "p25_annual": 668160,
+    "p75_annual": 990120,
     "employed": 1159
   },
   "7233": {
     "code": "7233",
     "median_monthly": 53540,
     "median_annual": 642480,
+    "p25_annual": 562200,
+    "p75_annual": 741600,
     "employed": 21695
   },
   "7234": {
     "code": "7234",
     "median_monthly": 35640,
     "median_annual": 427680,
+    "p25_annual": 370320,
+    "p75_annual": 507720,
     "employed": 361
   },
   "73": {
@@ -2581,6 +3159,8 @@
     "code": "7311",
     "median_monthly": 55430,
     "median_annual": 665160,
+    "p25_annual": 570960,
+    "p75_annual": 927240,
     "employed": 534
   },
   "7312": {
@@ -2591,6 +3171,8 @@
     "code": "7313",
     "median_monthly": 48000,
     "median_annual": 576000,
+    "p25_annual": 500040,
+    "p75_annual": 649080,
     "employed": 353
   },
   "7314": {
@@ -2613,12 +3195,16 @@
     "code": "7318",
     "median_monthly": 41310,
     "median_annual": 495720,
+    "p25_annual": 436320,
+    "p75_annual": 547560,
     "employed": 406
   },
   "7319": {
     "code": "7319",
     "median_monthly": 45750,
     "median_annual": 549000,
+    "p25_annual": 519120,
+    "p75_annual": 586200,
     "employed": 164
   },
   "732": {
@@ -2631,18 +3217,24 @@
     "code": "7321",
     "median_monthly": 47350,
     "median_annual": 568200,
+    "p25_annual": 500040,
+    "p75_annual": 674160,
     "employed": 794
   },
   "7322": {
     "code": "7322",
     "median_monthly": 46730,
     "median_annual": 560760,
+    "p25_annual": 494280,
+    "p75_annual": 672240,
     "employed": 1024
   },
   "7323": {
     "code": "7323",
     "median_monthly": 43110,
     "median_annual": 517320,
+    "p25_annual": 467640,
+    "p75_annual": 552480,
     "employed": 207
   },
   "74": {
@@ -2661,18 +3253,24 @@
     "code": "7411",
     "median_monthly": 54930,
     "median_annual": 659160,
+    "p25_annual": 580680,
+    "p75_annual": 738480,
     "employed": 32126
   },
   "7412": {
     "code": "7412",
     "median_monthly": 60080,
     "median_annual": 720960,
+    "p25_annual": 586320,
+    "p75_annual": 909960,
     "employed": 6189
   },
   "7413": {
     "code": "7413",
     "median_monthly": 58140,
     "median_annual": 697680,
+    "p25_annual": 555600,
+    "p75_annual": 774840,
     "employed": 4192
   },
   "742": {
@@ -2685,12 +3283,16 @@
     "code": "7421",
     "median_monthly": 53570,
     "median_annual": 642840,
+    "p25_annual": 559680,
+    "p75_annual": 746520,
     "employed": 1313
   },
   "7422": {
     "code": "7422",
     "median_monthly": 48590,
     "median_annual": 583080,
+    "p25_annual": 452520,
+    "p75_annual": 668280,
     "employed": 3887
   },
   "75": {
@@ -2709,12 +3311,16 @@
     "code": "7511",
     "median_monthly": 44650,
     "median_annual": 535800,
+    "p25_annual": 469800,
+    "p75_annual": 629160,
     "employed": 1904
   },
   "7512": {
     "code": "7512",
     "median_monthly": 42490,
     "median_annual": 509880,
+    "p25_annual": 462120,
+    "p75_annual": 584520,
     "employed": 1531
   },
   "7513": {
@@ -2739,6 +3345,8 @@
     "code": "7522",
     "median_monthly": 45300,
     "median_annual": 543600,
+    "p25_annual": 487080,
+    "p75_annual": 605880,
     "employed": 1865
   },
   "753": {
@@ -2751,6 +3359,8 @@
     "code": "7531",
     "median_monthly": 49250,
     "median_annual": 591000,
+    "p25_annual": 450360,
+    "p75_annual": 632280,
     "employed": 547
   },
   "7532": {
@@ -2761,6 +3371,8 @@
     "code": "7534",
     "median_monthly": 46520,
     "median_annual": 558240,
+    "p25_annual": 502680,
+    "p75_annual": 605520,
     "employed": 297
   },
   "7535": {
@@ -2781,12 +3393,16 @@
     "code": "7541",
     "median_monthly": 58250,
     "median_annual": 699000,
+    "p25_annual": 609840,
+    "p75_annual": 780960,
     "employed": 541
   },
   "7542": {
     "code": "7542",
     "median_monthly": 67160,
     "median_annual": 805920,
+    "p25_annual": 686040,
+    "p75_annual": 1003800,
     "employed": 1723
   },
   "7543": {
@@ -2797,12 +3413,16 @@
     "code": "7544",
     "median_monthly": 46300,
     "median_annual": 555600,
+    "p25_annual": 499320,
+    "p75_annual": 647280,
     "employed": 435
   },
   "7549": {
     "code": "7549",
     "median_monthly": 41520,
     "median_annual": 498240,
+    "p25_annual": 444240,
+    "p75_annual": 534480,
     "employed": 821
   },
   "8": {
@@ -2827,24 +3447,32 @@
     "code": "8111",
     "median_monthly": 55570,
     "median_annual": 666840,
+    "p25_annual": 600960,
+    "p75_annual": 808320,
     "employed": 649
   },
   "8112": {
     "code": "8112",
     "median_monthly": 66190,
     "median_annual": 794280,
+    "p25_annual": 720720,
+    "p75_annual": 855600,
     "employed": 204
   },
   "8113": {
     "code": "8113",
     "median_monthly": 80180,
     "median_annual": 962160,
+    "p25_annual": 841920,
+    "p75_annual": 1100640,
     "employed": 13699
   },
   "8114": {
     "code": "8114",
     "median_monthly": 48070,
     "median_annual": 576840,
+    "p25_annual": 523320,
+    "p75_annual": 648360,
     "employed": 2055
   },
   "812": {
@@ -2857,6 +3485,8 @@
     "code": "8121",
     "median_monthly": 48440,
     "median_annual": 581280,
+    "p25_annual": 518520,
+    "p75_annual": 669840,
     "employed": 8009
   },
   "813": {
@@ -2869,6 +3499,8 @@
     "code": "8131",
     "median_monthly": 58810,
     "median_annual": 705720,
+    "p25_annual": 591480,
+    "p75_annual": 803400,
     "employed": 10068
   },
   "8132": {
@@ -2885,18 +3517,24 @@
     "code": "8141",
     "median_monthly": 46460,
     "median_annual": 557520,
+    "p25_annual": 499560,
+    "p75_annual": 620160,
     "employed": 273
   },
   "8142": {
     "code": "8142",
     "median_monthly": 46510,
     "median_annual": 558120,
+    "p25_annual": 504120,
+    "p75_annual": 620160,
     "employed": 2284
   },
   "8143": {
     "code": "8143",
     "median_monthly": 43830,
     "median_annual": 525960,
+    "p25_annual": 468480,
+    "p75_annual": 570960,
     "employed": 599
   },
   "815": {
@@ -2909,18 +3547,24 @@
     "code": "8151",
     "median_monthly": 45210,
     "median_annual": 542520,
+    "p25_annual": 480840,
+    "p75_annual": 573600,
     "employed": 150
   },
   "8152": {
     "code": "8152",
     "median_monthly": 43840,
     "median_annual": 526080,
+    "p25_annual": 471840,
+    "p75_annual": 588240,
     "employed": 908
   },
   "8153": {
     "code": "8153",
     "median_monthly": 43310,
     "median_annual": 519720,
+    "p25_annual": 459840,
+    "p75_annual": 561480,
     "employed": 738
   },
   "8154": {
@@ -2935,6 +3579,8 @@
     "code": "8157",
     "median_monthly": 41420,
     "median_annual": 497040,
+    "p25_annual": 481800,
+    "p75_annual": 512160,
     "employed": 2602
   },
   "816": {
@@ -2947,6 +3593,8 @@
     "code": "8160",
     "median_monthly": 43480,
     "median_annual": 521760,
+    "p25_annual": 472680,
+    "p75_annual": 598680,
     "employed": 25455
   },
   "817": {
@@ -2959,12 +3607,16 @@
     "code": "8171",
     "median_monthly": 46210,
     "median_annual": 554520,
+    "p25_annual": 506760,
+    "p75_annual": 620160,
     "employed": 2788
   },
   "8172": {
     "code": "8172",
     "median_monthly": 43630,
     "median_annual": 523560,
+    "p25_annual": 492960,
+    "p75_annual": 565080,
     "employed": 3429
   },
   "818": {
@@ -2977,18 +3629,24 @@
     "code": "8181",
     "median_monthly": 44540,
     "median_annual": 534480,
+    "p25_annual": 484560,
+    "p75_annual": 598200,
     "employed": 1107
   },
   "8182": {
     "code": "8182",
     "median_monthly": 54930,
     "median_annual": 659160,
+    "p25_annual": 591480,
+    "p75_annual": 744120,
     "employed": 1295
   },
   "8183": {
     "code": "8183",
     "median_monthly": 47980,
     "median_annual": 575760,
+    "p25_annual": 501480,
+    "p75_annual": 685440,
     "employed": 910
   },
   "82": {
@@ -3007,12 +3665,16 @@
     "code": "8211",
     "median_monthly": 48230,
     "median_annual": 578760,
+    "p25_annual": 532920,
+    "p75_annual": 653880,
     "employed": 1818
   },
   "8212": {
     "code": "8212",
     "median_monthly": 49830,
     "median_annual": 597960,
+    "p25_annual": 519600,
+    "p75_annual": 688080,
     "employed": 4791
   },
   "8219": {
@@ -3035,6 +3697,8 @@
     "code": "8311",
     "median_monthly": 74940,
     "median_annual": 899280,
+    "p25_annual": 754560,
+    "p75_annual": 960120,
     "employed": 2099
   },
   "8312": {
@@ -3051,6 +3715,8 @@
     "code": "8322",
     "median_monthly": 41570,
     "median_annual": 498840,
+    "p25_annual": 446160,
+    "p75_annual": 565320,
     "employed": 14995
   },
   "833": {
@@ -3063,12 +3729,16 @@
     "code": "8331",
     "median_monthly": 47270,
     "median_annual": 567240,
+    "p25_annual": 537720,
+    "p75_annual": 596880,
     "employed": 16553
   },
   "8332": {
     "code": "8332",
     "median_monthly": 47260,
     "median_annual": 567120,
+    "p25_annual": 514080,
+    "p75_annual": 642120,
     "employed": 24086
   },
   "834": {
@@ -3081,24 +3751,32 @@
     "code": "8341",
     "median_monthly": 46250,
     "median_annual": 555000,
+    "p25_annual": 508800,
+    "p75_annual": 609840,
     "employed": 825
   },
   "8342": {
     "code": "8342",
     "median_monthly": 51510,
     "median_annual": 618120,
+    "p25_annual": 561000,
+    "p75_annual": 690240,
     "employed": 19581
   },
   "8343": {
     "code": "8343",
     "median_monthly": 54560,
     "median_annual": 654720,
+    "p25_annual": 588960,
+    "p75_annual": 750000,
     "employed": 1813
   },
   "8344": {
     "code": "8344",
     "median_monthly": 46520,
     "median_annual": 558240,
+    "p25_annual": 518760,
+    "p75_annual": 617880,
     "employed": 710
   },
   "835": {
@@ -3111,6 +3789,8 @@
     "code": "8350",
     "median_monthly": 58940,
     "median_annual": 707280,
+    "p25_annual": 563640,
+    "p75_annual": 801600,
     "employed": 5951
   },
   "9": {
@@ -3135,12 +3815,16 @@
     "code": "9111",
     "median_monthly": 38970,
     "median_annual": 467640,
+    "p25_annual": 460920,
+    "p75_annual": 487080,
     "employed": 393
   },
   "9112": {
     "code": "9112",
     "median_monthly": 41180,
     "median_annual": 494160,
+    "p25_annual": 461760,
+    "p75_annual": 534360,
     "employed": 56967
   },
   "912": {
@@ -3153,6 +3837,8 @@
     "code": "9122",
     "median_monthly": 39960,
     "median_annual": 479520,
+    "p25_annual": 416160,
+    "p75_annual": 552000,
     "employed": 3154
   },
   "9123": {
@@ -3179,36 +3865,48 @@
     "code": "9211",
     "median_monthly": 31390,
     "median_annual": 376680,
+    "p25_annual": 344520,
+    "p75_annual": 451200,
     "employed": 101
   },
   "9212": {
     "code": "9212",
     "median_monthly": 32470,
     "median_annual": 389640,
+    "p25_annual": 331200,
+    "p75_annual": 465120,
     "employed": 717
   },
   "9213": {
     "code": "9213",
     "median_monthly": 36530,
     "median_annual": 438360,
+    "p25_annual": 360480,
+    "p75_annual": 535800,
     "employed": 583
   },
   "9214": {
     "code": "9214",
     "median_monthly": 43130,
     "median_annual": 517560,
+    "p25_annual": 438360,
+    "p75_annual": 562080,
     "employed": 1269
   },
   "9215": {
     "code": "9215",
     "median_monthly": 34910,
     "median_annual": 418920,
+    "p25_annual": 292320,
+    "p75_annual": 487080,
     "employed": 73
   },
   "9216": {
     "code": "9216",
     "median_monthly": 39300,
     "median_annual": 471600,
+    "p25_annual": 466080,
+    "p75_annual": 540600,
     "employed": 111
   },
   "93": {
@@ -3231,12 +3929,16 @@
     "code": "9312",
     "median_monthly": 48520,
     "median_annual": 582240,
+    "p25_annual": 510360,
+    "p75_annual": 655080,
     "employed": 13636
   },
   "9313": {
     "code": "9313",
     "median_monthly": 43690,
     "median_annual": 524280,
+    "p25_annual": 485160,
+    "p75_annual": 574800,
     "employed": 5506
   },
   "932": {
@@ -3249,12 +3951,16 @@
     "code": "9321",
     "median_monthly": 43880,
     "median_annual": 526560,
+    "p25_annual": 464760,
+    "p75_annual": 613800,
     "employed": 984
   },
   "9329": {
     "code": "9329",
     "median_monthly": 47090,
     "median_annual": 565080,
+    "p25_annual": 492360,
+    "p75_annual": 681960,
     "employed": 7583
   },
   "933": {
@@ -3271,12 +3977,16 @@
     "code": "9333",
     "median_monthly": 46780,
     "median_annual": 561360,
+    "p25_annual": 483000,
+    "p75_annual": 645600,
     "employed": 4760
   },
   "9334": {
     "code": "9334",
     "median_monthly": 40590,
     "median_annual": 487080,
+    "p25_annual": 411480,
+    "p75_annual": 561240,
     "employed": 1492
   },
   "94": {
@@ -3295,6 +4005,8 @@
     "code": "9412",
     "median_monthly": 38140,
     "median_annual": 457680,
+    "p25_annual": 414600,
+    "p75_annual": 503880,
     "employed": 19360
   },
   "95": {
@@ -3313,6 +4025,8 @@
     "code": "9510",
     "median_monthly": 44040,
     "median_annual": 528480,
+    "p25_annual": 476400,
+    "p75_annual": 600480,
     "employed": 289
   },
   "96": {
@@ -3331,12 +4045,16 @@
     "code": "9611",
     "median_monthly": 46420,
     "median_annual": 557040,
+    "p25_annual": 516840,
+    "p75_annual": 601800,
     "employed": 5337
   },
   "9612": {
     "code": "9612",
     "median_monthly": 44200,
     "median_annual": 530400,
+    "p25_annual": 486840,
+    "p75_annual": 580920,
     "employed": 1140
   },
   "9613": {
@@ -3353,24 +4071,32 @@
     "code": "9621",
     "median_monthly": 39260,
     "median_annual": 471120,
+    "p25_annual": 364680,
+    "p75_annual": 539640,
     "employed": 3217
   },
   "9622": {
     "code": "9622",
     "median_monthly": 43540,
     "median_annual": 522480,
+    "p25_annual": 457920,
+    "p75_annual": 593520,
     "employed": 3397
   },
   "9623": {
     "code": "9623",
     "median_monthly": 42140,
     "median_annual": 505680,
+    "p25_annual": 465720,
+    "p75_annual": 565800,
     "employed": 83
   },
   "9629": {
     "code": "9629",
     "median_monthly": 40230,
     "median_annual": 482760,
+    "p25_annual": 370200,
+    "p75_annual": 535800,
     "employed": 3115
   }
 }

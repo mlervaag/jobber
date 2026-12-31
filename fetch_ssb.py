@@ -2,7 +2,7 @@
 Fetch wage and employment data from SSB StatBank API.
 
 Downloads:
-- Table 11418: Median monthly earnings by occupation (STYRK-08 4-digit)
+- Table 11418: Monthly earnings by occupation (STYRK-08 4-digit): median and quartiles
 - Table 12542: Number of employed persons by occupation (STYRK-08 4-digit)
 
 Saves combined data to ssb_data.json keyed by STYRK-08 code.
@@ -68,14 +68,18 @@ def parse_jsonstat2(result):
     return records
 
 
+# Statistikkmål in table 11418 → field name in ssb_data.json
+WAGE_MEASURES = {"01": "median", "051": "p25", "061": "p75"}
+
+
 def fetch_wages():
-    """Fetch median monthly wages per STYRK-08 occupation."""
+    """Fetch median and quartile monthly wages: {code: {"median": …, "p25": …, "p75": …}}."""
     print("Fetching wage data (SSB table 11418)...")
     query = {
         "query": [
             {
                 "code": "MaaleMetode",
-                "selection": {"filter": "item", "values": ["01"]}
+                "selection": {"filter": "item", "values": list(WAGE_MEASURES)}
             },
             {
                 "code": "Yrke",
@@ -112,7 +116,7 @@ def fetch_wages():
         code = r.get("Yrke", "")
         val = r.get("value")
         if code and val is not None and val > 0:
-            wages[code] = int(val)
+            wages.setdefault(code, {})[WAGE_MEASURES[r["MaaleMetode"]]] = int(val)
 
     print(f"  Got wages for {len(wages)} occupation codes")
     return wages
@@ -180,8 +184,13 @@ def main():
     for code in sorted(all_codes):
         entry = {"code": code}
         if code in wages:
-            entry["median_monthly"] = wages[code]
-            entry["median_annual"] = wages[code] * 12
+            w = wages[code]
+            if "median" in w:
+                entry["median_monthly"] = w["median"]
+                entry["median_annual"] = w["median"] * 12
+            if "p25" in w and "p75" in w:
+                entry["p25_annual"] = w["p25"] * 12
+                entry["p75_annual"] = w["p75"] * 12
         if code in employment:
             entry["employed"] = employment[code]
         data[code] = entry
