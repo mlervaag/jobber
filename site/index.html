@@ -2840,7 +2840,6 @@ function showCodeTotals(src) {
   setStatText(document.getElementById("statTotalJobs"), withJobs[0].code_jobs.toLocaleString("nb-NO"));
   setStatText(document.getElementById("kpiExposedJobs"), "\u2014");
   setStatText(document.getElementById("kpiExposedWages"), "\u2014");
-  document.querySelectorAll("#categoryRanking .cat-rank-stats").forEach(el => { el.textContent = el.textContent.split(" ")[0]; });
   document.querySelectorAll("#tierBar .tier-jobs, #tierBar .tier-pct").forEach(el => { el.textContent = "\u2014"; });
 }
 
