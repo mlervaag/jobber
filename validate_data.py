@@ -57,6 +57,11 @@ def check_occupations(path="site/data.json"):
                 err(f"{where}: {key} must be a positive int or null, got {v!r}")
         if d.get("pay") is not None and not 150_000 <= d["pay"] <= 3_000_000:
             warnings.append(f"{where}: unusual annual pay {d['pay']}")
+        lo, hi = d.get("pay_p25"), d.get("pay_p75")
+        if (lo is None) != (hi is None):
+            err(f"{where}: only one pay quartile")
+        elif lo is not None and not (d.get("pay") and 150_000 <= lo <= d["pay"] <= hi <= 3_000_000):
+            err(f"{where}: pay quartiles {lo}–{hi} do not fit the median {d.get('pay')}")
         total_jobs += d.get("jobs") or 0
 
         url = d.get("url")

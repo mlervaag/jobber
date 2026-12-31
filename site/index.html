@@ -2193,6 +2193,7 @@ function showTooltip(d, mx, my) {
   } else {
     tt.querySelector(".tt-stats").innerHTML = `
       <span class="label">Median \u00e5rsl\u00f8nn</span><span class="value">${formatPay(d.pay)}</span>
+      ${d.pay_p25 ? `<span class="label">Halvparten tjener</span><span class="value">${d.pay_p25.toLocaleString("nb-NO")}\u2013${formatPay(d.pay_p75)}</span>` : ""}
       <span class="label">Sysselsatte i yrkeskoden</span><span class="value">${formatNumber(d.code_jobs)}</span>
       <span class="label">Utdanning</span><span class="value">${d.education || '\u2014'}</span>
       ${d.code_jobs ? `<span class="tt-code">SSBs yrkeskode \u00ab${d.code_name}\u00bb${d.code_occupations > 1 ? `, felles for ${d.code_occupations} yrker her` : ""}</span>` : ""}
