@@ -73,7 +73,7 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 ### Key Design Patterns
 
 - **All data via APIs**: utdanning.no, SSB and NAV have public JSON APIs. `fetch_ssb.py` holds the shared `fetch_table`/`parse_jsonstat2` helpers.
-- **STYRK-08 as join key**: the 4-digit code links utdanning.no to SSB. When several occupations share a code, `build_data.py` splits employment evenly between them.
+- **STYRK-08 as join key**: the 4-digit code links utdanning.no to SSB. When several occupations share a code, `build_data.py` splits employment evenly between them. That split (`num_employed`, `jobs`) is only a weight for sums, averages and tile sizes. Never show it as the number of people in an occupation: show `code_jobs` with `code_name` (SSB's total for the code) instead.
 - **Shared LLM client** (`llm.py`): models starting with `claude-` use Anthropic, others OpenAI. Retries on 429/5xx, and `validate_score` rejects replies outside 0-10 or without rationale. Default model `gpt-4o`. Keys in `.env`/`.env.local`.
 - **Incremental processing**: score scripts save after each entry (resume-safe).
 - **Search aliases** (`search_aliases.json`): everyday titles that utdanning.no lacks ("renholder", "HR"). `same` = other names, `nearest` = closest occupation we have, labelled as such in the UI. `build_pages.py` validates them and writes `site/aliases.json`, used by the start card, map search, `/yrke/` and `/sammenlign/`.
@@ -94,7 +94,7 @@ Static page per occupation at `/yrke/<slug>/` (generated, never edit by hand), p
 
 ### SSB profile and regions
 
-`fetch_ssb_profile.py` reads table 12542 (women share, 10-year growth, 2015→2025), 11658 (share aged 55+ / under 40, latest quarter) and 11619 (employed by residence × 1-digit STYRK group, counties and municipalities). `build_site_data.py` adds those fields to `site/data.json` per STYRK code and writes `site/regions.json`: a region's exposure is the national employment-weighted exposure of each 1-digit group, weighted by the region's group mix (so it reflects occupational mix only, not local scores). `build_pages.py` shows the profile as "Hvem jobber som …" and renders `/kommune/`. Small cells are suppressed (thresholds in the script).
+`fetch_ssb_profile.py` reads table 12542 (women share, 10-year growth, 2015→2025), 11658 (share aged 55+ / under 40, latest quarter) and 11619 (employed by residence × 1-digit STYRK group, counties and municipalities). `build_site_data.py` adds those fields to `site/data.json` per STYRK code and writes `site/regions.json`: a region's exposure is the national employment-weighted exposure of each 1-digit group, weighted by the region's group mix (so it reflects occupational mix only, not local scores). `share_knowledge_groups` uses the fixed `KNOWLEDGE_GROUPS` (main groups 1–4 plus armed forces), not a score threshold. `build_pages.py` shows the profile as "Hvem jobber som …" and renders `/kommune/`. Small cells are suppressed (thresholds in the script).
 
 ### Frontend (`site/index.html`)
 

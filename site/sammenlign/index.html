@@ -57,6 +57,11 @@ function find(q) {
 }
 function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
 function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
+function codeJobs(d) {
+  if (!d.code_jobs) return '—';
+  return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
+    (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
+}
 function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\u00a0%'; }
 function color(v) {
   var t = Math.max(0, Math.min(10, v)) / 10, s;
@@ -82,7 +87,7 @@ function render() {
     ['Tid der KI hjelper', da.aug != null ? da.aug + '\u00a0%' : '—', db.aug != null ? db.aug + '\u00a0%' : '—'],
     ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
     ['Median årslønn', a.pay ? num(a.pay) + '\u00a0kr' : '—', b.pay ? num(b.pay) + '\u00a0kr' : '—'],
-    ['Sysselsatte', num(a.jobs), num(b.jobs)],
+    ['Sysselsatte i yrkeskoden', codeJobs(a), codeJobs(b)],
     ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
     ['Kvinner', pct(a.women_share), pct(b.women_share)],
     ['Vekst siste ti år', a.growth_10y == null ? '—' : (a.growth_10y > 0 ? '+' : '') + Math.round(a.growth_10y * 100) + '\u00a0%', b.growth_10y == null ? '—' : (b.growth_10y > 0 ? '+' : '') + Math.round(b.growth_10y * 100) + '\u00a0%'],
