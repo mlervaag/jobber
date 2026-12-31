@@ -25,6 +25,8 @@ import re
 import shutil
 from collections import Counter
 
+from occupations import load_occupations
+
 SITE_URL = "https://kitrusselen.vercel.app"
 OUT_DIR = os.path.join("site", "yrke")
 
@@ -369,7 +371,7 @@ def head(title, description, url, og_type="article", image="/og.png"):
 
 
 FOOT = f"""<footer class="foot">
-<p>Scorene er anslag laget av en KI-modell (Claude Opus 5.5) ut fra yrkesbeskrivelsen på utdanning.no. De sier noe om hvor mye
+<p>Scorene er anslag laget av en KI-modell (Claude Opus) ut fra yrkesbeskrivelsen, som oftest fra utdanning.no. De sier noe om hvor mye
 KI kan endre arbeidsoppgavene, ikke om jobben forsvinner. Lønn og sysselsetting er fra SSB.
 <a href="/about.html">Les om metoden</a>.</p>
 <p><a href="/">KI-trusselen</a> · <a href="/yrke/">Alle yrker</a> · <a href="/kommune/">Fylker og kommuner</a> ·
@@ -637,9 +639,13 @@ def occupation_page(d, info, ctx):
 
     about = ""
     if info and info.get("description"):
+        source = (f'<p class="note">Fra <a href="{esc(d["url"])}">utdanning.no</a>, der du også finner utdanningsveier.</p>'
+                  if d["url"] else
+                  '<p class="note">Beskrivelsen er skrevet for KI-trusselen med hjelp av KI, ut fra hva SSB og ILO legger i '
+                  'yrkeskoden. Utdanning.no har ingen egen side om yrket.</p>')
         about = f"""<h2>Om yrket</h2>
 <p>{esc(excerpt(info["description"]))}</p>
-<p class="note">Fra <a href="{esc(d["url"])}">utdanning.no</a>, der du også finner utdanningsveier.</p>"""
+{source}"""
 
     safer = ctx["safer"][slug]
     if safer:
@@ -1058,11 +1064,15 @@ def press_page(occupations, ctx, regions_doc, industries_doc):
                  if o["slug"] in prev and prev[o["slug"]].get("exposure") is not None]
         down = sorted((m for m in moved if m[1] < 0), key=lambda m: (m[1], -(m[0]["jobs"] or 0)))[:8]
         up = sorted((m for m in moved if m[1] > 0), key=lambda m: (-m[1], -(m[0]["jobs"] or 0)))[:8]
-        old_w = sum(prev[o["slug"]]["exposure"] * (o["jobs"] or 0) for o in scored if o["slug"] in prev) / total
+        # Same occupations on both sides, so that ones added later do not count as a change
+        both = [o for o in scored if prev.get(o["slug"], {}).get("exposure") is not None]
+        both_jobs = sum(o["jobs"] or 0 for o in both) or 1
+        old_w = sum(prev[o["slug"]]["exposure"] * (o["jobs"] or 0) for o in both) / both_jobs
+        new_w = sum(o["exposure"] * (o["jobs"] or 0) for o in both) / both_jobs
         changes_html = f"""<h2 id="endringer">Endringer siden {esc(label)}</h2>
-<p>Alle yrkene ble vurdert på nytt i desember 2026 med en ny og mer grundig metode der jobben deles opp i oppgaver
-først. Den nye vurderingen er mer forsiktig: snittet for alle sysselsatte gikk fra {fmt_dec(old_w)} til
-{fmt_dec(weighted)}. Det meste av endringen kommer av metoden, ikke av at KI har blitt svakere.</p>
+<p>Yrkene ble vurdert på nytt i desember 2026 med en ny og mer grundig metode der jobben deles opp i oppgaver
+først. Den nye vurderingen er mer forsiktig: snittet for yrkene som var med begge ganger, gikk fra {fmt_dec(old_w)} til
+{fmt_dec(new_w)}. Det meste av endringen kommer av metoden, ikke av at KI har blitt svakere.</p>
 <div class="pick"><div><h3 class="eyebrow">Mest ned</h3>{top_list([o for o, _ in down], lambda o: f"fra {prev[o['slug']]['exposure']}/10 · " + jobs_meta(o))}</div>
 <div><h3 class="eyebrow">Opp</h3>{top_list([o for o, _ in up], lambda o: f"fra {prev[o['slug']]['exposure']}/10 · " + jobs_meta(o)) if up else '<p class="empty">Ingen store yrker gikk opp.</p>'}</div></div>"""
 
@@ -1145,7 +1155,7 @@ for hvert yrke vi har i den.</p>
 </ul>
 
 <h2>Metode i korte trekk</h2>
-<p>Hvert yrke er vurdert ut fra beskrivelsen på utdanning.no. Jobben deles først opp i de viktigste oppgavene med
+<p>Hvert yrke er vurdert ut fra beskrivelsen på utdanning.no. {sum(not o["url"] for o in scored)} store yrker som mangler der, har vi beskrevet selv. Jobben deles først opp i de viktigste oppgavene med
 andel av arbeidstiden, så vurderes hver oppgave. Scoren fra 0 til 10 sier hvor mye av arbeidet KI kan gjøre eller
 endre, ikke om jobben forsvinner. Lønn, sysselsetting, kjønn og alder er fra SSB. <a href="/about.html">Les hele metoden</a>.</p>
 <p>Spørsmål og feil kan meldes på <a href="https://github.com/mlervaag/jobber/issues">GitHub</a>.</p>
@@ -1270,8 +1280,7 @@ def load_extras():
 def main():
     with open("site/data.json", encoding="utf-8") as f:
         occupations = json.load(f)
-    with open("yrker.json", encoding="utf-8") as f:
-        yrker = json.load(f)
+    yrker = load_occupations()
 
     info, ctx = build_context(occupations, yrker)
     aliases = load_aliases(occupations)

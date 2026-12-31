@@ -45,7 +45,7 @@ En interaktiv treemap-visualisering som viser ~600 norske yrker, scoret for KI-e
 ## Datapipeline
 
 ```
-utdanning.no API → fetch_occupations.py → yrker.json (~550 yrker)
+utdanning.no API → fetch_occupations.py → yrker.json (~600 yrker) + yrker_ekstra.json (egne beskrivelser)
 SSB Klass API    → fetch_styrk.py       → styrk_categories.json
 SSB StatBank     → fetch_ssb.py         → ssb_data.json (lønn + sysselsetting)
 SSB StatBank     → fetch_ssb_profile.py → ssb_profile.json (kjønn, alder, vekst, fylker/kommuner)

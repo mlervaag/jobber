@@ -1,0 +1,198 @@
+[
+  {
+    "title": "Lagermedarbeider",
+    "id": "",
+    "slug": "lagermedarbeider",
+    "styrk08": [
+      "4321"
+    ],
+    "description": "Som lagermedarbeider tar du imot, lagrer, plukker og sender varer, og holder orden på hva som finnes på lageret. Mange lagre bruker håndterminal, stemmeplukk og truck, og noen har automatiserte plukk- og transportanlegg. Vanlige arbeidsoppgaver: ta imot varer og kontrollere dem mot følgeseddel og bestilling; sette varer på plass og flytte dem med truck eller jekketralle; plukke, pakke og merke ordrer; laste og losse biler og containere; registrere varer inn og ut i lagersystemet; telle varer og rette avvik i beholdningen; melde fra når varer må bestilles; holde lageret ryddig og sikkert.",
+    "traits": "Du bør være nøyaktig, i god fysisk form og kunne jobbe raskt sammen med andre.",
+    "where_work": "Lagermedarbeidere jobber på lager hos grossister, nettbutikker, butikkjeder, industribedrifter, transportselskaper og i offentlige virksomheter.",
+    "url": "",
+    "education": "Det er ingen formelle krav til utdanning. Mange får opplæring på jobben. Du kan ta fagbrev i logistikkfaget, og du må ha truckførerbevis for å kjøre truck.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Administrerende direktør",
+    "id": "",
+    "slug": "administrerende-direktoer",
+    "styrk08": [
+      "1120"
+    ],
+    "description": "Som administrerende direktør har du det øverste daglige ansvaret for en bedrift, en organisasjon eller et offentlig foretak. Du leder virksomheten innenfor rammene som styret setter, og svarer til styret for resultatene. I små bedrifter gjør du ofte mye av det praktiske arbeidet selv. Vanlige arbeidsoppgaver: legge strategi, mål og planer sammen med styret og ledergruppen; ta beslutninger om økonomi, investeringer og organisering; godkjenne budsjetter og følge opp resultater; ansette, lede og følge opp andre ledere; representere virksomheten overfor kunder, eiere, myndigheter og medier; forhandle avtaler med kunder, partnere og ansattes organisasjoner; forberede og legge fram saker for styret; sørge for at virksomheten følger lover og regler.",
+    "traits": "Du bør kunne ta beslutninger under usikkerhet, skape tillit og tåle å stå med ansvaret når noe går galt.",
+    "where_work": "Administrerende direktører jobber i private bedrifter, organisasjoner og offentlig eide foretak av alle størrelser.",
+    "url": "",
+    "education": "Det er ingen formelle krav til utdanning, men mange har høyere utdanning innen økonomi, ledelse, teknologi eller fagområdet virksomheten arbeider med. Lang erfaring som leder er vanlig.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Sivilingeniør i bygg og anlegg",
+    "id": "",
+    "slug": "sivilingenioer-i-bygg-og-anlegg",
+    "styrk08": [
+      "2142"
+    ],
+    "description": "Som sivilingeniør i bygg og anlegg planlegger og prosjekterer du bygninger, veier, bruer, tunneler, jernbane, havner og vann- og avløpsanlegg. Du beregner, tegner og gir råd, og følger ofte prosjektet på byggeplassen. Vanlige arbeidsoppgaver: beregne bæreevne, laster og stabilitet; prosjektere konstruksjoner og anlegg i digitale modeller (BIM); vurdere grunnforhold, materialer og miljøpåvirkning; skrive tekniske beskrivelser, rapporter og anbudsgrunnlag; anslå kostnader og framdrift; kontrollere at løsninger følger lover, forskrifter og standarder; samordne løsninger med arkitekter, entreprenører og byggherrer; følge opp og kontrollere utførelsen på byggeplassen.",
+    "traits": "Du bør like matematikk og fysikk, være nøyaktig og kunne samarbeide med mange fag.",
+    "where_work": "Sivilingeniører i bygg og anlegg jobber hos rådgivende ingeniørselskaper, entreprenører, Statens vegvesen, kommuner og andre offentlige byggherrer.",
+    "url": "",
+    "education": "Du må ha mastergrad som sivilingeniør innen bygg- og miljøteknikk eller tilsvarende. For å ha ansvar for prosjektering stilles det krav til utdanning og praksis.",
+    "education_level": "Master"
+  },
+  {
+    "title": "Administrativ leder",
+    "id": "",
+    "slug": "administrativ-leder",
+    "styrk08": [
+      "1219"
+    ],
+    "description": "Som administrativ leder har du ansvar for fellesfunksjonene i en virksomhet, for eksempel kontortjenester, eiendom og lokaler, innkjøp, arkiv, renhold og andre støttetjenester. Titler som administrasjonssjef, kontorsjef og eiendomssjef er vanlige. Vanlige arbeidsoppgaver: lede og følge opp ansatte i administrasjonen; planlegge og fordele arbeid og ressurser; lage og følge opp budsjett for fellestjenestene; inngå og følge opp avtaler med leverandører; ha ansvar for lokaler, drift og vedlikehold; lage rutiner og forbedre arbeidsprosesser; gi råd og beslutningsgrunnlag til øverste ledelse; rapportere om drift, økonomi og avvik.",
+    "traits": "Du bør være strukturert, løsningsorientert og flink til å samarbeide med mange ulike folk.",
+    "where_work": "Administrative ledere jobber i kommuner, staten, sykehus, skoler, organisasjoner og større private bedrifter.",
+    "url": "",
+    "education": "Det er ingen formelle krav som gjelder alle stillinger, men arbeidsgivere ber ofte om bachelor i administrasjon, økonomi eller ledelse. Relevant erfaring er viktig.",
+    "education_level": "Bachelor"
+  },
+  {
+    "title": "Leder i bygg og anlegg",
+    "id": "",
+    "slug": "leder-i-bygg-og-anlegg",
+    "styrk08": [
+      "1323"
+    ],
+    "description": "Som leder i bygg og anlegg har du det overordnede ansvaret for bygge- og anleggsprosjekter eller for en avdeling hos en entreprenør eller byggherre. Byggesjef og prosjektsjef er vanlige titler. Du leder gjennom andre, mens arbeidslederen styrer det daglige arbeidet på plassen. Vanlige arbeidsoppgaver: planlegge prosjekter og samordne folk, maskiner og materialer; forhandle med byggherrer, underentreprenører og leverandører; utarbeide tilbud og kontrakter; følge opp budsjett, framdrift og kvalitet; ha ansvar for helse, miljø og sikkerhet på byggeplassen; sørge for at arbeidet følger lover, tegninger og beskrivelser; delta på byggemøter og befaringer; ansette og følge opp medarbeidere.",
+    "traits": "Du bør være tydelig, tåle tidspress og kunne løse konflikter.",
+    "where_work": "Ledere i bygg og anlegg jobber hos entreprenører, boligbyggere, offentlige byggherrer og eiendomsselskaper, både på kontor og byggeplass.",
+    "url": "",
+    "education": "Du kan bli leder i bygg og anlegg med fagbrev, videreutdanning fra fagskole og lang erfaring, eller med bachelor eller master i ingeniørfag.",
+    "education_level": "Fagbrev/fagskole"
+  },
+  {
+    "title": "Gatekjøkken- og kafémedarbeider",
+    "id": "",
+    "slug": "gatekjoekken-og-kafemedarbeider",
+    "styrk08": [
+      "5246"
+    ],
+    "description": "Som gatekjøkken- og kafémedarbeider tar du imot bestillinger over disk, lager enkel mat og drikke og tar betalt. Mange steder bestiller kundene også på skjerm eller i app. Vanlige arbeidsoppgaver: ta imot bestillinger og hjelpe kunder i disken; tilberede enkle retter, for eksempel burgere, pølser og smørbrød; varme opp og anrette ferdiglaget mat; pakke mat som kundene tar med; ta betalt og gjøre opp kassen; fylle på varer i disk, kjøl og salatbar; vaske utstyr, bord og kjøkken; følge regler for hygiene og mattrygghet.",
+    "traits": "Du bør være serviceinnstilt, rask og kunne holde hodet kaldt når det er kø.",
+    "where_work": "Gatekjøkken- og kafémedarbeidere jobber på hurtigmatsteder, i kafeer, bensinstasjoner, kiosker og serveringssteder langs veien.",
+    "url": "",
+    "education": "Det er ingen formelle krav til utdanning. Opplæringen skjer på jobben.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Menig soldat",
+    "id": "",
+    "slug": "menig-soldat",
+    "styrk08": [
+      "0310"
+    ],
+    "description": "Som menig er du soldat uten befalsansvar i Forsvaret. Noen er inne til førstegangstjeneste, andre er ansatt som grenaderer, matroser eller spesialister på laveste nivå. Du trener på og utfører militære oppdrag sammen med laget ditt. Vanlige arbeidsoppgaver: trene på strid, våpenbruk og førstehjelp; stå vakt og patruljere; delta på øvelser og operasjoner i Norge og utlandet; kjøre og betjene militære kjøretøy, fartøy, våpen og sambandsutstyr; vedlikeholde våpen, kjøretøy og personlig utstyr; rapportere observasjoner; holde seg i god fysisk form.",
+    "traits": "Du bør være i god fysisk form, tåle press og ubehag og kunne samarbeide tett med andre.",
+    "where_work": "Menige jobber i Hæren, Sjøforsvaret, Luftforsvaret og Heimevernet, i leir, i felt og på fartøy.",
+    "url": "",
+    "education": "Førstegangstjenesten krever ingen utdanning, men du må bli funnet skikket på sesjon. For å bli ansatt etterpå må du ha gjennomført førstegangstjenesten. Opplæringen skjer i Forsvaret.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Regnskapsmedarbeider",
+    "id": "",
+    "slug": "regnskapsmedarbeider",
+    "styrk08": [
+      "4311"
+    ],
+    "description": "Som regnskapsmedarbeider registrerer, kontrollerer og avstemmer du tallene i regnskapet, slik at en regnskapsfører eller regnskapssjef kan bruke dem videre. Mye av arbeidet skjer i regnskapssystemer der fakturaer og banktransaksjoner kommer inn elektronisk. Vanlige arbeidsoppgaver: registrere og kontrollere bilag; behandle inngående fakturaer og sende dem til godkjenning; lage og sende ut fakturaer og følge opp ubetalte krav; avstemme bank, kunder og leverandører; bokføre betalinger, reiseregninger og utlegg; finne og rette feil i regnskapet; bidra til månedsavslutning, merverdiavgift og rapporter; svare på spørsmål fra kunder, leverandører og kolleger.",
+    "traits": "Du bør være nøyaktig, like tall og overholde frister.",
+    "where_work": "Regnskapsmedarbeidere jobber i regnskapsbyråer, i økonomiavdelinger i private bedrifter og i offentlig sektor.",
+    "url": "",
+    "education": "Det er ingen formelle krav. Mange har videregående opplæring i salg, service og administrasjon, kurs eller fagskole i regnskap, og noen har bachelor i regnskap eller økonomi.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Organisasjonsrådgiver",
+    "id": "",
+    "slug": "organisasjonsraadgiver",
+    "styrk08": [
+      "2421"
+    ],
+    "description": "Som organisasjonsrådgiver hjelper du virksomheter med å bli bedre organisert og løse problemer i driften. Du undersøker hvordan arbeidet gjøres i dag, foreslår endringer og hjelper til med å gjennomføre dem. Bedriftsrådgiver og managementkonsulent er vanlige titler. Vanlige arbeidsoppgaver: kartlegge organisering, arbeidsprosesser og systemer; intervjue ledere og ansatte og observere hvordan arbeidet gjøres; analysere tall, rapporter og dokumenter; foreslå endringer i organisering, metoder og oppgaver; skrive rapporter og holde presentasjoner for ledelsen; lede møter og arbeidsgrupper; støtte ledere og ansatte når endringene skal innføres; følge opp om tiltakene virker.",
+    "traits": "Du bør være analytisk, god til å lytte og kunne skape tillit hos både ledere og ansatte.",
+    "where_work": "Organisasjonsrådgivere jobber i konsulentselskaper, i staten og kommuner og i større bedrifter.",
+    "url": "",
+    "education": "Arbeidsgivere krever vanligvis bachelor eller master, for eksempel i økonomi, ledelse, samfunnsfag eller teknologi.",
+    "education_level": "Bachelor"
+  },
+  {
+    "title": "Petroleumstekniker",
+    "id": "",
+    "slug": "petroleumstekniker",
+    "styrk08": [
+      "3117"
+    ],
+    "description": "Som petroleumstekniker eller ingeniør innen petroleum og bergverk gir du teknisk støtte til leting, boring, utvinning og bearbeiding av olje, gass, malm og metaller. Du planlegger, overvåker og kontrollerer at arbeidet er sikkert og gir ønsket resultat. Vanlige arbeidsoppgaver: planlegge og følge opp bore-, brønn- eller gruveoperasjoner; samle inn og tolke måledata fra brønner, reservoarer eller berg; ta prøver og utføre tester i laboratorium; anslå mengder, kostnader og materialbehov; kontrollere at anlegg og utstyr følger tekniske krav og sikkerhetsregler; feilsøke og foreslå forbedringer i utstyr og prosesser; skrive rapporter og dokumentasjon; samordne arbeidet med operatører, geologer og leverandører.",
+    "traits": "Du bør være nøyaktig, opptatt av sikkerhet og kunne samarbeide i skift og team.",
+    "where_work": "Du kan jobbe i oljeselskaper, boreselskaper, leverandørindustrien, gruver og smelteverk, offshore, på anlegg eller i kontrollrom og kontor på land.",
+    "url": "",
+    "education": "Du kan ta fagskole innen petroleumsteknologi etter fagbrev, eller bachelor som ingeniør innen petroleum, geofag eller metallurgi.",
+    "education_level": "Fagbrev/fagskole"
+  },
+  {
+    "title": "Direktør i helsetjenesten",
+    "id": "",
+    "slug": "direktoer-i-helsetjenesten",
+    "styrk08": [
+      "1342"
+    ],
+    "description": "Som direktør i helsetjenesten leder du et sykehus, en klinikk eller en annen større enhet i helsetjenesten. Du har ansvar for fag, folk og økonomi. Sykehusdirektør, klinikksjef og klinikkdirektør er vanlige titler. Du behandler vanligvis ikke pasienter selv. Vanlige arbeidsoppgaver: ha det overordnede ansvaret for driften og for at pasientene får forsvarlig hjelp; lede medisinsk, teknisk og administrativt personale; sette mål for enhetene og følge dem opp; styre budsjett, bemanning og bruk av senger og utstyr; rekruttere og utvikle ansatte; utvikle rutiner, kvalitet og pasientsikkerhet; samarbeide med andre sykehus, kommuner og myndigheter; representere virksomheten overfor pasienter, politikere og medier.",
+    "traits": "Du bør kunne prioritere under press, ta vanskelige avgjørelser og skape tillit hos fagfolk.",
+    "where_work": "Direktører i helsetjenesten jobber i helseforetak, private sykehus, klinikker og større kommunale helsetjenester.",
+    "url": "",
+    "education": "Stillingene krever vanligvis bachelor eller master innen helsefag, økonomi eller ledelse, og lang erfaring. Mange er leger eller sykepleiere med lederutdanning.",
+    "education_level": "Bachelor"
+  },
+  {
+    "title": "Direksjonssekretær",
+    "id": "",
+    "slug": "direksjonssekretaer",
+    "styrk08": [
+      "3343"
+    ],
+    "description": "Som direksjonssekretær eller lederassistent støtter du en eller flere toppledere, slik at de får brukt tiden riktig. Du samordner, forbereder og følger opp, og håndterer ofte fortrolige opplysninger. Vanlige arbeidsoppgaver: styre kalenderen til lederen og prioritere møteforespørsler; planlegge møter, reiser og arrangementer; forberede sakspapirer til ledermøter og styremøter; skrive referater, brev og presentasjoner; følge opp frister og vedtak; ta imot henvendelser og gjester; hjelpe til med budsjett, bestillinger og avtaler; samordne saker mellom avdelinger.",
+    "traits": "Du bør være diskré, strukturert og god til å forutse hva lederen trenger.",
+    "where_work": "Direksjonssekretærer jobber i større private bedrifter, departementer, direktorater, kommuner og organisasjoner.",
+    "url": "",
+    "education": "Det er ingen formelle krav, men arbeidsgivere ønsker ofte bachelor eller fagskole i administrasjon, og flere års erfaring fra kontorarbeid.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Kontorresepsjonist",
+    "id": "",
+    "slug": "kontorresepsjonist",
+    "styrk08": [
+      "4226"
+    ],
+    "description": "Som kontorresepsjonist er du den første besøkende og innringere møter hos en bedrift, et legekontor eller en offentlig virksomhet. Du tar imot folk, svarer på spørsmål og setter opp avtaler. Resepsjonister på hotell er et eget yrke. Vanlige arbeidsoppgaver: ta imot og veilede besøkende; svare på telefon og e-post og sette henvendelser videre; sette opp og endre timer og avtaler; registrere besøkende og dele ut adgangskort; gi informasjon, skjemaer og brosjyrer; ta imot post, pakker og bud; klargjøre møterom og bestille mat; utføre enkle kontoroppgaver.",
+    "traits": "Du bør være imøtekommende, rolig og ha god oversikt.",
+    "where_work": "Kontorresepsjonister jobber i private bedrifter, på lege- og tannlegekontor, på sykehus og i offentlige virksomheter.",
+    "url": "",
+    "education": "Det er ingen formelle krav til utdanning. Videregående opplæring i salg, service og administrasjon er nyttig.",
+    "education_level": "Ingen formelle krav"
+  },
+  {
+    "title": "Leder i olje- og gassutvinning",
+    "id": "",
+    "slug": "leder-i-olje-og-gassutvinning",
+    "styrk08": [
+      "1322"
+    ],
+    "description": "Som leder i olje- og gassutvinning har du ansvar for produksjonen på en plattform, et felt, et anlegg på land eller i en gruve. Plattformsjef og gruvesjef er vanlige titler. Du skal sørge for at utvinningen er sikker, lønnsom og i tråd med regelverket. Vanlige arbeidsoppgaver: planlegge produksjonen og sette mål sammen med andre ledere; vurdere effektivitet, bemanning og behov for utstyr; ha ansvar for sikkerhet og beredskap; lede vedlikehold og styre kostnader; sørge for at driften følger lover og krav fra myndighetene; godkjenne innkjøp av utstyr og tjenester; ansette, lede og utvikle medarbeidere; rapportere om produksjon, hendelser og økonomi.",
+    "traits": "Du bør være rolig i kritiske situasjoner, tydelig og opptatt av sikkerhet.",
+    "where_work": "Ledere i olje- og gassutvinning jobber offshore, på landanlegg, i gruver og på kontor hos oljeselskaper og leverandører.",
+    "url": "",
+    "education": "Stillingene krever vanligvis bachelor eller master innen ingeniørfag, geofag eller økonomi, eller fagbrev og fagskole kombinert med lang erfaring fra bransjen. Offshore kreves det sikkerhetskurs.",
+    "education_level": "Bachelor"
+  }
+]

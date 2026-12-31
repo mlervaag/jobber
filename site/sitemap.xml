@@ -7,6 +7,8 @@
   <url><loc>https://kitrusselen.vercel.app/kommune/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/presse/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/adjunkt/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/administrativ-leder/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/administrerende-direktoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/advokat/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/advokatassistent/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/afis-fullmektig/</loc></url>
@@ -121,6 +123,8 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/diakonimedarbeider/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/dimensjonskontrolloer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/diplomat/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/direksjonssekretaer/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/direktoer-i-helsetjenesten/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/dirigent/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/dommer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/dramaturg/</loc></url>
@@ -202,6 +206,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/fysioterapeut/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/gartner/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/garver/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/gatekjoekken-og-kafemedarbeider/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/geofysiker/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/geograf/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/geokjemiker/</loc></url>
@@ -315,6 +320,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/konservator/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/konsulent/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/konsulent-i-offentlig-sektor/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/kontorresepsjonist/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/koreograf/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/kostoekonom/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/kostymesyer/</loc></url>
@@ -335,6 +341,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/laasesmed/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/laborant/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/laerer/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/lagermedarbeider/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/landbruksdirektoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/landbruksmaskinmekaniker/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/landbruksraadgiver/</loc></url>
@@ -343,6 +350,8 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/landskapsarkitekt/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/lastebilsjaafoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/leder/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/leder-i-bygg-og-anlegg/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/leder-i-olje-og-gassutvinning/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/lege/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/legemiddelkonsulent/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/lektor/</loc></url>
@@ -378,6 +387,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/medietekniker/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/megler/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/mekaniker/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/menig-soldat/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/menighetspedagog/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/meteorolog/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/mikrobiolog/</loc></url>
@@ -418,6 +428,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/operasjonssykepleier/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/optiker/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/optroniker/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/organisasjonsraadgiver/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/organist-kantor/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/orgelbygger/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/ornitolog/</loc></url>
@@ -438,6 +449,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/personlig-assistent/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/personlig-trener/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/petroleumsingenioer/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/petroleumstekniker/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/pianostemmer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/pilot/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/planteinspektoer/</loc></url>
@@ -469,6 +481,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/redningsmann/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/regissoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/regnskapsfoerer/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/regnskapsmedarbeider/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/reindriftsutoever/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/reiseleder/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/reiselivsmedarbeider/</loc></url>
@@ -505,6 +518,7 @@
   <url><loc>https://kitrusselen.vercel.app/yrke/signalmontoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/sikkerhetsraadgiver-it/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/sivilingenioer/</loc></url>
+  <url><loc>https://kitrusselen.vercel.app/yrke/sivilingenioer-i-bygg-og-anlegg/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/siviloekonom/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/sjaafoer/</loc></url>
   <url><loc>https://kitrusselen.vercel.app/yrke/sjoemathandler/</loc></url>

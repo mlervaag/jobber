@@ -6,6 +6,18 @@
     "rationale": "En agent kan lage undervisningsopplegg, foreslå vurderinger og ta seg av dokumentasjon, men læreren må lede klassen, se den enkelte eleven og ta ansvar for vurderingene. Arbeid med barn og unge krever en ansvarlig voksen til stede."
   },
   {
+    "slug": "administrativ-leder",
+    "title": "Administrativ leder",
+    "agent_autonomy": 4,
+    "rationale": "En KI-agent kan følge budsjettet, sammenligne tilbud og lage rapporter og rutiner. En leder må fortsatt ta ansvar for ansatte, inngå avtaler og løse problemer i lokaler og drift."
+  },
+  {
+    "slug": "administrerende-direktoer",
+    "title": "Administrerende direktør",
+    "agent_autonomy": 2,
+    "rationale": "En KI-agent kan samle beslutningsgrunnlag, følge resultater og skrive utkast til styret. Direktøren svarer personlig for virksomheten, og eiere, ansatte og kunder forventer et menneske som tar ansvar."
+  },
+  {
     "slug": "advokat",
     "title": "Advokat",
     "agent_autonomy": 4,
@@ -690,6 +702,18 @@
     "rationale": "En agent kan lage rapportutkast, oppsummere nyhetsbildet og forberede visumsaker, men diplomatens tillitsforhold og ansvar for å tale på vegne av Norge kan ikke overlates til en maskin."
   },
   {
+    "slug": "direksjonssekretaer",
+    "title": "Direksjonssekretær",
+    "agent_autonomy": 6,
+    "rationale": "En KI-agent kan finne møtetider, bestille reiser, skrive referater og purre på frister med kontroll fra et menneske. Vanskelige prioriteringer, fortrolige forhold og samordning mellom ledere må fortsatt håndteres av sekretæren."
+  },
+  {
+    "slug": "direktoer-i-helsetjenesten",
+    "title": "Direktør i helsetjenesten",
+    "agent_autonomy": 2,
+    "rationale": "En KI-agent kan lage beslutningsgrunnlag, følge med på nøkkeltall og skrive utkast til rapporter. Ansvaret for forsvarlig pasientbehandling, personalet og økonomien må ligge hos et menneske."
+  },
+  {
     "slug": "dirigent",
     "title": "Dirigent",
     "agent_autonomy": 2,
@@ -1174,6 +1198,12 @@
     "title": "Garver",
     "agent_autonomy": 2,
     "rationale": "En agent kan følge med på prosessdata og dokumentere, men håndtering av huder og ferdiggjøring krever folk i produksjonen."
+  },
+  {
+    "slug": "gatekjoekken-og-kafemedarbeider",
+    "title": "Gatekjøkken- og kafémedarbeider",
+    "agent_autonomy": 1,
+    "rationale": "En KI-agent kan ta imot bestillinger, svare på enkle spørsmål og foreslå hvor mye som må bestilles inn. Den kan ikke steke, pakke, vaske eller hjelpe kunder fysisk i disken."
   },
   {
     "slug": "geofysiker",
@@ -1854,6 +1884,12 @@
     "rationale": "En agent kan forberede saker, skrive utkast og svare på enkle henvendelser, men forvaltningsloven og ansvar for vedtak krever at en person vurderer og signerer. En stor del kan gjøres av agenter, men et menneske leder."
   },
   {
+    "slug": "kontorresepsjonist",
+    "title": "Kontorresepsjonist",
+    "agent_autonomy": 5,
+    "rationale": "En KI-agent kan svare på vanlige henvendelser, sette samtaler videre og endre timer. Den kan ikke ta imot pakker, gjøre klart møterom eller se når en besøkende trenger ekstra hjelp."
+  },
+  {
     "slug": "koreograf",
     "title": "Koreograf",
     "agent_autonomy": 2,
@@ -1974,6 +2010,12 @@
     "rationale": "En agent kan planlegge, lage oppgaver, rette og skrive meldinger til hjem. Ansvaret for barn og unge, klasseledelse og relasjoner krever læreren."
   },
   {
+    "slug": "lagermedarbeider",
+    "title": "Lagermedarbeider",
+    "agent_autonomy": 2,
+    "rationale": "En KI-agent kan oppdatere beholdningen, melde fra om bestillinger og fordele plukkoppdrag. Selve varene må håndteres av folk eller egne roboter, og skader og feil må ofte løses på stedet."
+  },
+  {
     "slug": "landbruksdirektoer",
     "title": "Landbruksdirektør",
     "agent_autonomy": 3,
@@ -2020,6 +2062,18 @@
     "title": "Leder",
     "agent_autonomy": 3,
     "rationale": "En agent kan lage rapporter, budsjettutkast og beslutningsgrunnlag, men å lede folk og ta ansvar for virksomheten kan ikke overlates til en agent."
+  },
+  {
+    "slug": "leder-i-bygg-og-anlegg",
+    "title": "Leder i bygg og anlegg",
+    "agent_autonomy": 3,
+    "rationale": "En KI-agent kan lage tilbudsutkast, gå gjennom kontrakter og varsle når kostnader eller framdrift glipper. Lederen må forhandle, prioritere mellom prosjekter og ta ansvar for sikkerhet og økonomi."
+  },
+  {
+    "slug": "leder-i-olje-og-gassutvinning",
+    "title": "Leder i olje- og gassutvinning",
+    "agent_autonomy": 2,
+    "rationale": "En KI-agent kan overvåke tall, varsle om avvik og skrive rapportutkast. Ansvaret for liv, miljø og drift krever en leder som kan ta avgjørelser og svare for dem overfor myndighetene."
   },
   {
     "slug": "lege",
@@ -2230,6 +2284,12 @@
     "title": "Mekaniker",
     "agent_autonomy": 2,
     "rationale": "En KI-agent kan tolke feilkoder, finne reparasjonsanvisninger og bestille deler, men selve arbeidet med maskinene krever mekanikeren. Yrket dekker mange ulike fagbrev, men alle er praktiske."
+  },
+  {
+    "slug": "menig-soldat",
+    "title": "Menig soldat",
+    "agent_autonomy": 1,
+    "rationale": "KI kan følge med på kameraer og sensorer og lage utkast til rapporter. Den kan ikke erstatte soldatens nærvær i felt, og bruk av våpen krever menneskelig kontroll og ansvar."
   },
   {
     "slug": "menighetspedagog",
@@ -2472,6 +2532,12 @@
     "rationale": "En KI-agent kan føre servicelogger, lage dokumentasjon og analysere måledata, men den kan ikke sette sammen, justere eller reparere fysisk utstyr. Det meste av jobben krever hender, øye for detaljer og fysisk tilstedeværelse på verkstedet."
   },
   {
+    "slug": "organisasjonsraadgiver",
+    "title": "Organisasjonsrådgiver",
+    "agent_autonomy": 5,
+    "rationale": "En KI-agent kan samle og analysere materiale, oppsummere intervjuer og lage utkast til rapport. Rådgiveren må forstå de uformelle forholdene, vinne tillit og få ledelsen til å gjennomføre endringene."
+  },
+  {
     "slug": "organist-kantor",
     "title": "Organist/Kantor",
     "agent_autonomy": 1,
@@ -2590,6 +2656,12 @@
     "title": "Petroleumsingeniør",
     "agent_autonomy": 4,
     "rationale": "Agenter kan kjøre analyser, foreslå optimaliseringer og skrive rapporter, men beslutninger om boring og produksjon har stor økonomisk og sikkerhetsmessig risiko. Ingeniøren må lede og godkjenne."
+  },
+  {
+    "slug": "petroleumstekniker",
+    "title": "Petroleumstekniker",
+    "agent_autonomy": 3,
+    "rationale": "En KI-agent kan overvåke måledata, varsle om avvik og lage rapportutkast. Feil i bore- og brønnarbeid kan bli farlige og dyre, så fagfolk må avgjøre tiltak og kontrollere utstyret."
   },
   {
     "slug": "pianostemmer",
@@ -2776,6 +2848,12 @@
     "title": "Regnskapsfører",
     "agent_autonomy": 6,
     "rationale": "En agent kan føre regnskap, kjøre lønn og lage rapporter med mennesket som kontrollerer avvik. Autorisasjonskrav, ansvar for årsregnskap og rådgivning gjør at regnskapsføreren fortsatt signerer og håndterer unntak."
+  },
+  {
+    "slug": "regnskapsmedarbeider",
+    "title": "Regnskapsmedarbeider",
+    "agent_autonomy": 8,
+    "rationale": "En KI-agent kan lese, kontere og avstemme transaksjoner og sende fakturaer og purringer. Et menneske må fortsatt godkjenne betalinger, kontrollere avvik og rydde opp når grunnlaget mangler eller er feil."
   },
   {
     "slug": "reindriftsutoever",
@@ -2992,6 +3070,12 @@
     "title": "Sivilingeniør",
     "agent_autonomy": 4,
     "rationale": "En agent kan gjøre standardberegninger, skrive kode og lage utkast til rapporter og dokumentasjon. Tekniske valg med sikkerhetsansvar, prosjektledelse og kontakt med kunder krever en ingeniør som står ansvarlig."
+  },
+  {
+    "slug": "sivilingenioer-i-bygg-og-anlegg",
+    "title": "Sivilingeniør i bygg og anlegg",
+    "agent_autonomy": 4,
+    "rationale": "En KI-agent kan kjøre beregninger, foreslå utforming og skrive utkast til anbudsgrunnlag. Feil kan få alvorlige følger, så en kvalifisert ingeniør må velge forutsetninger, kontrollere og ta ansvar."
   },
   {
     "slug": "siviloekonom",

@@ -39,6 +39,8 @@ import statistics
 
 import httpx
 
+from occupations import load_occupations
+
 CACHE = "external"
 OUT = "external_scores.json"
 
@@ -141,8 +143,7 @@ def main():
         robot.setdefault(r["onetsoc_code"].split(".")[0], []).append(float(r["robot_exposure_index"]))
     robot = by_isco({soc: statistics.mean(v) for soc, v in robot.items()}, soc_isco)
 
-    with open("yrker.json", encoding="utf-8") as f:
-        codes = sorted({c for o in json.load(f) for c in o.get("styrk08", [])})
+    codes = sorted({c for o in load_occupations() for c in o["styrk08"]})
     out = {}
     for code in codes:
         isco = STYRK_TO_ISCO.get(code, code)

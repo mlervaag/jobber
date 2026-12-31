@@ -6,6 +6,18 @@
     "rationale": "Planlegging, retting og tilpassede oppgaver blir klart raskere med KI, og det er en stor del av jobben utenfor klasserommet. Selve undervisningen, klasseledelsen og oppfølgingen av elever krever fysisk nærvær og relasjoner, så yrket er en blanding av påvirket og lite påvirket arbeid."
   },
   {
+    "slug": "administrativ-leder",
+    "title": "Administrativ leder",
+    "exposure": 5,
+    "rationale": "Budsjettoppfølging, innkjøp, rutiner og rapporter kan gjøres klart raskere med KI. Personalledelse, oppfølging av lokaler og avgjørelser mellom ulike behov er mindre påvirket, selv om støttetjenestene som ledes, kan trenge færre folk."
+  },
+  {
+    "slug": "administrerende-direktoer",
+    "title": "Administrerende direktør",
+    "exposure": 4,
+    "rationale": "KI gir raskere styresaker, budsjettoppfølging, markedsanalyser og utkast til strategi. Å lede folk, forhandle, representere virksomheten og ta avgjørelser under usikkerhet er kjernen i jobben og endres mindre."
+  },
+  {
     "slug": "advokat",
     "title": "Advokat",
     "exposure": 7,
@@ -690,6 +702,18 @@
     "rationale": "Rapportskriving, analyse, saksbehandling og visumbehandling er informasjonsarbeid som KI kan gjøre klart raskere. Nettverksbygging, forhandlinger og representasjon bygger på personlig tillit og påvirkes lite."
   },
   {
+    "slug": "direksjonssekretaer",
+    "title": "Direksjonssekretær",
+    "exposure": 7,
+    "rationale": "Referater, brev, sakspapirer, kalender og reiser er digitalt arbeid som KI allerede gjør godt. Fortrolige saker, skjønn om hva lederen bør prioritere og kontakt med gjester og avdelinger holder likevel igjen."
+  },
+  {
+    "slug": "direktoer-i-helsetjenesten",
+    "title": "Direktør i helsetjenesten",
+    "exposure": 4,
+    "rationale": "KI kan gi raskere analyser av budsjett, bemanning og sengebruk og hjelpe til med rutiner og kvalitetsrapporter. Ledelse av fagfolk, vanskelige prioriteringer og kontakt med myndigheter og politikere bygger på tillit og ansvar og endres mindre."
+  },
+  {
     "slug": "dirigent",
     "title": "Dirigent",
     "exposure": 2,
@@ -1174,6 +1198,12 @@
     "title": "Garver",
     "exposure": 3,
     "rationale": "Garving er praktisk produksjon med huder, kjemikalier og maskiner. AI og bildeanalyse kan hjelpe i prosesstyring, sortering og kvalitetskontroll, men det meste av arbeidet er fysisk."
+  },
+  {
+    "slug": "gatekjoekken-og-kafemedarbeider",
+    "title": "Gatekjøkken- og kafémedarbeider",
+    "exposure": 2,
+    "rationale": "Matlaging, pakking, påfylling og vask er praktisk arbeid som KI endrer lite. Bestilling og betaling flyttes til skjerm og app, slik at det trengs mindre tid bak kassen."
   },
   {
     "slug": "geofysiker",
@@ -1854,6 +1884,12 @@
     "rationale": "Saksbehandling, utredninger, svar på henvendelser og arkivering er digitalt arbeid med mye tekst og regler, der KI er sterk. Krav om forsvarlig saksbehandling og menneskelig ansvar for vedtak demper tempoet noe."
   },
   {
+    "slug": "kontorresepsjonist",
+    "title": "Kontorresepsjonist",
+    "exposure": 6,
+    "rationale": "Telefon, e-post, timebestilling og registrering av besøkende kan i stor grad tas over av KI og selvbetjening. Mottak av folk, pakker og møterom krever fortsatt noen på stedet, særlig der besøkende er syke eller usikre."
+  },
+  {
     "slug": "koreograf",
     "title": "Koreograf",
     "exposure": 3,
@@ -1974,6 +2010,12 @@
     "rationale": "KI kan lage undervisningsopplegg, rette og gi tilbakemelding på oppgaver og ta mye av papirarbeidet. Men det meste av tiden er undervisning, klasseledelse og oppfølging av elever i klasserommet, der læreren må være til stede."
   },
   {
+    "slug": "lagermedarbeider",
+    "title": "Lagermedarbeider",
+    "exposure": 3,
+    "rationale": "Plukking, flytting og lasting er fysisk arbeid, men roboter og automatiske anlegg tar en del av dette på store lagre. Registrering, varetelling og bestillinger kan i stor grad gå automatisk, mens små lagre endres langsommere."
+  },
+  {
     "slug": "landbruksdirektoer",
     "title": "Landbruksdirektør",
     "exposure": 5,
@@ -2020,6 +2062,18 @@
     "title": "Leder",
     "exposure": 5,
     "rationale": "Rapportering, budsjettarbeid, analyser og skriving går klart raskere med KI, og noe mellomledelse kan bli overflødig. Personalansvar, beslutninger med ansvar og relasjoner utad er kjernen og påvirkes lite."
+  },
+  {
+    "slug": "leder-i-bygg-og-anlegg",
+    "title": "Leder i bygg og anlegg",
+    "exposure": 5,
+    "rationale": "Tilbud, kontrakter, kalkyler og oppfølging av budsjett og framdrift kan gjøres raskere og bedre med KI. Forhandlinger, byggemøter, personalansvar og konflikter med underentreprenører krever fortsatt en erfaren leder."
+  },
+  {
+    "slug": "leder-i-olje-og-gassutvinning",
+    "title": "Leder i olje- og gassutvinning",
+    "exposure": 4,
+    "rationale": "KI kan forbedre produksjonsplaner, vedlikehold og rapporter ved å analysere store mengder driftsdata. Ledelse av mannskapet, beredskap og avgjørelser i kritiske situasjoner endres lite og veier tungt i jobben."
   },
   {
     "slug": "lege",
@@ -2230,6 +2284,12 @@
     "title": "Mekaniker",
     "exposure": 2,
     "rationale": "Reparasjon og vedlikehold er fysisk arbeid som KI ikke gjør. Feilsøking får hjelp av diagnoseverktøy og KI som tolker feilkoder og manualer, og dokumentasjon og bestilling av deler går raskere."
+  },
+  {
+    "slug": "menig-soldat",
+    "title": "Menig soldat",
+    "exposure": 2,
+    "rationale": "Stridstrening, patruljering og vedlikehold er fysisk arbeid i krevende omgivelser og endres lite av KI. Droner, sensorer og automatisk bildeanalyse påvirker vakthold, samband og rapportering, og gir noe større endring enn oppgavene ellers tilsier."
   },
   {
     "slug": "menighetspedagog",
@@ -2472,6 +2532,12 @@
     "rationale": "Det meste av arbeidet er presist håndverk med montering, justering, reparasjon og vedlikehold av optisk utstyr, der KI endrer lite. KI kan hjelpe med feilsøking, kalibreringsrutiner og bearbeiding av data fra sensorer og kameraer, noe som løfter yrket litt over rent mekaniske reparasjonsyrker."
   },
   {
+    "slug": "organisasjonsraadgiver",
+    "title": "Organisasjonsrådgiver",
+    "exposure": 6,
+    "rationale": "Analyse av tall og dokumenter, rapporter og presentasjoner tar mye av tiden, og her er KI sterk. Intervjuer, møteledelse og støtte til ansatte i endring krever tillit og forståelse av det som ikke står i dokumentene."
+  },
+  {
     "slug": "organist-kantor",
     "title": "Organist/Kantor",
     "exposure": 2,
@@ -2590,6 +2656,12 @@
     "title": "Petroleumsingeniør",
     "exposure": 6,
     "rationale": "Simuleringer, produksjonsdata, brønnplanlegging og rapporter er digitalt arbeid der KI og maskinlæring allerede gir store gevinster, og bransjen er rask til å ta i bruk ny teknologi. Sikkerhetsansvar, tverrfaglige beslutninger og arbeid ute på feltet holder igjen."
+  },
+  {
+    "slug": "petroleumstekniker",
+    "title": "Petroleumstekniker",
+    "exposure": 5,
+    "rationale": "Tolkning av måledata, mengdeberegninger og rapporter er digitalt arbeid der KI kan spare mye tid. Prøvetaking, kontroll av utstyr og oppfølging av operasjoner krever nærvær, erfaring og strenge sikkerhetsvurderinger."
   },
   {
     "slug": "pianostemmer",
@@ -2776,6 +2848,12 @@
     "title": "Regnskapsfører",
     "exposure": 8,
     "rationale": "Bilagsføring, avstemming, lønn og fakturering er digitale rutineoppgaver som KI og automatiske regnskapssystemer allerede gjør i stor grad. Årsoppgjør, rapporter og budsjett blir mye raskere, mens rådgivning og kundeforhold holder noe igjen."
+  },
+  {
+    "slug": "regnskapsmedarbeider",
+    "title": "Regnskapsmedarbeider",
+    "exposure": 9,
+    "rationale": "Bilag, fakturaer, avstemming og reiseregninger er regelstyrt digitalt arbeid som KI og regnskapssystemer allerede kan gjøre det meste av. Det som blir igjen, er særlig feilsøking, uklare poster og kontakt med kunder og leverandører."
   },
   {
     "slug": "reindriftsutoever",
@@ -2992,6 +3070,12 @@
     "title": "Sivilingeniør",
     "exposure": 6,
     "rationale": "Beregninger, simuleringer, programmering og teknisk dokumentasjon blir klart raskere med KI, og det er en stor del av arbeidet. Ingeniøren har likevel faglig ansvar for løsningene, leder prosjekter og må følge opp på byggeplass, i fabrikk eller laboratorium."
+  },
+  {
+    "slug": "sivilingenioer-i-bygg-og-anlegg",
+    "title": "Sivilingeniør i bygg og anlegg",
+    "exposure": 6,
+    "rationale": "Beregninger, digitale modeller, tekniske beskrivelser og kontroll mot standarder er digitalt arbeid som KI kan gjøre klart raskere. Krav til ansvarlig prosjektering, vurdering av grunnforhold og samordning med andre fag gjør at ingeniøren fortsatt eier løsningene."
   },
   {
     "slug": "siviloekonom",

@@ -26,17 +26,11 @@
       "HR-direktør"
     ],
     "leder": [
-      "daglig leder",
-      "administrerende direktør",
-      "CEO",
       "avdelingsleder",
       "teamleder",
       "mellomleder"
     ],
     "logistikkoperatoer": [
-      "lagerarbeider",
-      "lagermedarbeider",
-      "lageransatt",
       "truckfører",
       "terminalarbeider"
     ],
@@ -215,7 +209,6 @@
       "kontor"
     ],
     "sekretaer": [
-      "direksjonssekretær",
       "administrativ assistent"
     ],
     "helsesekretaer": [
@@ -384,6 +377,64 @@
     "butikksjef": [
       "butikkleder",
       "varehussjef"
+    ],
+    "administrerende-direktoer": [
+      "daglig leder",
+      "CEO",
+      "adm. dir.",
+      "toppleder",
+      "konsernsjef"
+    ],
+    "lagermedarbeider": [
+      "lagerarbeider",
+      "lageransatt",
+      "varemottaker",
+      "plukker"
+    ],
+    "regnskapsmedarbeider": [
+      "fakturamedarbeider",
+      "bokholder",
+      "regnskapskonsulent"
+    ],
+    "organisasjonsraadgiver": [
+      "managementkonsulent",
+      "bedriftsrådgiver",
+      "organisasjonskonsulent"
+    ],
+    "gatekjoekken-og-kafemedarbeider": [
+      "kafémedarbeider",
+      "gatekjøkkenmedarbeider",
+      "hurtigmatmedarbeider"
+    ],
+    "menig-soldat": [
+      "soldat",
+      "grenader",
+      "vernepliktig",
+      "menig"
+    ],
+    "direksjonssekretaer": [
+      "lederassistent",
+      "sjefssekretær"
+    ],
+    "leder-i-bygg-og-anlegg": [
+      "byggesjef"
+    ],
+    "direktoer-i-helsetjenesten": [
+      "sykehusdirektør",
+      "klinikksjef",
+      "klinikkdirektør"
+    ],
+    "leder-i-olje-og-gassutvinning": [
+      "plattformsjef",
+      "gruvesjef"
+    ],
+    "administrativ-leder": [
+      "administrasjonssjef",
+      "kontorsjef",
+      "eiendomssjef"
+    ],
+    "kontorresepsjonist": [
+      "legeresepsjonist"
     ]
   },
   "nearest": {
@@ -392,15 +443,6 @@
       "business controller",
       "økonomimedarbeider",
       "økonomirådgiver"
-    ],
-    "regnskapsfoerer": [
-      "regnskapsmedarbeider",
-      "regnskapskonsulent",
-      "lønnsmedarbeider",
-      "lønningskonsulent",
-      "fakturamedarbeider",
-      "bokholder",
-      "lønningsmedarbeider"
     ],
     "service-og-administrasjonsmedarbeider": [
       "sentralbordmedarbeider",
@@ -420,9 +462,7 @@
       "headhunter"
     ],
     "konsulent": [
-      "rådgiver",
-      "managementkonsulent",
-      "bedriftsrådgiver"
+      "rådgiver"
     ],
     "dataviter-data-scientist": [
       "dataanalytiker",
@@ -434,12 +474,7 @@
       "aksjeanalytiker",
       "porteføljeforvalter"
     ],
-    "barista": [
-      "kafémedarbeider",
-      "gatekjøkkenmedarbeider"
-    ],
     "ansatt-i-forsvaret": [
-      "soldat",
       "offiser",
       "befal"
     ],
@@ -471,10 +506,6 @@
       "servicetekniker",
       "servicemontør"
     ],
-    "logistikkoperatoer": [
-      "varemottaker",
-      "plukker"
-    ],
     "interaksjonsdesigner": [
       "tjenestedesigner"
     ],
@@ -496,6 +527,11 @@
     "butikkmedarbeider": [
       "bensinstasjonsmedarbeider",
       "kioskmedarbeider"
+    ],
+    "regnskapsmedarbeider": [
+      "lønnsmedarbeider",
+      "lønningskonsulent",
+      "lønningsmedarbeider"
     ]
   }
 }

@@ -18,6 +18,7 @@ import json
 import os
 
 from fetch_ssb import fetch_table, parse_jsonstat2
+from occupations import load_occupations
 
 OUTPUT_FILE = "ssb_business_data.json"
 
@@ -244,8 +245,7 @@ def load_occupation_scores():
     with open("scores.json", encoding="utf-8") as f:
         scores = {s["slug"]: s["exposure"] for s in json.load(f)}
 
-    with open("yrker.json", encoding="utf-8") as f:
-        occupations = json.load(f)
+    occupations = load_occupations()
 
     # Map each occupation to its STYRK 1-digit group
     # STYRK codes in yrker.json are 4-digit; first digit = major group

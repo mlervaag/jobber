@@ -16,6 +16,8 @@ import json
 import os
 import re
 
+from occupations import load_occupations
+
 # qa_agents.py appends "[QA-justert fra N av MODEL: reason]" to rationales it corrects.
 QA_NOTE = re.compile(r"\s*\[QA-justert fra (\d+) av [^:\]]+: (.*)\]\s*$", re.S)
 
@@ -214,14 +216,9 @@ def main():
 
     # Load STYRK code mapping for vacancy lookups
     styrk_lookup = {}
-    if os.path.exists("yrker.json"):
-        with open("yrker.json", encoding="utf-8") as f:
-            yrker = json.load(f)
-        for y in yrker:
-            slug = y.get("slug", "")
-            codes = y.get("styrk08", [])
-            if slug and codes:
-                styrk_lookup[slug] = codes
+    for y in load_occupations():
+        if y["styrk08"]:
+            styrk_lookup[y["slug"]] = y["styrk08"]
 
     profile, regions, years = load_profile()
 
