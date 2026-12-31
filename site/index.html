@@ -965,6 +965,7 @@ canvas#canvas {
 #startSearch:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(99,102,241,0.18); }
 #startResults { list-style: none; margin-top: 8px; }
 #startResults:empty { display: none; }
+.hit-alias { display: block; font-size: 12px; color: #9a9cab; font-weight: 400; }
 #startResults a {
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
   padding: 11px 14px; border-radius: 10px; color: var(--fg); text-decoration: none; font-size: 15px;
@@ -2882,6 +2883,7 @@ const mobileSearchBox = document.getElementById("mobileSearchBox");
 const mobileSearchResults = document.getElementById("mobileSearchResults");
 
 let searchQuery = "";
+let searchMatches = new Map();   // slug → hit for searchQuery
 let filterRange = null;
 let highlightSlug = null;
 let activeChipFilter = null;   // "highpay" | "highai" | "lowai" | "vulnerable" | "transform" | null
@@ -2932,7 +2934,7 @@ function matchesFilter(d) {
 
 function matchesSearch(d) {
   if (!searchQuery) return true;
-  return d.title.toLowerCase().includes(searchQuery);
+  return searchMatches.has(d.slug);
 }
 
 function isHighlighted(r) {
@@ -2998,7 +3000,8 @@ function syncUrl(slug) {
 }
 
 function onSearchInput(box, res) {
-  searchQuery = box.value.toLowerCase().trim();
+  searchQuery = box.value.trim();
+  searchMatches = new Map(searchOccupations(searchQuery).map(h => [h.d.slug, h]));
   highlightSlug = null;
   buildSearchResults(searchQuery, res, selectOccupation);
   updateStats();
@@ -3348,6 +3351,40 @@ function foldText(s) {
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
+// Everyday job titles ("renholder", "HR") that are not titles at utdanning.no.
+// site/aliases.json: [alias, slug, 1 if only the nearest occupation we have].
+let searchAliases = [];
+fetch("aliases.json").then(r => r.ok ? r.json() : []).then(rows => {
+  searchAliases = rows.map(([alias, slug, nearest]) => ({ alias, slug, nearest: !!nearest, key: foldText(alias) }));
+  if (document.getElementById("startSearch").value) renderStartResults();
+}).catch(() => {});
+
+function aliasLabel(alias, nearest) {
+  return nearest ? `n\u00e6rmeste vi har for \u00ab${alias}\u00bb` : `ogs\u00e5 kalt \u00ab${alias}\u00bb`;
+}
+
+// Best hits first: whole title, start of title, whole alias, start of a word in
+// the title, anywhere in the title, start of a word in an alias.
+function searchOccupations(query) {
+  const q = foldText(query.trim());
+  if (!q) return [];
+  const wordStart = (t) => t.split(/[\s\-\/(]+/).some(w => w.startsWith(q));
+  const aliasHits = {};
+  for (const a of searchAliases) {
+    const rank = a.key === q ? 2 : q.length > 1 && (a.key.startsWith(q) || wordStart(a.key)) ? 5 : -1;
+    if (rank >= 0 && !(aliasHits[a.slug]?.rank <= rank)) aliasHits[a.slug] = { ...a, rank };
+  }
+  return data
+    .map(d => {
+      const t = foldText(d.title);
+      const rank = t === q ? 0 : t.startsWith(q) ? 1 : wordStart(t) ? 3 : t.includes(q) ? 4 : 9;
+      const a = aliasHits[d.slug];
+      return a && a.rank < rank ? { d, rank: a.rank, alias: a.alias, nearest: a.nearest } : { d, rank };
+    })
+    .filter(x => x.rank < 9)
+    .sort((a, b) => a.rank - b.rank || (b.d.jobs || 0) - (a.d.jobs || 0));
+}
+
 function showStart() {
   closeSidebar();
   document.getElementById("startOverlay").classList.add("visible");
@@ -3360,20 +3397,12 @@ function hideStart() {
 }
 
 function renderStartResults() {
-  const q = foldText(document.getElementById("startSearch").value.trim());
+  const q = document.getElementById("startSearch").value.trim();
   const list = document.getElementById("startResults");
   document.getElementById("startExamples").style.display = q ? "none" : "";
   list.textContent = "";
   if (!q) return;
-  const hits = data
-    .map(d => {
-      const t = foldText(d.title);
-      const rank = t.startsWith(q) ? 0 : t.split(/[\s\-\/(]+/).some(w => w.startsWith(q)) ? 1 : t.includes(q) ? 2 : -1;
-      return { d, rank };
-    })
-    .filter(x => x.rank >= 0)
-    .sort((a, b) => a.rank - b.rank || (b.d.jobs || 0) - (a.d.jobs || 0))
-    .slice(0, 7);
+  const hits = searchOccupations(q).slice(0, 7);
   if (!hits.length) {
     const li = document.createElement("li");
     li.className = "start-empty";
@@ -3381,13 +3410,19 @@ function renderStartResults() {
     list.appendChild(li);
     return;
   }
-  for (const { d } of hits) {
+  for (const { d, alias, nearest } of hits) {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
     const a = document.createElement("a");
     a.href = "/yrke/" + encodeURIComponent(d.slug) + "/";
     const t = document.createElement("span");
     t.textContent = d.title;
+    if (alias) {
+      const n = document.createElement("span");
+      n.className = "hit-alias";
+      n.textContent = aliasLabel(alias, nearest);
+      t.appendChild(n);
+    }
     const sc = document.createElement("b");
     sc.textContent = d.exposure + "/10";
     sc.style.color = exposureColorCSS(d.exposure);
@@ -3585,26 +3620,18 @@ function buildSearchResults(query, containerEl, onSelect) {
     containerEl.style.display = "none";
     return;
   }
-  const matches = data
-    .filter(d => d.title.toLowerCase().includes(query))
-    .sort((a, b) => {
-      const aStart = a.title.toLowerCase().startsWith(query) ? 0 : 1;
-      const bStart = b.title.toLowerCase().startsWith(query) ? 0 : 1;
-      if (aStart !== bStart) return aStart - bStart;
-      return (b.jobs || 0) - (a.jobs || 0);
-    })
-    .slice(0, 10);
+  const matches = searchOccupations(query).slice(0, 10);
 
   containerEl.style.display = "flex";
   if (matches.length === 0) {
     containerEl.innerHTML = `<div style="font-size:13px;color:var(--fg3);padding:12px 16px;">Ingen treff</div>`;
     return;
   }
-  containerEl.innerHTML = matches.map(d => {
+  containerEl.innerHTML = matches.map(({ d, alias, nearest }) => {
     const color = exposureColorCSS(d.exposure, 1);
     const scoreText = d.exposure != null ? d.exposure + "/10" : "\u2014";
     return `<div class="sr-item" data-slug="${d.slug}">
-      <span class="sr-title">${d.title}</span>
+      <span class="sr-title">${d.title}${alias ? `<span class="hit-alias">${aliasLabel(alias, nearest)}</span>` : ""}</span>
       <span class="sr-score" style="color:${color}">${scoreText}</span>
     </div>`;
   }).join("");

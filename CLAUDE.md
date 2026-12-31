@@ -76,6 +76,7 @@ SSB StatBank     → fetch_ssb_business.py → ssb_business_data.json (NACE × S
 - **STYRK-08 as join key**: the 4-digit code links utdanning.no to SSB. When several occupations share a code, `build_data.py` splits employment evenly between them. That split (`num_employed`, `jobs`) is only a weight for sums, averages and tile sizes. Never show it as the number of people in an occupation: show `code_jobs` with `code_name` (SSB's total for the code) instead.
 - **Shared LLM client** (`llm.py`): models starting with `claude-` use Anthropic, others OpenAI. Retries on 429/5xx, and `validate_score` rejects replies outside 0-10 or without rationale. Default model `gpt-4o`. Keys in `.env`/`.env.local`.
 - **Incremental processing**: score scripts save after each entry (resume-safe).
+- **Search aliases** (`search_aliases.json`): everyday titles that utdanning.no lacks ("renholder", "HR"). `same` = other names, `nearest` = closest occupation we have, labelled as such in the UI. `build_pages.py` validates them and writes `site/aliases.json`, used by the start card, map search, `/yrke/` and `/sammenlign/`.
 - **QA notes**: `qa_agents.py` appends `[QA-justert fra N av MODEL: reason]` to rationales; `build_site_data.py` splits that into `agent_rationale` (the QA reason) and `agent_qa_from`.
 - **Education levels**: keyword matching in `build_data.py` (`EDUCATION_LEVELS`, first match wins, so order matters). ~30 % of occupations stay unclassified.
 
