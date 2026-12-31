@@ -724,8 +724,33 @@ def occupation_page(d, info, ctx):
 """
 
 
-def index_page(occupations):
+def load_aliases(occupations, path="search_aliases.json"):
+    """Everyday job titles for the search boxes → [[alias, slug, nearest], ...].
+
+    "same" holds other names for an occupation, "nearest" titles that utdanning.no
+    does not cover, pointed at the closest one it has. The page says which it is."""
+    with open(path, encoding="utf-8") as f:
+        groups = json.load(f)
+    slugs = {d["slug"] for d in occupations}
+    taken = {d["title"].lower() for d in occupations}
+    rows = []
+    for kind in ("same", "nearest"):
+        for slug, names in groups[kind].items():
+            if slug not in slugs:
+                raise SystemExit(f"{path}: unknown slug {slug!r}")
+            for name in names:
+                if name.lower() in taken:
+                    raise SystemExit(f"{path}: {name!r} is listed twice or is already an occupation title")
+                taken.add(name.lower())
+                rows.append([name, slug, int(kind == "nearest")])
+    return rows
+
+
+def index_page(occupations, aliases):
     url = f"{SITE_URL}/yrke/"
+    names = {}
+    for name, slug, _ in aliases:
+        names.setdefault(slug, []).append(name.lower())
     groups = {}
     for d in sorted(occupations, key=lambda o: o["title"].lower()):
         first = d["title"][0].upper()
@@ -734,7 +759,7 @@ def index_page(occupations):
     sections = []
     for letter in sorted(groups, key=lambda c: "æøå".find(c.lower()) + 100 if c.lower() in "æøå" else ord(c)):
         lis = "".join(
-            f'<li data-t="{esc(d["title"].lower())}"><a href="/yrke/{esc(d["slug"])}/">{esc(d["title"])}</a>'
+            f'<li data-t="{esc("|".join([d["title"].lower(), *names.get(d["slug"], [])]))}"><a href="/yrke/{esc(d["slug"])}/">{esc(d["title"])}</a>'
             f'<span style="color:{css_rgb(exposure_rgb(d["exposure"]))}">{d["exposure"]}</span></li>'
             for d in groups[letter]
         )
@@ -816,7 +841,7 @@ ingeniører regnes også med her.</p>
 
 COMPARE_JS = """
 var params = new URLSearchParams(location.search);
-var data = [], details = {}, bySlug = {};
+var data = [], details = {}, bySlug = {}, aliases = [];
 var inA = document.getElementById('a'), inB = document.getElementById('b'), out = document.getElementById('out');
 function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''); }
 function find(q) {
@@ -824,6 +849,8 @@ function find(q) {
   if (!q) return null;
   var exact = data.find(function (d) { return norm(d.title) === q; });
   if (exact) return exact;
+  var alias = aliases.find(function (a) { return norm(a[0]) === q; });
+  if (alias) return bySlug[alias[1]];
   return data.find(function (d) { return norm(d.title).indexOf(q) === 0; }) ||
          data.find(function (d) { return norm(d.title).indexOf(q) !== -1; }) || null;
 }
@@ -875,8 +902,9 @@ function render() {
   document.title = a.title + ' eller ' + b.title + '? – KI-trusselen';
 }
 Promise.all([fetch('/data.json').then(function (r) { return r.json(); }),
-             fetch('/yrke/details.json').then(function (r) { return r.json(); })]).then(function (res) {
-  data = res[0]; details = res[1];
+             fetch('/yrke/details.json').then(function (r) { return r.json(); }),
+             fetch('/aliases.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })]).then(function (res) {
+  data = res[0]; details = res[1]; aliases = res[2];
   data.forEach(function (d) { bySlug[d.slug] = d; });
   var dl = document.getElementById('titles');
   dl.innerHTML = data.slice().sort(function (x, y) { return x.title.localeCompare(y.title, 'nb'); })
@@ -930,6 +958,24 @@ def details_json(occupations, v2):
     return out
 
 
+def high_exposure_range(scored, styrk, limit=6):
+    """Lowest and highest possible number of people in occupations at or above the limit.
+
+    SSB counts per STYRK code. Where a code holds occupations on both sides of the
+    limit, nobody knows the split, so count the whole code as below or above it."""
+    codes = {}
+    for o in scored:
+        if o["jobs"]:
+            codes.setdefault(styrk.get(o["slug"]) or o["slug"], []).append(o)
+    low = high = 0
+    for members in codes.values():
+        jobs = sum(o["jobs"] for o in members)
+        above = [o["exposure"] >= limit for o in members]
+        low += jobs if all(above) else 0
+        high += jobs if any(above) else 0
+    return low, high
+
+
 def correlation(pairs):
     if len(pairs) < 10:
         return None
@@ -971,6 +1017,7 @@ def press_page(occupations, ctx, regions_doc, industries_doc):
     total = sum(o["jobs"] or 0 for o in scored) or 1
     weighted = sum(o["exposure"] * (o["jobs"] or 0) for o in scored) / total
     high_jobs = sum(o["jobs"] or 0 for o in scored if o["exposure"] >= 6)
+    low_jobs, max_jobs = (fmt_int(round(n, -4)) for n in high_exposure_range(scored, ctx["styrk"]))
     big = [o for o in scored if (o["jobs"] or 0) >= 2000]
     jobs_meta = code_label
 
@@ -1039,9 +1086,11 @@ først. Den nye vurderingen er mer forsiktig: snittet for alle sysselsatte gikk 
 
 <div class="kpis">
   <div><b>{len(scored)}</b><span>yrker vurdert</span></div>
-  <div><b>{fmt_int(high_jobs)}</b><span>sysselsatte i yrker med høy eksponering (6+)</span></div>
+  <div><b>{low_jobs}–{max_jobs}</b><span>sysselsatte i yrker med høy eksponering (6+)</span></div>
   <div><b>{fmt_dec(weighted)}</b><span>snittlig eksponering, vektet etter sysselsatte</span></div>
 </div>
+<p class="note">Antallet med høy eksponering er et spenn fordi SSB teller sysselsatte per yrkeskode, og noen koder har yrker
+både over og under 6. Deler vi likt mellom yrkene i hver kode, blir det {fmt_int(round(high_jobs, -4))}.</p>
 
 <h2>Mest eksponerte yrker</h2>
 <p>Sortert etter KI-eksponering. SSB teller sysselsatte per yrkeskode, ikke per yrke, og flere yrker kan ha samme kode.
@@ -1205,6 +1254,9 @@ def main():
         yrker = json.load(f)
 
     info, ctx = build_context(occupations, yrker)
+    aliases = load_aliases(occupations)
+    with open(os.path.join("site", "aliases.json"), "w", encoding="utf-8") as f:
+        json.dump(aliases, f, ensure_ascii=False, separators=(",", ":"))
 
     if os.path.isdir(OUT_DIR):
         shutil.rmtree(OUT_DIR)
@@ -1215,7 +1267,7 @@ def main():
         with open(os.path.join(OUT_DIR, d["slug"], "embed.html"), "w", encoding="utf-8") as f:
             f.write(embed_page(d))
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
-        f.write(index_page(occupations))
+        f.write(index_page(occupations, aliases))
     with open(os.path.join(OUT_DIR, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS.lstrip())
 
