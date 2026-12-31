@@ -207,7 +207,9 @@ def main():
         best_employed = m["best_employed"]
         best_code = m["best_code"]
 
-        # Split employment evenly among occupations sharing the same STYRK code
+        # Split employment evenly among occupations sharing the same STYRK code.
+        # num_employed is a weight for sums and averages, not a count of people in
+        # the occupation; code_employed is the number SSB publishes, for display.
         if best_employed is not None and best_code:
             share_count = styrk_usage[best_code]
             best_employed = round(best_employed / share_count)
@@ -225,6 +227,9 @@ def main():
             "styrk_code": best_code,
             "median_pay_annual": m["best_wage"] if m["best_wage"] else "",
             "num_employed": best_employed if best_employed else "",
+            "code_name": styrk_cats.get(best_code, {}).get("name", ""),
+            "code_employed": m["best_employed"] if best_code and m["best_employed"] else "",
+            "code_occupations": styrk_usage[best_code] if best_code else "",
             "education": m["education"],
             "url": occ.get("url", ""),
         })
@@ -232,7 +237,8 @@ def main():
     # Write CSV
     fieldnames = [
         "title", "slug", "category", "styrk_code",
-        "median_pay_annual", "num_employed", "education", "url",
+        "median_pay_annual", "num_employed", "code_name", "code_employed",
+        "code_occupations", "education", "url",
     ]
 
     with open("yrker.csv", "w", newline="", encoding="utf-8") as f:

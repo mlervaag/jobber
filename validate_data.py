@@ -1,7 +1,7 @@
 """
 Sanity-check the generated site data before deploying.
 
-Checks site/data.json and site/industries.json for schema problems, out-of-range
+Checks site/data.json, site/regions.json and site/industries.json for schema problems, out-of-range
 scores, duplicate slugs and implausible totals. Exits non-zero on any error.
 
 Usage:
@@ -67,6 +67,22 @@ def check_occupations(path="site/data.json"):
     if not 1_000_000 <= total_jobs <= 3_500_000:
         err(f"{path}: implausible total employment {total_jobs:,}")
 
+    # SSB counts people per STYRK code, not per occupation. "jobs" is only a weight
+    # (the code's total split evenly), so the code total must be there to show.
+    by_code = {}
+    for d in data:
+        if d.get("jobs"):
+            if not d.get("code_name") or not d.get("code_jobs") or not d.get("code_occupations"):
+                err(f"{path} {d.get('slug')}: jobs without code_name/code_jobs/code_occupations")
+            else:
+                by_code.setdefault(d["code_name"], []).append(d)
+    for name, group in by_code.items():
+        n, total = group[0]["code_occupations"], group[0]["code_jobs"]
+        if len(group) != n or any(d["code_jobs"] != total for d in group):
+            err(f"{path}: inconsistent totals for code {name}")
+        elif abs(sum(d["jobs"] for d in group) - total) > n:
+            err(f"{path}: weights for code {name} do not add up to {total}")
+
     missing_agent = sum(1 for d in data if d.get("agent_autonomy") is None)
     if missing_agent:
         warnings.append(f"{path}: {missing_agent} occupations without agent score")
@@ -91,8 +107,20 @@ def check_industries(path="site/industries.json"):
     print(f"{path}: {len(industries)} industries")
 
 
+def check_regions(path="site/regions.json"):
+    with open(path, encoding="utf-8") as f:
+        regions = json.load(f)["regions"]
+    for r in regions:
+        share = r.get("share_knowledge_groups")
+        # Managers, professionals, technicians and clerks: 40-75 % in every county
+        if r["level"] == "fylke" and not (share and 0.3 <= share <= 0.85):
+            err(f"{path} {r['name']}: implausible knowledge share {share}")
+    print(f"{path}: {len(regions)} regions")
+
+
 def main():
     check_occupations()
+    check_regions()
     check_industries()
     for w in warnings:
         print(f"  warning: {w}")

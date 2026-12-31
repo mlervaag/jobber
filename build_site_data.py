@@ -75,6 +75,12 @@ def group_exposure(data):
     return {g: group_sum[g] / group_jobs[g] for g in group_sum}
 
 
+# STYRK main groups counted as office and knowledge work: managers, professionals,
+# technicians (incl. armed forces, merged by SSB) and clerks. Fixed on purpose: a
+# score threshold changes which groups are counted every time the scores change.
+KNOWLEDGE_GROUPS = ("1", "2", "3_01-03", "4")
+
+
 def build_regions_json(data, regions, years):
     """Estimate AI exposure per county and municipality from its occupational mix.
 
@@ -94,10 +100,10 @@ def build_regions_json(data, regions, years):
         if total < 200:
             continue
         exposure = sum(group_exp[g] * n for g, n in known.items()) / total
-        high = sum(n for g, n in known.items() if group_exp[g] >= 5.5) / total
+        knowledge = sum(n for g, n in known.items() if g in KNOWLEDGE_GROUPS) / total
         out.append({"code": code, "name": r["name"].split(" - ")[0], "level": r["level"],
                     "employed": int(total), "exposure": round(exposure, 2),
-                    "share_knowledge_groups": round(high, 3)})
+                    "share_knowledge_groups": round(knowledge, 3)})
     out.sort(key=lambda x: -x["exposure"])
     with open("site/regions.json", "w", encoding="utf-8") as f:
         json.dump({"year": years.get("region_year"), "group_exposure": {g: round(v, 2) for g, v in sorted(group_exp.items())},
@@ -251,6 +257,13 @@ def main():
             "agent_rationale": agent_rationale,
             "url": row.get("url", ""),
         }
+
+        # What SSB actually counts: everyone in the STYRK code. "jobs" above is this
+        # total split evenly between our occupations, and only a weight for sums.
+        if row["num_employed"]:
+            entry["code_name"] = row["code_name"]
+            entry["code_jobs"] = int(row["code_employed"])
+            entry["code_occupations"] = int(row["code_occupations"])
 
         if agent_qa_from is not None:
             entry["agent_qa_from"] = agent_qa_from
