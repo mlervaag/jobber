@@ -409,6 +409,27 @@ def pct(x):
     return f"{round(x * 100)}{NBSP}%"
 
 
+def code_label(d):
+    """'40 269 sysselsatte i yrkeskoden «Tømrere og snekkere»', the number SSB publishes."""
+    if not d.get("code_jobs"):
+        return ""
+    return f"{fmt_int(d['code_jobs'])} sysselsatte i yrkeskoden «{esc(d['code_name'])}»"
+
+
+def code_note(d, noun, peers):
+    """Say what the employment number covers; SSB has no count per occupation."""
+    if not d.get("code_jobs"):
+        return ""
+    text = f"SSB teller sysselsatte per yrkeskode, ikke per yrke. Tallet gjelder hele koden «{esc(d['code_name'])}»."
+    if peers:
+        links = [f'<a href="/yrke/{esc(o["slug"])}/">{esc(lower_first(o["title"]))}</a>' for o in peers[:8]]
+        if len(peers) > 8:
+            links.append(f"{len(peers) - 8} andre yrker")
+        listed = links[0] if len(links) == 1 else ", ".join(links[:-1]) + " og " + links[-1]
+        text += f" Den omfatter også {listed}, så vi vet ikke hvor mange som jobber som {esc(noun)}."
+    return f'<p class="note">{text}</p>'
+
+
 def people_section(d, noun):
     """Who works in the occupation, from SSB (fetch_ssb_profile.py)."""
     cells, notes = [], []
@@ -628,7 +649,8 @@ def occupation_page(d, info, ctx):
     facts_html = f'<div class="facts">{"".join(f"<span>{x}</span>" for x in facts)}</div>' if facts else ""
 
     pay_label = fmt_pay(d["pay"]) if d["pay"] else "—"
-    jobs_label = fmt_int(d["jobs"]) if d["jobs"] else "—"
+    jobs_label = fmt_int(d["code_jobs"]) if d.get("code_jobs") else "—"
+    jobs_note = code_note(d, noun, ctx["code_peers"].get(slug, []))
 
     return head(page_title, description, url, image=f"/og/{slug}.png") + f"""<body>
 <main class="page">
@@ -649,10 +671,11 @@ def occupation_page(d, info, ctx):
 
 <div class="stats">
   <div class="stat"><b>{pay_label}</b><span>Median årslønn</span></div>
-  <div class="stat"><b>{jobs_label}</b><span>Sysselsatte</span></div>
+  <div class="stat"><b>{jobs_label}</b><span>Sysselsatte i yrkeskoden</span></div>
   <div class="stat"><b>{esc(d["education"] or "—")}</b><span>Utdanning</span></div>
   <div class="stat"><b style="color:{css_rgb(agent_rgb(agent))}">{agent}/10</b><span>Agentrisiko</span></div>
 </div>
+{jobs_note}
 {facts_html}
 <p class="rank">{rank}</p>
 
@@ -753,7 +776,7 @@ def region_page(regions_doc):
                 f'<span class="bar"><i style="width:{width:.0f}%;background:{css_rgb(rgb)}"></i></span>'
                 f'<span class="v">{num}</span>'
                 f'<span class="sub">{fmt_int(r["employed"])} sysselsatte · '
-                f'{round(r["share_knowledge_groups"] * 100)}{NBSP}% i kontor- og kunnskapsyrker</span></li>')
+                f'{round(r["share_knowledge_groups"] * 100)}{NBSP}% i leder-, kontor- og kunnskapsyrker</span></li>')
 
     top, bottom = munis[0], munis[-1]
     return head("Hvor utsatt er jobbene der du bor? – KI-trusselen",
@@ -780,6 +803,9 @@ etter bosted, {esc(str(year))}). Hver hovedgruppe får den gjennomsnittlige KI-e
 på landsbasis, vektet etter antall sysselsatte. Kommunens tall er snittet av gruppene, vektet etter hvor mange
 innbyggere som jobber i hver av dem. Tallene viser altså forskjeller i yrkessammensetning, ikke forskjeller
 innad i et yrke, og små kommuner kan svinge mer fra år til år.</p>
+<p>Leder-, kontor- og kunnskapsyrker er de fire hovedgruppene ledere, akademiske yrker, høyskoleyrker og kontoryrker.
+Militære yrker er med, fordi SSB slår dem sammen med høyskoleyrkene i denne tabellen. Lærere, sykepleiere og
+ingeniører regnes også med her.</p>
 {FOOT}
 </main>
 <script>{FILTER_JS.replace(".az li", ".az-list li").replace(".az section", ".none")}</script>
@@ -803,6 +829,11 @@ function find(q) {
 }
 function esc(s) { var e = document.createElement('span'); e.textContent = s == null ? '' : String(s); return e.innerHTML; }
 function num(n) { return n == null ? '—' : Math.round(n).toLocaleString('nb-NO'); }
+function codeJobs(d) {
+  if (!d.code_jobs) return '—';
+  return num(d.code_jobs) + '<br><small>«' + esc(d.code_name) + '»' +
+    (d.code_occupations > 1 ? ', felles for ' + d.code_occupations + ' yrker' : '') + '</small>';
+}
 function pct(x) { return x == null ? '—' : Math.round(x * 100) + '\\u00a0%'; }
 function color(v) {
   var t = Math.max(0, Math.min(10, v)) / 10, s;
@@ -828,7 +859,7 @@ function render() {
     ['Tid der KI hjelper', da.aug != null ? da.aug + '\\u00a0%' : '—', db.aug != null ? db.aug + '\\u00a0%' : '—'],
     ['Når merkes det', esc(da.h || '—'), esc(db.h || '—')],
     ['Median årslønn', a.pay ? num(a.pay) + '\\u00a0kr' : '—', b.pay ? num(b.pay) + '\\u00a0kr' : '—'],
-    ['Sysselsatte', num(a.jobs), num(b.jobs)],
+    ['Sysselsatte i yrkeskoden', codeJobs(a), codeJobs(b)],
     ['Utdanning', esc(a.education || '—'), esc(b.education || '—')],
     ['Kvinner', pct(a.women_share), pct(b.women_share)],
     ['Vekst siste ti år', a.growth_10y == null ? '—' : (a.growth_10y > 0 ? '+' : '') + Math.round(a.growth_10y * 100) + '\\u00a0%', b.growth_10y == null ? '—' : (b.growth_10y > 0 ? '+' : '') + Math.round(b.growth_10y * 100) + '\\u00a0%'],
@@ -921,6 +952,17 @@ def top_list(items, meta_fn, score_key="exposure"):
         for o in items) + "</ol>"
 
 
+def code_list(codes):
+    """The largest STYRK codes, each with its occupations and their scores."""
+    rows = []
+    for name, occs in codes:
+        links = ", ".join(f'<a href="/yrke/{esc(o["slug"])}/">{esc(lower_first(o["title"]))}</a> {o["exposure"]}/10'
+                          for o in sorted(occs, key=lambda o: -o["exposure"]))
+        rows.append(f'<li><span>{esc(name)}<br><small>{links}</small></span>'
+                    f'<span class="m">{fmt_int(occs[0]["code_jobs"])} sysselsatte</span></li>')
+    return '<ol class="toplist">' + "".join(rows) + "</ol>"
+
+
 def press_page(occupations, ctx, regions_doc, industries_doc):
     """/presse/: key numbers, top lists, how the scores compare with other
     measures, and where to get the data."""
@@ -930,11 +972,15 @@ def press_page(occupations, ctx, regions_doc, industries_doc):
     weighted = sum(o["exposure"] * (o["jobs"] or 0) for o in scored) / total
     high_jobs = sum(o["jobs"] or 0 for o in scored if o["exposure"] >= 6)
     big = [o for o in scored if (o["jobs"] or 0) >= 2000]
-    jobs_meta = lambda o: f"{fmt_int(o['jobs'])} sysselsatte" if o["jobs"] else ""
+    jobs_meta = code_label
 
     most = sorted(big, key=lambda o: (-o["exposure"], -(o["jobs"] or 0)))[:15]
     least = sorted(big, key=lambda o: (o["exposure"], -(o["jobs"] or 0)))[:10]
-    largest = sorted(scored, key=lambda o: -(o["jobs"] or 0))[:10]
+    codes = {}
+    for o in scored:
+        if o.get("code_jobs"):
+            codes.setdefault(o["code_name"], []).append(o)
+    largest = sorted(codes.items(), key=lambda c: -c[1][0]["code_jobs"])[:10]
     agent = sorted(big, key=lambda o: (-(o["agent_autonomy"] or 0), -(o["jobs"] or 0)))[:10]
 
     changes_html = ""
@@ -998,8 +1044,9 @@ først. Den nye vurderingen er mer forsiktig: snittet for alle sysselsatte gikk 
 </div>
 
 <h2>Mest eksponerte yrker</h2>
-<p>Yrker med minst 2 000 sysselsatte, sortert etter KI-eksponering. Når flere yrker deler samme yrkeskode hos SSB,
-er de sysselsatte delt likt mellom dem, så noen yrker har samme tall.</p>
+<p>Sortert etter KI-eksponering. SSB teller sysselsatte per yrkeskode, ikke per yrke, og flere yrker kan ha samme kode.
+Tallene gjelder derfor hele koden. Små yrker er utelatt: Listene tar bare med yrker der koden har minst 2 000 sysselsatte
+for hvert yrke vi har i den.</p>
 {top_list(most, jobs_meta)}
 
 <h2>Minst eksponerte yrker</h2>
@@ -1009,8 +1056,9 @@ er de sysselsatte delt likt mellom dem, så noen yrker har samme tall.</p>
 <p>Yrker der en KI-agent i størst grad kan gjøre jobben selv, ikke bare hjelpe.</p>
 {top_list(agent, jobs_meta, "agent_autonomy")}
 
-<h2>De største yrkene</h2>
-{top_list(largest, jobs_meta)}
+<h2>De største yrkeskodene</h2>
+<p>Sysselsatte per yrkeskode, med yrkene vi har vurdert i hver kode og KI-eksponeringen deres.</p>
+{code_list(largest)}
 
 {regions_html}
 {industries_html}
@@ -1019,7 +1067,9 @@ er de sysselsatte delt likt mellom dem, så noen yrker har samme tall.</p>
 
 <h2>Last ned</h2>
 <ul class="skills">
-  <li><a href="/data/kitrusselen-yrker.csv">Alle yrker som CSV</a> (score, begrunnelse, lønn, sysselsatte, utdanning)</li>
+  <li><a href="/data/kitrusselen-yrker.csv">Alle yrker som CSV</a> (score, begrunnelse, lønn, utdanning og sysselsatte
+  i yrkeskoden). Kolonnen <code>beregningsvekt</code> er kodens sysselsatte delt likt på yrkene i den. Bruk den til summer og
+  snitt, ikke som antall i yrket.</li>
   <li><a href="/data.json">Yrker som JSON</a> · <a href="/industries.json">Bransjer som JSON</a> · <a href="/regions.json">Fylker og kommuner som JSON</a></li>
   <li>Delingsbilde for hvert yrke: <code>/og/&lt;yrke&gt;.png</code>, for eksempel <a href="/og/regnskapsfoerer.png">regnskapsfører</a></li>
   <li>Hvert yrke kan bygges inn på andre nettsider. Se «Bygg inn» nederst på yrkessiden.</li>
@@ -1043,13 +1093,15 @@ def data_csv(occupations, ctx):
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["yrke", "slug", "styrk08", "kategori", "ki_eksponering", "agentrisiko", "tidshorisont",
-                "andel_tid_ki_hjelper", "andel_tid_ki_overtar", "median_aarslonn", "sysselsatte", "utdanning",
+                "andel_tid_ki_hjelper", "andel_tid_ki_overtar", "median_aarslonn", "yrkeskode_navn",
+                "sysselsatte_i_yrkeskoden", "yrker_i_yrkeskoden", "beregningsvekt", "utdanning",
                 "andel_kvinner", "vekst_10_aar", "begrunnelse", "url"])
     for o in sorted(occupations, key=lambda o: o["title"].lower()):
         v2 = ctx["v2"].get(o["slug"], {})
         w.writerow([o["title"], o["slug"], ctx["styrk"].get(o["slug"], ""), o["category"], o["exposure"],
                     o["agent_autonomy"], v2.get("horizon", ""), ctx["details"].get(o["slug"], {}).get("aug", ""), ctx["details"].get(o["slug"], {}).get("aut", ""),
-                    o["pay"] or "", o["jobs"] or "", o["education"] or "", o.get("women_share", ""),
+                    o["pay"] or "", o.get("code_name", ""), o.get("code_jobs", ""),
+                    o.get("code_occupations", ""), o["jobs"] or "", o["education"] or "", o.get("women_share", ""),
                     o.get("growth_10y", ""), o["exposure_rationale"], f"{SITE_URL}/yrke/{o['slug']}/"])
     return buf.getvalue()
 
@@ -1074,6 +1126,12 @@ def build_context(occupations, yrker):
         for d in occupations
     }
 
+    by_code = {}
+    for d in occupations:
+        if d.get("code_jobs"):
+            by_code.setdefault(d["code_name"], []).append(d)
+    code_peers = {d["slug"]: [o for o in group if o is not d] for group in by_code.values() for d in group}
+
     by_category = {}
     for d in occupations:
         by_category.setdefault(d["category"], []).append(d)
@@ -1091,7 +1149,7 @@ def build_context(occupations, yrker):
             and score >= SAFER_MIN_SCORE and text >= SAFER_MIN_TEXT
         ][:MAX_SAFER]
 
-    return info, {"lower_share": lower_share, "by_category": by_category,
+    return info, {"lower_share": lower_share, "by_category": by_category, "code_peers": code_peers,
                   "safer": safer, "similar": similar, **load_extras()}
 
 

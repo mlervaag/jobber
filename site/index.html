@@ -842,6 +842,7 @@ canvas#canvas {
 }
 #tooltip .tt-stats .label { color: var(--fg2); }
 #tooltip .tt-stats .value { color: var(--fg); text-align: right; font-variant-numeric: tabular-nums; }
+#tooltip .tt-stats .tt-code { grid-column: 1 / -1; font-size: 11px; color: var(--fg2); }
 #tooltip .tt-rationale {
   font-size: 11px;
   color: var(--fg2);
@@ -1464,7 +1465,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
     <button class="view-btn active" data-colormode="exposure" onclick="setColorMode('exposure')">KI-eksponering</button>
     <button class="view-btn" data-colormode="agent" onclick="setColorMode('agent')">Agentrisiko</button>
   </div>
-  <p class="mode-hint" id="modeHint" style="margin-top:8px">Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.</p>
+  <p class="mode-hint" id="modeHint" style="margin-top:8px">Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte. Yrker med samme yrkeskode hos SSB er like store.</p>
   </div>
 
   <div class="stat-section" id="filterChipsSection">
@@ -1489,7 +1490,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
       </div>
       <div class="impact-card">
         <div class="impact-value" id="statTotalJobs">&mdash;</div>
-        <div class="impact-label">sysselsatte i utvalget</div>
+        <div class="impact-label" id="statTotalJobsLabel">sysselsatte i utvalget</div>
       </div>
       <div class="impact-card">
         <div class="impact-value" id="kpiExposedWages">&mdash;</div>
@@ -1713,7 +1714,7 @@ button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
         <strong>Metode og datakilder:</strong>
         <ul style="margin:6px 0 0 16px;font-size:11px;color:var(--fg2);line-height:1.6">
           <li><strong>Yrkesdata:</strong> 599 yrker fra <a href="https://utdanning.no" style="color:var(--accent2)">utdanning.no</a> med beskrivelser, utdanningskrav og STYRK-08 koder</li>
-          <li><strong>L&oslash;nn og sysselsetting:</strong> SSB StatBank tabell 11418 (l&oslash;nn) og 12542 (sysselsatte) via STYRK-08</li>
+          <li><strong>L&oslash;nn og sysselsetting:</strong> SSB StatBank tabell 11418 (l&oslash;nn) og 12542 (sysselsatte) via STYRK-08. SSB teller per yrkeskode, og n&aring;r flere yrker har samme kode, deles tallet likt mellom dem i summer og feltst&oslash;rrelser</li>
           <li><strong>KI-scoring av yrker:</strong> Hvert yrke er scoret 0&ndash;10 av en KI-modell (Claude Opus 5.5) basert p&aring; yrkesbeskrivelsen, ut fra hvilke oppgaver yrket best&aring;r av</li>
           <li><strong>Bedriftsdata:</strong> SSB tabell 09789 (sysselsatte etter n&aelig;ring &times; yrke), 12817 (foretak og omsetning), 07091 (bedriftsst&oslash;rrelse)</li>
           <li><strong>Agentrisiko:</strong> Hvert yrke er i tillegg scoret 0&ndash;10 p&aring; om en KI-agent kan <em>erstatte</em> rollen end-to-end, ikke bare assistere. Kvalitetskontrollert per hovedgruppe</li>
@@ -2053,7 +2054,8 @@ function draw() {
 
       if (rh > 34 / s && rw > 60 / s) {
         const info = (tileScore != null ? tileScore + "/10" : "") +
-                     (r.jobs ? "  ·  " + formatNumber(r.jobs) : "");
+                     // SSB counts per occupation code; the tooltip shows that total
+                     (r._isIndustry && r.jobs ? "  ·  " + formatNumber(r.jobs) : "");
         ctx.font = `400 ${Math.max(8 / s, fontSize - 2 / s)}px 'Inter', -apple-system, system-ui, sans-serif`;
         ctx.fillStyle = "rgba(255,255,255,0.4)";
         ctx.fillText(info, rx + 6 / s, ry + 6 / s + fontSize + 2 / s);
@@ -2190,8 +2192,9 @@ function showTooltip(d, mx, my) {
   } else {
     tt.querySelector(".tt-stats").innerHTML = `
       <span class="label">Median \u00e5rsl\u00f8nn</span><span class="value">${formatPay(d.pay)}</span>
-      <span class="label">Sysselsatte</span><span class="value">${formatNumber(d.jobs)}</span>
+      <span class="label">Sysselsatte i yrkeskoden</span><span class="value">${formatNumber(d.code_jobs)}</span>
       <span class="label">Utdanning</span><span class="value">${d.education || '\u2014'}</span>
+      ${d.code_jobs ? `<span class="tt-code">SSBs yrkeskode \u00ab${d.code_name}\u00bb${d.code_occupations > 1 ? `, felles for ${d.code_occupations} yrker her` : ""}</span>` : ""}
     `;
   }
 
@@ -2407,7 +2410,7 @@ function generateInsights(src) {
     .sort((a, b) => b.jobs - a.jobs)[0];
   if (topJob) {
     insights.push(
-      `Det st\u00f8rste h\u00f8yt eksponerte yrket er <a href="/yrke/${topJob.slug}/"><strong>${topJob.title.toLowerCase()}</strong></a> med ${formatNumber(topJob.jobs)} sysselsatte`
+      `Blant de st\u00f8rste h\u00f8yt eksponerte yrkene er <a href="/yrke/${topJob.slug}/"><strong>${topJob.title.toLowerCase()}</strong></a>. Yrkeskoden \u00ab${topJob.code_name}\u00bb har ${formatNumber(topJob.code_jobs)} sysselsatte`
     );
   }
 
@@ -2535,8 +2538,8 @@ function setColorMode(mode) {
   const hint = document.getElementById("modeHint");
   if (hint) {
     hint.textContent = mode === "agent"
-      ? "Fargen viser om en KI-agent kan gjøre hele jobben alene, ikke bare hjelpe til. Større felt betyr flere sysselsatte."
-      : "Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte.";
+      ? "Fargen viser om en KI-agent kan gjøre hele jobben alene, ikke bare hjelpe til. Større felt betyr flere sysselsatte. Yrker med samme yrkeskode hos SSB er like store."
+      : "Fargen viser hvor mye KI kan endre arbeidsoppgavene. Større felt betyr flere sysselsatte. Yrker med samme yrkeskode hos SSB er like store.";
   }
   document.querySelectorAll("#colorModeToggle .view-btn").forEach(b => {
     b.classList.toggle("active", b.dataset.colormode === mode);
@@ -2821,6 +2824,24 @@ function computeStats(subset, animate) {
   // Update KPIs and insights
   computeKPIs(src, animate);
   generateInsights(src);
+  showCodeTotals(src);
+}
+
+// SSB counts people per occupation code. d.jobs is the code's total split evenly,
+// fine for sums over many codes but not a count for a few occupations within one.
+// Then show the code's own total and leave out the breakdowns.
+function showCodeTotals(src) {
+  const withJobs = src.filter(d => d.jobs);
+  const codes = new Set(withJobs.map(d => d.code_name));
+  const partial = withJobs.length && codes.size === 1 && withJobs.length < withJobs[0].code_occupations;
+  document.getElementById("statTotalJobsLabel").textContent =
+    partial ? "sysselsatte i yrkeskoden" : "sysselsatte i utvalget";
+  if (!partial) return;
+  setStatText(document.getElementById("statTotalJobs"), withJobs[0].code_jobs.toLocaleString("nb-NO"));
+  setStatText(document.getElementById("kpiExposedJobs"), "\u2014");
+  setStatText(document.getElementById("kpiExposedWages"), "\u2014");
+  document.querySelectorAll("#categoryRanking .cat-rank-stats").forEach(el => { el.textContent = el.textContent.split(" ")[0]; });
+  document.querySelectorAll("#tierBar .tier-jobs, #tierBar .tier-pct").forEach(el => { el.textContent = "\u2014"; });
 }
 
 function initChartHandlers() {
