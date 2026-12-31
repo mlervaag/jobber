@@ -58,6 +58,8 @@ def main():
             "category": row.get("category", ""),
             "pay": pay,
             "jobs": jobs,
+            "code_jobs": int(row["code_employed"]) if row.get("code_employed") else None,
+            "code_occupations": int(row["code_occupations"]) if row.get("code_occupations") else None,
             "education": row.get("education", ""),
             "exposure": score.get("exposure"),
             "rationale": score.get("rationale", ""),
@@ -180,6 +182,9 @@ def main():
     lines.append(f"## Alle {len(records)} yrker")
     lines.append("")
     lines.append("Sortert etter KI-eksponering (synkende), deretter etter antall sysselsatte (synkende).")
+    lines.append("SSB teller sysselsatte per yrkeskode, ikke per yrke. Kolonnen «Sysselsatte i koden» gjelder hele koden, "
+                 "og «Yrker i koden» sier hvor mange av yrkene her som deler den. Ikke summer kolonnen. "
+                 "Summene i dokumentet deler hver kode likt mellom yrkene.")
     lines.append("")
 
     for score_val in range(10, -1, -1):
@@ -189,13 +194,13 @@ def main():
         group_jobs = sum(r["jobs"] or 0 for r in group)
         lines.append(f"### Eksponering {score_val}/10 ({len(group)} yrker, {fmt_jobs(group_jobs)} sysselsatte)")
         lines.append("")
-        lines.append("| # | Yrke | Lønn | Sysselsatte | Utdanning | Agentrisiko | Begrunnelse |")
-        lines.append("|---|------|------|-------------|-----------|-------------|-------------|")
+        lines.append("| # | Yrke | Lønn | Sysselsatte i koden | Yrker i koden | Utdanning | Agentrisiko | Begrunnelse |")
+        lines.append("|---|------|------|---------------------|---------------|-----------|-------------|-------------|")
         for i, r in enumerate(group, 1):
             edu = r["education"] if r["education"] else "?"
             rationale = r["rationale"].replace("|", "/").replace("\n", " ")
             agent = f"{r['agent']}/10" if r["agent"] is not None else "?"
-            lines.append(f"| {i} | {r['title']} | {fmt_pay(r['pay'])} | {fmt_jobs(r['jobs'])} | {edu} | {agent} | {rationale} |")
+            lines.append(f"| {i} | {r['title']} | {fmt_pay(r['pay'])} | {fmt_jobs(r['code_jobs'])} | {r['code_occupations'] or '?'} | {edu} | {agent} | {rationale} |")
         lines.append("")
 
     # Write
